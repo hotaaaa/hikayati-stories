@@ -1,0 +1,348 @@
+{
+ "title": "The Lion and the Mouse",
+ "title_ar": "الأسد والفأر",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "The sun was warm. A big lion slept in the tall grass. His fur was gold. His tail was long. The wind moved the grass. The lion slept and slept."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "A little mouse ran by. He was small and grey. His legs were quick. He looked for food in the grass. He ran and ran. He did not see the lion."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "The mouse ran over the lion's paw. The lion woke up. His eyes were big and yellow. He put his paw on the mouse. He did not let him go."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "The mouse was afraid. Please let me go, he said. I am small. I am not good to eat. The lion looked at him. He did not move his paw."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "One day I will help you, the mouse said. The lion laughed. You are too small, he said. You cannot help me. But the lion opened his paw. Go home, little mouse."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "The mouse ran away fast. Thank you, thank you! he said. He ran to his home under the roots of a tree. The lion went back to sleep in the warm sun."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "Many days later, the lion walked in the forest. He looked for water. He did not see the net. It was under the leaves. The net was strong."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "The net fell on the lion. He pulled and pulled. He pushed and pushed. He could not get out. He roared and roared. The birds flew away. Nobody came."
+  },
+  {
+   "id": "s09",
+   "img": "images/s09.jpg",
+   "say": "The little mouse heard the roar. He knew that voice. He ran fast through the grass. He ran to the lion. I am here! he said. I can help you."
+  },
+  {
+   "id": "s10",
+   "img": "images/s10.jpg",
+   "say": "The mouse bit the ropes. He bit and bit. His teeth were small but sharp. The rope broke. One rope, two ropes, three ropes. The lion was free."
+  },
+  {
+   "id": "s11",
+   "img": "images/s11.jpg",
+   "say": "The lion stood up. He looked at the little mouse. You are small, he said. But you helped me. Thank you, my friend. The mouse smiled. He was happy."
+  },
+  {
+   "id": "s12",
+   "img": "images/s12.jpg",
+   "say": "The lion and the mouse walked to the water together. They were friends now. The lion was big. The mouse was small. But the mouse helped the lion. A small friend can be a big help."
+  }
+ ],
+ "words": [
+  {
+   "w": "the lion slept",
+   "ar": "نام الأسد",
+   "img": "images/s01.jpg",
+   "crop": [
+    0.25,
+    0.33,
+    0.52
+   ]
+  },
+  {
+   "w": "in the tall grass",
+   "ar": "في العشب الطويل",
+   "img": "images/s01.jpg",
+   "crop": [
+    0.62,
+    0.92,
+    0.3
+   ]
+  },
+  {
+   "w": "a little mouse ran by",
+   "ar": "مرّ فأر صغير راكضًا",
+   "img": "images/s02.jpg",
+   "crop": [
+    0.78,
+    0.7,
+    0.3
+   ]
+  },
+  {
+   "w": "he looked for food",
+   "ar": "بحث عن الطعام",
+   "img": "images/s02.jpg",
+   "crop": [
+    0.83,
+    0.75,
+    0.26
+   ]
+  },
+  {
+   "w": "he did not see the lion",
+   "ar": "لم يرَ الأسد",
+   "img": "images/s02.jpg",
+   "crop": [
+    0.22,
+    0.34,
+    0.5
+   ]
+  },
+  {
+   "w": "ran over the lion's paw",
+   "ar": "ركض فوق كفّ الأسد",
+   "img": "images/s03.jpg",
+   "crop": [
+    0.24,
+    0.52,
+    0.34
+   ]
+  },
+  {
+   "w": "the lion woke up",
+   "ar": "استيقظ الأسد",
+   "img": "images/s03.jpg",
+   "crop": [
+    0.36,
+    0.3,
+    0.48
+   ]
+  },
+  {
+   "w": "the mouse was afraid",
+   "ar": "كان الفأر خائفًا",
+   "img": "images/s04.jpg",
+   "crop": [
+    0.56,
+    0.63,
+    0.26
+   ]
+  },
+  {
+   "w": "please let me go",
+   "ar": "أرجوك، دعني أذهب",
+   "img": "images/s04.jpg",
+   "crop": [
+    0.62,
+    0.7,
+    0.34
+   ]
+  },
+  {
+   "w": "one day I will help you",
+   "ar": "في يوم من الأيام سأساعدك",
+   "img": "images/s05.jpg",
+   "crop": [
+    0.68,
+    0.67,
+    0.28
+   ]
+  },
+  {
+   "w": "the lion laughed",
+   "ar": "ضحك الأسد",
+   "img": "images/s05.jpg",
+   "crop": [
+    0.37,
+    0.28,
+    0.42
+   ]
+  },
+  {
+   "w": "you are too small",
+   "ar": "أنت صغير جدًّا",
+   "img": "images/s05.jpg",
+   "crop": [
+    0.68,
+    0.72,
+    0.34
+   ]
+  },
+  {
+   "w": "the mouse ran away fast",
+   "ar": "هرب الفأر مسرعًا",
+   "img": "images/s06.jpg",
+   "crop": [
+    0.58,
+    0.57,
+    0.3
+   ]
+  },
+  {
+   "w": "under the roots of a tree",
+   "ar": "تحت جذور شجرة",
+   "img": "images/s06.jpg",
+   "crop": [
+    0.88,
+    0.72,
+    0.4
+   ]
+  },
+  {
+   "w": "many days later",
+   "ar": "بعد أيام كثيرة",
+   "img": "images/s07.jpg",
+   "crop": [
+    0.3,
+    0.4,
+    0.46
+   ]
+  },
+  {
+   "w": "the net fell on the lion",
+   "ar": "سقطت الشبكة على الأسد",
+   "img": "images/s08.jpg",
+   "crop": [
+    0.42,
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "w": "he could not get out",
+   "ar": "لم يستطع الخروج",
+   "img": "images/s08.jpg",
+   "crop": [
+    0.45,
+    0.65,
+    0.4
+   ]
+  },
+  {
+   "w": "he roared and roared",
+   "ar": "زأر وزأر",
+   "img": "images/s08.jpg",
+   "crop": [
+    0.44,
+    0.42,
+    0.3
+   ]
+  },
+  {
+   "w": "heard the roar",
+   "ar": "سمع الزئير",
+   "img": "images/s09.jpg",
+   "crop": [
+    0.2,
+    0.32,
+    0.34
+   ]
+  },
+  {
+   "w": "through the grass",
+   "ar": "عبر العشب",
+   "img": "images/s09.jpg",
+   "crop": [
+    0.55,
+    0.86,
+    0.34
+   ]
+  },
+  {
+   "w": "he bit and bit",
+   "ar": "عضّ وعضّ",
+   "img": "images/s10.jpg",
+   "crop": [
+    0.42,
+    0.62,
+    0.28
+   ]
+  },
+  {
+   "w": "the rope broke",
+   "ar": "انقطع الحبل",
+   "img": "images/s10.jpg",
+   "crop": [
+    0.6,
+    0.8,
+    0.3
+   ]
+  },
+  {
+   "w": "you helped me",
+   "ar": "ساعدتني",
+   "img": "images/s11.jpg",
+   "crop": [
+    0.73,
+    0.68,
+    0.26
+   ]
+  },
+  {
+   "w": "they were friends",
+   "ar": "كانا صديقين",
+   "img": "images/s12.jpg",
+   "crop": [
+    0.52,
+    0.55,
+    0.6
+   ]
+  },
+  {
+   "w": "a small friend can be a big help",
+   "ar": "الصديق الصغير قد يكون عونًا كبيرًا",
+   "img": "images/s12.jpg",
+   "crop": [
+    0.58,
+    0.68,
+    0.3
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg",
+  "s09": "images/s09.jpg",
+  "s10": "images/s10.jpg",
+  "s11": "images/s11.jpg",
+  "s12": "images/s12.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3",
+  "s09": "audio/s09.mp3",
+  "s10": "audio/s10.mp3",
+  "s11": "audio/s11.mp3",
+  "s12": "audio/s12.mp3"
+ }
+}

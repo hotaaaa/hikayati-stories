@@ -10,6 +10,16 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/ugly-duckling/manifest.txt",
       "scenes": 12,
       "words": 25
+    },
+    {
+      "slug": "the-lion-and-the-mouse",
+      "titleAr": "الأسد والفأر",
+      "titleEn": "The Lion and the Mouse",
+      "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-lion-and-the-mouse/images/s01.jpg",
+      "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-lion-and-the-mouse/",
+      "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-lion-and-the-mouse/manifest.txt",
+      "scenes": 12,
+      "words": 25
     }
   ]
 }
