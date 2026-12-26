@@ -1,0 +1,348 @@
+{
+ "title": "The Ugly Duckling",
+ "title_ar": "الفرخ القبيح",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "Look! A big white bird looks down at the water. He is not a duck. What is he? Let's start at the beginning."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "Mother Duck made a nest by the water. She sat on five eggs. She sat and sat. The sun was warm and the wind was soft. She waited for her babies."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "One morning the eggs opened. Crack, crack, crack! Five little ducks came out. They were small and yellow and soft. Quack, quack, they said. Mother Duck was happy."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "But one egg was big. It did not open. Mother Duck waited. Then it opened too. A big grey bird came out. He was not yellow. He was grey and big and funny."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "The little ducks looked at him. You are too big, they said. You are grey. You are ugly. The grey bird looked at his brothers. He did not understand. He felt sad."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "He walked to the water. He looked down. A grey bird looked back at him. Is that me? he said. I am not like them. I am not like anybody."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "The hens saw him. Go away, they said. The cat saw him. Go away, she said. Nobody wanted the big grey bird. So he walked and walked, all alone."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "Autumn came. The leaves turned red and gold. Big white birds flew over the water. They had long necks and wide wings. They were beautiful. He watched them and wished."
+  },
+  {
+   "id": "s09",
+   "img": "images/s09.jpg",
+   "say": "Winter came. The water was cold. The wind was cold. The grass was cold. He hid under the tall grass and closed his eyes. He waited for the sun."
+  },
+  {
+   "id": "s10",
+   "img": "images/s10.jpg",
+   "say": "Spring came. The sun was warm again. The snow was gone. He opened his eyes and stood up. He felt big and strong."
+  },
+  {
+   "id": "s11",
+   "img": "images/s11.jpg",
+   "say": "He walked to the water and looked down. A big white bird looked back at him. It had a long neck and wide wings. It was beautiful. Is that me? he said. That is me!"
+  },
+  {
+   "id": "s12",
+   "img": "images/s12.jpg",
+   "say": "Two white swans came to him. You are one of us, they said. Come and fly with us. He opened his wide wings and flew. He was not an ugly duck. He was a beautiful swan."
+  }
+ ],
+ "words": [
+  {
+   "w": "looks down",
+   "ar": "ينظر إلى الأسفل",
+   "img": "images/s01.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "w": "by the water",
+   "ar": "بجانب الماء",
+   "img": "images/s02.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "w": "made a nest",
+   "ar": "بنَت عُشًّا",
+   "img": "images/s02.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "w": "sat on five eggs",
+   "ar": "جلست على خمس بيضات",
+   "img": "images/s02.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "w": "waited for her babies",
+   "ar": "انتظرت صغارها",
+   "img": "images/s02.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "w": "came out",
+   "ar": "خرجوا",
+   "img": "images/s03.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "w": "did not open",
+   "ar": "لم ينفتح",
+   "img": "images/s04.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "w": "a big grey bird",
+   "ar": "طائر رمادي كبير",
+   "img": "images/s04.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "w": "looked at him",
+   "ar": "نظروا إليه",
+   "img": "images/s05.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "w": "did not understand",
+   "ar": "لم يفهم",
+   "img": "images/s05.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "w": "felt sad",
+   "ar": "شعر بالحزن",
+   "img": "images/s05.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "w": "walked to the water",
+   "ar": "مشى إلى الماء",
+   "img": "images/s06.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "w": "Go away",
+   "ar": "ابتعد عني",
+   "img": "images/s07.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "w": "saw him",
+   "ar": "رأوه",
+   "img": "images/s07.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "w": "walked and walked",
+   "ar": "مشى ومشى",
+   "img": "images/s07.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "w": "all alone",
+   "ar": "وحده تمامًا",
+   "img": "images/s07.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "w": "flew over the water",
+   "ar": "طارت الطيور فوق الماء",
+   "img": "images/s08.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "w": "watched them and wished",
+   "ar": "نظر إليهم وتمنّى",
+   "img": "images/s08.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "w": "he hid",
+   "ar": "اختبأ",
+   "img": "images/s09.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "w": "under the tall grass",
+   "ar": "تحت العشب الطويل",
+   "img": "images/s09.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "w": "closed his eyes",
+   "ar": "أغمض عينيه",
+   "img": "images/s09.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "w": "stood up",
+   "ar": "وقف",
+   "img": "images/s10.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "w": "long neck and wide wings",
+   "ar": "رقبة طويلة وأجنحة عريضة",
+   "img": "images/s11.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "w": "come and fly with us",
+   "ar": "تعال وطِر معنا",
+   "img": "images/s12.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "w": "a beautiful swan",
+   "ar": "بجعة جميلة",
+   "img": "images/s12.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg",
+  "s09": "images/s09.jpg",
+  "s10": "images/s10.jpg",
+  "s11": "images/s11.jpg",
+  "s12": "images/s12.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3",
+  "s09": "audio/s09.mp3",
+  "s10": "audio/s10.mp3",
+  "s11": "audio/s11.mp3",
+  "s12": "audio/s12.mp3"
+ }
+}
