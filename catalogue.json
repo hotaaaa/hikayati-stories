@@ -55,6 +55,28 @@
       "scenes": 6,
       "words": 8,
       "version": 1
+    },
+    {
+      "slug": "the-dog-and-his-shadow",
+      "titleAr": "الكلب وظلّه",
+      "titleEn": "The Dog and His Shadow",
+      "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-dog-and-his-shadow/images/s01.jpg",
+      "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-dog-and-his-shadow/",
+      "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-dog-and-his-shadow/manifest.txt",
+      "scenes": 6,
+      "words": 8,
+      "version": 1
+    },
+    {
+      "slug": "the-two-goats",
+      "titleAr": "العنزان على الجسر",
+      "titleEn": "The Two Goats",
+      "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-two-goats/images/s01.jpg",
+      "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-two-goats/",
+      "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-two-goats/manifest.txt",
+      "scenes": 6,
+      "words": 8,
+      "version": 1
     }
   ]
 }

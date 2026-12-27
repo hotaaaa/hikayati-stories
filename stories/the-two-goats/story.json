@@ -1,0 +1,169 @@
+{
+ "title": "The Two Goats",
+ "title_ar": "العنزان على الجسر",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "Two goats walked to a bridge. The bridge was narrow."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "One goat came from the left. One goat came from the right."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "They met in the middle. Nobody wanted to go back."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "They pushed and pushed. The bridge was small."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "Both goats fell in the water. They were wet."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "The goats looked at each other. Next time one will wait."
+  }
+ ],
+ "words": [
+  {
+   "w": "goat",
+   "ar": "عنز",
+   "target": "goat",
+   "base": "",
+   "target_ar": "عنز",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.4,
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "w": "bridge",
+   "ar": "جسر",
+   "target": "bridge",
+   "base": "",
+   "target_ar": "جسر",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.65,
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "w": "narrow",
+   "ar": "ضيق",
+   "target": "narrow",
+   "base": "",
+   "target_ar": "ضيق",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.65,
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "w": "water",
+   "ar": "ماء",
+   "target": "water",
+   "base": "",
+   "target_ar": "ماء",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.5,
+    0.65,
+    0.45
+   ]
+  },
+  {
+   "w": "pushed (push)",
+   "ar": "دفع",
+   "target": "pushed",
+   "base": "push",
+   "target_ar": "دفع",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "w": "fell (fall)",
+   "ar": "سقط",
+   "target": "fell",
+   "base": "fall",
+   "target_ar": "سقط",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "w": "wet",
+   "ar": "مبتل",
+   "target": "wet",
+   "base": "",
+   "target_ar": "مبتل",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "w": "wait",
+   "ar": "ينتظر",
+   "target": "wait",
+   "base": "",
+   "target_ar": "ينتظر",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.45,
+    0.45,
+    0.35
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3"
+ },
+ "retired": []
+}

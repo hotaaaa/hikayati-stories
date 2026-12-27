@@ -1,0 +1,169 @@
+{
+ "title": "The Dog and His Shadow",
+ "title_ar": "الكلب وظلّه",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A dog had a big bone. He was happy."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "He walked by the water. He looked down."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "He saw a dog in the water. That dog had a bone too."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "The dog opened his mouth. He wanted that bone."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "His bone fell in the water. He lost it."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "The dog had no bone. He walked home hungry."
+  }
+ ],
+ "words": [
+  {
+   "w": "dog",
+   "ar": "كلب",
+   "target": "dog",
+   "base": "",
+   "target_ar": "كلب",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.5,
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "w": "bone",
+   "ar": "عظمة",
+   "target": "bone",
+   "base": "",
+   "target_ar": "عظمة",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.48,
+    0.35,
+    0.3
+   ]
+  },
+  {
+   "w": "water",
+   "ar": "ماء",
+   "target": "water",
+   "base": "",
+   "target_ar": "ماء",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.55,
+    0.6,
+    0.45
+   ]
+  },
+  {
+   "w": "looked (look)",
+   "ar": "نظر",
+   "target": "looked",
+   "base": "look",
+   "target_ar": "نظر",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "w": "saw (see)",
+   "ar": "رأى",
+   "target": "saw",
+   "base": "see",
+   "target_ar": "رأى",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.5,
+    0.55,
+    0.4
+   ]
+  },
+  {
+   "w": "opened (open)",
+   "ar": "فتح",
+   "target": "opened",
+   "base": "open",
+   "target_ar": "فتح",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.45,
+    0.35,
+    0.3
+   ]
+  },
+  {
+   "w": "mouth",
+   "ar": "فم",
+   "target": "mouth",
+   "base": "",
+   "target_ar": "فم",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.45,
+    0.32,
+    0.25
+   ]
+  },
+  {
+   "w": "hungry",
+   "ar": "جائع",
+   "target": "hungry",
+   "base": "",
+   "target_ar": "جائع",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.5,
+    0.45,
+    0.35
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3"
+ },
+ "retired": []
+}
