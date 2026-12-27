@@ -242,6 +242,17 @@
       "scenes": 10,
       "words": 12,
       "version": 1
+    },
+    {
+      "slug": "the-milkmaid-and-her-pail",
+      "titleAr": "بائعة الحليب والدلو",
+      "titleEn": "The Milkmaid and Her Pail",
+      "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-milkmaid-and-her-pail/images/s01.jpg",
+      "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-milkmaid-and-her-pail/",
+      "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-milkmaid-and-her-pail/manifest.txt",
+      "scenes": 10,
+      "words": 12,
+      "version": 1
     }
   ]
 }

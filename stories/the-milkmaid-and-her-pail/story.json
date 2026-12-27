@@ -1,0 +1,257 @@
+{
+ "title": "The Milkmaid and Her Pail",
+ "title_ar": "بائعة الحليب والدلو",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A milkmaid carried a pail of milk to the market."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "She walked along the road with the pail on her head."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "She began to dream."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "I will sell the milk and buy eggs."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "The eggs will hatch into chickens."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "I will sell the chickens at the market and buy a dress."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "I will wear it and everyone will look at me."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "She shook her head with joy. The pail fell."
+  },
+  {
+   "id": "s09",
+   "img": "images/s09.jpg",
+   "say": "The milk spilled on the road."
+  },
+  {
+   "id": "s10",
+   "img": "images/s10.jpg",
+   "say": "She had no milk, no eggs and no dress."
+  }
+ ],
+ "words": [
+  {
+   "w": "milkmaid",
+   "ar": "لبّانة",
+   "target": "milkmaid",
+   "base": "",
+   "target_ar": "لبّانة",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.31,
+    0.22,
+    0.3
+   ]
+  },
+  {
+   "w": "pail",
+   "ar": "دلو",
+   "target": "pail",
+   "base": "",
+   "target_ar": "دلو",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.36,
+    0.58,
+    0.26
+   ]
+  },
+  {
+   "w": "market",
+   "ar": "سوق",
+   "target": "market",
+   "base": "",
+   "target_ar": "سوق",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.535,
+    0.21,
+    0.26
+   ]
+  },
+  {
+   "w": "road",
+   "ar": "طريق",
+   "target": "road",
+   "base": "",
+   "target_ar": "طريق",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.3,
+    0.9,
+    0.3
+   ]
+  },
+  {
+   "w": "dream",
+   "ar": "حلم",
+   "target": "dream",
+   "base": "",
+   "target_ar": "حلم",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.35,
+    0.45,
+    0.3
+   ]
+  },
+  {
+   "w": "sell",
+   "ar": "يبيع",
+   "target": "sell",
+   "base": "",
+   "target_ar": "يبيع",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.35,
+    0.45,
+    0.3
+   ]
+  },
+  {
+   "w": "egg",
+   "ar": "بيضة",
+   "target": "egg",
+   "base": "",
+   "target_ar": "بيضة",
+   "from": [
+    "eggs"
+   ],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.6,
+    0.28,
+    0.3
+   ]
+  },
+  {
+   "w": "hatch",
+   "ar": "يفقس",
+   "target": "hatch",
+   "base": "",
+   "target_ar": "يفقس",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.6,
+    0.35,
+    0.26
+   ]
+  },
+  {
+   "w": "chicken",
+   "ar": "فرخ",
+   "target": "chicken",
+   "base": "",
+   "target_ar": "فرخ",
+   "from": [
+    "chickens"
+   ],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.67,
+    0.22,
+    0.26
+   ]
+  },
+  {
+   "w": "dress",
+   "ar": "فستان",
+   "target": "dress",
+   "base": "",
+   "target_ar": "فستان",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.63,
+    0.4,
+    0.34
+   ]
+  },
+  {
+   "w": "spilled (spill)",
+   "ar": "انسكب",
+   "target": "spilled",
+   "base": "spill",
+   "target_ar": "انسكب",
+   "from": [],
+   "img": "images/s09.jpg",
+   "crop": [
+    0.55,
+    0.85,
+    0.34
+   ]
+  },
+  {
+   "w": "milk",
+   "ar": "حليب",
+   "target": "milk",
+   "base": "",
+   "target_ar": "حليب",
+   "from": [],
+   "img": "images/s09.jpg",
+   "crop": [
+    0.68,
+    0.9,
+    0.32
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg",
+  "s09": "images/s09.jpg",
+  "s10": "images/s10.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3",
+  "s09": "audio/s09.mp3",
+  "s10": "audio/s10.mp3"
+ },
+ "retired": []
+}
