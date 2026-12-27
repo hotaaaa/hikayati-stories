@@ -67,33 +67,23 @@
  ],
  "words": [
   {
-   "w": "in the forest",
-   "ar": "في الغابة",
-   "target": "in",
-   "target_ar": "في",
+   "w": "lived (live)",
+   "ar": "عاش",
+   "target": "lived",
+   "base": "live",
+   "target_ar": "عاش",
    "img": "images/s01.jpg",
    "crop": [
-    0.4,
-    0.45,
-    0.55
+    0.42,
+    0.48,
+    0.5
    ]
   },
   {
-   "w": "very fast",
-   "ar": "سريع جدًّا",
-   "target": "fast",
-   "target_ar": "سريع",
-   "img": "images/s01.jpg",
-   "crop": [
-    0.4,
-    0.5,
-    0.45
-   ]
-  },
-  {
-   "w": "ran all day",
-   "ar": "ركض طوال اليوم",
+   "w": "ran (run)",
+   "ar": "ركض",
    "target": "ran",
+   "base": "run",
    "target_ar": "ركض",
    "img": "images/s01.jpg",
    "crop": [
@@ -103,33 +93,10 @@
    ]
   },
   {
-   "w": "near the river",
-   "ar": "قرب النهر",
-   "target": "near",
-   "target_ar": "قرب",
-   "img": "images/s02.jpg",
-   "crop": [
-    0.72,
-    0.45,
-    0.4
-   ]
-  },
-  {
-   "w": "was slow",
-   "ar": "كانت بطيئة",
-   "target": "slow",
-   "target_ar": "بطيء",
-   "img": "images/s02.jpg",
-   "crop": [
-    0.42,
-    0.55,
-    0.4
-   ]
-  },
-  {
-   "w": "walked and walked",
-   "ar": "مشت ومشت",
+   "w": "walked (walk)",
+   "ar": "مشى",
    "target": "walked",
+   "base": "walk",
    "target_ar": "مشى",
    "img": "images/s02.jpg",
    "crop": [
@@ -139,9 +106,10 @@
    ]
   },
   {
-   "w": "saw the tortoise",
-   "ar": "رأى السلحفاة",
+   "w": "saw (see)",
+   "ar": "رأى",
    "target": "saw",
+   "base": "see",
    "target_ar": "رأى",
    "img": "images/s03.jpg",
    "crop": [
@@ -151,129 +119,36 @@
    ]
   },
   {
-   "w": "have a race",
-   "ar": "نتسابق",
-   "target": "race",
-   "target_ar": "سباق",
-   "img": "images/s04.jpg",
-   "crop": [
-    0.3,
-    0.58,
-    0.34
-   ]
-  },
-  {
-   "w": "the hare laughed",
-   "ar": "ضحك الأرنب",
+   "w": "laughed (laugh)",
+   "ar": "ضحك",
    "target": "laughed",
+   "base": "laugh",
    "target_ar": "ضحك",
    "img": "images/s04.jpg",
    "crop": [
-    0.68,
-    0.3,
-    0.38
+    0.66,
+    0.36,
+    0.42
    ]
   },
   {
-   "w": "was gone",
-   "ar": "اختفى",
-   "target": "gone",
-   "target_ar": "اختفى",
-   "img": "images/s05.jpg",
-   "crop": [
-    0.4,
-    0.62,
-    0.3
-   ]
-  },
-  {
-   "w": "walked slowly",
-   "ar": "مشت ببطء",
-   "target": "slowly",
-   "target_ar": "ببطء",
-   "img": "images/s05.jpg",
-   "crop": [
-    0.78,
-    0.58,
-    0.36
-   ]
-  },
-  {
-   "w": "looked back",
-   "ar": "نظر إلى الوراء",
-   "target": "back",
-   "target_ar": "إلى الوراء",
-   "img": "images/s06.jpg",
-   "crop": [
-    0.63,
-    0.35,
-    0.35
-   ]
-  },
-  {
-   "w": "could not see",
-   "ar": "لم يرَ",
-   "target": "see",
-   "target_ar": "يرى",
-   "img": "images/s06.jpg",
-   "crop": [
-    0.3,
-    0.55,
-    0.45
-   ]
-  },
-  {
-   "w": "rest a little",
-   "ar": "أستريح قليلًا",
-   "target": "rest",
-   "target_ar": "يستريح",
-   "img": "images/s06.jpg",
-   "crop": [
-    0.63,
-    0.5,
-    0.4
-   ]
-  },
-  {
-   "w": "under a tree",
-   "ar": "تحت شجرة",
-   "target": "under",
-   "target_ar": "تحت",
+   "w": "sat (sit)",
+   "ar": "جلس",
+   "target": "sat",
+   "base": "sit",
+   "target_ar": "جلس",
    "img": "images/s07.jpg",
    "crop": [
     0.4,
-    0.42,
-    0.45
+    0.45,
+    0.5
    ]
   },
   {
-   "w": "fell asleep",
-   "ar": "نام",
-   "target": "asleep",
-   "target_ar": "نائم",
-   "img": "images/s07.jpg",
-   "crop": [
-    0.33,
-    0.52,
-    0.3
-   ]
-  },
-  {
-   "w": "step by step",
-   "ar": "خطوة بخطوة",
-   "target": "step",
-   "target_ar": "خطوة",
-   "img": "images/s08.jpg",
-   "crop": [
-    0.55,
-    0.72,
-    0.28
-   ]
-  },
-  {
-   "w": "did not stop",
-   "ar": "لم تتوقف",
+   "w": "stop",
+   "ar": "يتوقف",
    "target": "stop",
+   "base": "",
    "target_ar": "يتوقف",
    "img": "images/s08.jpg",
    "crop": [
@@ -283,9 +158,10 @@
    ]
   },
   {
-   "w": "passed the tree",
-   "ar": "مرّت بالشجرة",
+   "w": "passed (pass)",
+   "ar": "مرّ",
    "target": "passed",
+   "base": "pass",
    "target_ar": "مرّ",
    "img": "images/s08.jpg",
    "crop": [
@@ -295,33 +171,10 @@
    ]
   },
   {
-   "w": "woke up",
-   "ar": "استيقظ",
-   "target": "woke up",
-   "target_ar": "استيقظ",
-   "img": "images/s09.jpg",
-   "crop": [
-    0.25,
-    0.42,
-    0.42
-   ]
-  },
-  {
-   "w": "as fast as",
-   "ar": "بأسرع ما",
-   "target": "as fast as",
-   "target_ar": "بأسرع ما",
-   "img": "images/s10.jpg",
-   "crop": [
-    0.33,
-    0.5,
-    0.45
-   ]
-  },
-  {
-   "w": "crossed the line",
-   "ar": "عبرت الخط",
+   "w": "crossed (cross)",
+   "ar": "عبر",
    "target": "crossed",
+   "base": "cross",
    "target_ar": "عبر",
    "img": "images/s11.jpg",
    "crop": [
@@ -331,21 +184,10 @@
    ]
   },
   {
-   "w": "too late",
-   "ar": "فات الأوان",
-   "target": "late",
-   "target_ar": "متأخّر",
-   "img": "images/s11.jpg",
-   "crop": [
-    0.22,
-    0.45,
-    0.35
-   ]
-  },
-  {
-   "w": "learned a lesson",
-   "ar": "تعلّم درسًا",
+   "w": "learned (learn)",
+   "ar": "تعلّم",
    "target": "learned",
+   "base": "learn",
    "target_ar": "تعلّم",
    "img": "images/s12.jpg",
    "crop": [
@@ -355,15 +197,198 @@
    ]
   },
   {
-   "w": "wins the race",
-   "ar": "يفوز في السباق",
+   "w": "wins (win)",
+   "ar": "يفوز",
    "target": "wins",
+   "base": "win",
    "target_ar": "يفوز",
    "img": "images/s12.jpg",
    "crop": [
     0.5,
     0.55,
     0.55
+   ]
+  },
+  {
+   "w": "hare",
+   "ar": "أرنب",
+   "target": "hare",
+   "base": "",
+   "target_ar": "أرنب",
+   "img": "images/s01.jpg",
+   "crop": [
+    0.4,
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "w": "tortoise",
+   "ar": "سلحفاة",
+   "target": "tortoise",
+   "base": "",
+   "target_ar": "سلحفاة",
+   "img": "images/s02.jpg",
+   "crop": [
+    0.42,
+    0.55,
+    0.42
+   ]
+  },
+  {
+   "w": "forest",
+   "ar": "غابة",
+   "target": "forest",
+   "base": "",
+   "target_ar": "غابة",
+   "img": "images/s01.jpg",
+   "crop": [
+    0.55,
+    0.35,
+    0.6
+   ]
+  },
+  {
+   "w": "river",
+   "ar": "نهر",
+   "target": "river",
+   "base": "",
+   "target_ar": "نهر",
+   "img": "images/s02.jpg",
+   "crop": [
+    0.72,
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "w": "tree",
+   "ar": "شجرة",
+   "target": "tree",
+   "base": "",
+   "target_ar": "شجرة",
+   "img": "images/s07.jpg",
+   "crop": [
+    0.15,
+    0.3,
+    0.4
+   ]
+  },
+  {
+   "w": "race",
+   "ar": "سباق",
+   "target": "race",
+   "base": "",
+   "target_ar": "سباق",
+   "img": "images/s04.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "w": "line",
+   "ar": "خط",
+   "target": "line",
+   "base": "",
+   "target_ar": "خط",
+   "img": "images/s09.jpg",
+   "crop": [
+    0.85,
+    0.45,
+    0.35
+   ]
+  },
+  {
+   "w": "lesson",
+   "ar": "درس",
+   "target": "lesson",
+   "base": "",
+   "target_ar": "درس",
+   "img": "images/s12.jpg",
+   "crop": [
+    0.58,
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "w": "fast",
+   "ar": "سريع",
+   "target": "fast",
+   "base": "",
+   "target_ar": "سريع",
+   "img": "images/s01.jpg",
+   "crop": [
+    0.4,
+    0.52,
+    0.45
+   ]
+  },
+  {
+   "w": "slow",
+   "ar": "بطيء",
+   "target": "slow",
+   "base": "",
+   "target_ar": "بطيء",
+   "img": "images/s02.jpg",
+   "crop": [
+    0.42,
+    0.58,
+    0.36
+   ]
+  },
+  {
+   "w": "steady",
+   "ar": "ثابت",
+   "target": "steady",
+   "base": "",
+   "target_ar": "ثابت",
+   "img": "images/s12.jpg",
+   "crop": [
+    0.38,
+    0.6,
+    0.4
+   ]
+  },
+  {
+   "w": "near",
+   "ar": "قرب",
+   "target": "near",
+   "base": "",
+   "target_ar": "قرب",
+   "img": "images/s02.jpg",
+   "crop": [
+    0.68,
+    0.45,
+    0.42
+   ]
+  },
+  {
+   "w": "under",
+   "ar": "تحت",
+   "target": "under",
+   "base": "",
+   "target_ar": "تحت",
+   "img": "images/s07.jpg",
+   "crop": [
+    0.4,
+    0.42,
+    0.45
+   ]
+  },
+  {
+   "w": "in",
+   "ar": "في",
+   "target": "in",
+   "base": "",
+   "target_ar": "في",
+   "img": "images/s01.jpg",
+   "crop": [
+    0.48,
+    0.45,
+    0.5
    ]
   }
  ],

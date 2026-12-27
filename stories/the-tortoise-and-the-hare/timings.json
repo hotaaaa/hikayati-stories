@@ -56,488 +56,278 @@
    }
   ]
  },
- "k_intheforest": {
-  "dur": 2.208,
-  "text": "In the forest.",
+ "k_lived": {
+  "dur": 1.872,
+  "text": "Lived.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.203,
-    "w": "In"
-   },
-   {
-    "t": 0.326,
-    "d": 0.102,
-    "w": "the"
-   },
-   {
-    "t": 0.442,
-    "d": 0.756,
-    "w": "forest"
+    "d": 0.77,
+    "w": "Lived"
    }
   ]
  },
- "k_veryfast": {
-  "dur": 2.304,
-  "text": "Very fast.",
+ "k_ran": {
+  "dur": 1.872,
+  "text": "Ran.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.48,
-    "w": "Very"
-   },
-   {
-    "t": 0.602,
     "d": 0.698,
-    "w": "fast"
-   }
-  ]
- },
- "k_ranallday": {
-  "dur": 2.376,
-  "text": "Ran all day.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.509,
     "w": "Ran"
-   },
-   {
-    "t": 0.631,
-    "d": 0.233,
-    "w": "all"
-   },
-   {
-    "t": 0.878,
-    "d": 0.48,
-    "w": "day"
    }
   ]
  },
- "k_neartheriver": {
-  "dur": 2.16,
-  "text": "Near the river.",
+ "k_walked": {
+  "dur": 1.872,
+  "text": "Walked.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.363,
-    "w": "Near"
-   },
-   {
-    "t": 0.486,
-    "d": 0.131,
-    "w": "the"
-   },
-   {
-    "t": 0.631,
-    "d": 0.523,
-    "w": "river"
-   }
-  ]
- },
- "k_wasslow": {
-  "dur": 2.04,
-  "text": "Was slow.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.291,
-    "w": "Was"
-   },
-   {
-    "t": 0.413,
-    "d": 0.625,
-    "w": "slow"
-   }
-  ]
- },
- "k_walkedandwalked": {
-  "dur": 2.328,
-  "text": "Walked and walked.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.494,
+    "d": 0.698,
     "w": "Walked"
-   },
-   {
-    "t": 0.617,
-    "d": 0.116,
-    "w": "and"
-   },
-   {
-    "t": 0.748,
-    "d": 0.567,
-    "w": "walked"
    }
   ]
  },
- "k_sawthetortoise": {
-  "dur": 2.4,
-  "text": "Saw the tortoise.",
+ "k_saw": {
+  "dur": 1.872,
+  "text": "Saw.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.392,
-    "w": "Saw"
-   },
-   {
-    "t": 0.515,
-    "d": 0.131,
-    "w": "the"
-   },
-   {
-    "t": 0.66,
-    "d": 0.727,
-    "w": "tortoise"
-   }
-  ]
- },
- "k_havearace": {
-  "dur": 2.112,
-  "text": "Have a race.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.262,
-    "w": "Have"
-   },
-   {
-    "t": 0.384,
-    "d": 0.058,
-    "w": "a"
-   },
-   {
-    "t": 0.457,
-    "d": 0.64,
-    "w": "race"
-   }
-  ]
- },
- "k_theharelaughed": {
-  "dur": 2.28,
-  "text": "The hare laughed.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.174,
-    "w": "The"
-   },
-   {
-    "t": 0.297,
-    "d": 0.349,
-    "w": "hare"
-   },
-   {
-    "t": 0.66,
-    "d": 0.61,
-    "w": "laughed"
-   }
-  ]
- },
- "k_wasgone": {
-  "dur": 1.992,
-  "text": "Was gone.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.291,
-    "w": "Was"
-   },
-   {
-    "t": 0.413,
-    "d": 0.552,
-    "w": "gone"
-   }
-  ]
- },
- "k_walkedslowly": {
-  "dur": 2.28,
-  "text": "Walked slowly.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.451,
-    "w": "Walked"
-   },
-   {
-    "t": 0.573,
-    "d": 0.683,
-    "w": "slowly"
-   }
-  ]
- },
- "k_lookedback": {
-  "dur": 2.088,
-  "text": "Looked back.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.407,
-    "w": "Looked"
-   },
-   {
-    "t": 0.53,
-    "d": 0.538,
-    "w": "back"
-   }
-  ]
- },
- "k_couldnotsee": {
-  "dur": 2.16,
-  "text": "Could not see.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.233,
-    "w": "Could"
-   },
-   {
-    "t": 0.355,
-    "d": 0.291,
-    "w": "not"
-   },
-   {
-    "t": 0.66,
-    "d": 0.48,
-    "w": "see"
-   }
-  ]
- },
- "k_restalittle": {
-  "dur": 2.088,
-  "text": "Rest a little.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.421,
-    "w": "Rest"
-   },
-   {
-    "t": 0.544,
-    "d": 0.073,
-    "w": "a"
-   },
-   {
-    "t": 0.631,
-    "d": 0.451,
-    "w": "little"
-   }
-  ]
- },
- "k_underatree": {
-  "dur": 2.208,
-  "text": "Under a tree.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.407,
-    "w": "Under"
-   },
-   {
-    "t": 0.53,
-    "d": 0.073,
-    "w": "a"
-   },
-   {
-    "t": 0.617,
-    "d": 0.552,
-    "w": "tree"
-   }
-  ]
- },
- "k_fellasleep": {
-  "dur": 2.184,
-  "text": "Fell asleep.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.334,
-    "w": "Fell"
-   },
-   {
-    "t": 0.457,
     "d": 0.712,
-    "w": "asleep"
+    "w": "Saw"
    }
   ]
  },
- "k_stepbystep": {
-  "dur": 2.424,
-  "text": "Step by step.",
+ "k_laughed": {
+  "dur": 1.92,
+  "text": "Laughed.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.451,
-    "w": "Step"
-   },
-   {
-    "t": 0.573,
-    "d": 0.189,
-    "w": "by"
-   },
-   {
-    "t": 0.777,
-    "d": 0.61,
-    "w": "step"
+    "d": 0.814,
+    "w": "Laughed"
    }
   ]
  },
- "k_didnotstop": {
-  "dur": 2.328,
-  "text": "Did not stop.",
+ "k_sat": {
+  "dur": 2.112,
+  "text": "Sat.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.262,
-    "w": "Did"
-   },
-   {
-    "t": 0.384,
-    "d": 0.291,
-    "w": "not"
-   },
-   {
-    "t": 0.69,
-    "d": 0.625,
-    "w": "stop"
+    "d": 0.988,
+    "w": "Sat."
    }
   ]
  },
- "k_passedthetree": {
-  "dur": 2.232,
-  "text": "Passed the tree.",
+ "k_stop": {
+  "dur": 1.896,
+  "text": "Stop.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.465,
+    "d": 0.785,
+    "w": "Stop"
+   }
+  ]
+ },
+ "k_passed": {
+  "dur": 1.896,
+  "text": "Passed.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.785,
     "w": "Passed"
-   },
-   {
-    "t": 0.588,
-    "d": 0.102,
-    "w": "the"
-   },
-   {
-    "t": 0.704,
-    "d": 0.523,
-    "w": "tree"
    }
   ]
  },
- "k_wokeup": {
-  "dur": 1.992,
-  "text": "Woke up.",
+ "k_crossed": {
+  "dur": 1.872,
+  "text": "Crossed.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.392,
-    "w": "Woke"
-   },
-   {
-    "t": 0.515,
-    "d": 0.465,
-    "w": "up"
-   }
-  ]
- },
- "k_asfastas": {
-  "dur": 2.352,
-  "text": "As fast as.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.276,
-    "w": "As"
-   },
-   {
-    "t": 0.399,
-    "d": 0.451,
-    "w": "fast"
-   },
-   {
-    "t": 0.864,
-    "d": 0.48,
-    "w": "as"
-   }
-  ]
- },
- "k_crossedtheline": {
-  "dur": 2.28,
-  "text": "Crossed the line.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.494,
+    "d": 0.77,
     "w": "Crossed"
-   },
-   {
-    "t": 0.617,
-    "d": 0.116,
-    "w": "the"
-   },
-   {
-    "t": 0.748,
-    "d": 0.523,
-    "w": "line"
    }
   ]
  },
- "k_toolate": {
-  "dur": 1.944,
-  "text": "Too late.",
+ "k_learned": {
+  "dur": 1.896,
+  "text": "Learned.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.305,
-    "w": "Too"
-   },
-   {
-    "t": 0.428,
-    "d": 0.509,
-    "w": "late"
-   }
-  ]
- },
- "k_learnedalesson": {
-  "dur": 2.28,
-  "text": "Learned a lesson.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.436,
+    "d": 0.785,
     "w": "Learned"
-   },
-   {
-    "t": 0.559,
-    "d": 0.058,
-    "w": "a"
-   },
-   {
-    "t": 0.631,
-    "d": 0.625,
-    "w": "lesson"
    }
   ]
  },
- "k_winstherace": {
-  "dur": 2.328,
-  "text": "Wins the race.",
+ "k_wins": {
+  "dur": 1.872,
+  "text": "Wins.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.451,
+    "d": 0.77,
     "w": "Wins"
-   },
+   }
+  ]
+ },
+ "k_hare": {
+  "dur": 1.872,
+  "text": "Hare.",
+  "words": [
    {
-    "t": 0.573,
-    "d": 0.131,
-    "w": "the"
-   },
+    "t": 0.108,
+    "d": 0.654,
+    "w": "Hare"
+   }
+  ]
+ },
+ "k_tortoise": {
+  "dur": 1.968,
+  "text": "Tortoise.",
+  "words": [
    {
-    "t": 0.719,
-    "d": 0.596,
-    "w": "race"
+    "t": 0.108,
+    "d": 0.858,
+    "w": "Tortoise"
+   }
+  ]
+ },
+ "k_forest": {
+  "dur": 1.992,
+  "text": "Forest.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.887,
+    "w": "Forest"
+   }
+  ]
+ },
+ "k_river": {
+  "dur": 1.872,
+  "text": "River.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.712,
+    "w": "River"
+   }
+  ]
+ },
+ "k_tree": {
+  "dur": 1.872,
+  "text": "Tree.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.61,
+    "w": "Tree"
+   }
+  ]
+ },
+ "k_race": {
+  "dur": 1.896,
+  "text": "Race.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.785,
+    "w": "Race"
+   }
+  ]
+ },
+ "k_line": {
+  "dur": 1.872,
+  "text": "Line.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.712,
+    "w": "Line"
+   }
+  ]
+ },
+ "k_lesson": {
+  "dur": 1.896,
+  "text": "Lesson.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.785,
+    "w": "Lesson"
+   }
+  ]
+ },
+ "k_fast": {
+  "dur": 1.968,
+  "text": "Fast.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.858,
+    "w": "Fast"
+   }
+  ]
+ },
+ "k_slow": {
+  "dur": 1.896,
+  "text": "Slow.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.785,
+    "w": "Slow"
+   }
+  ]
+ },
+ "k_steady": {
+  "dur": 1.896,
+  "text": "Steady.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.785,
+    "w": "Steady"
+   }
+  ]
+ },
+ "k_near": {
+  "dur": 1.872,
+  "text": "Near.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.683,
+    "w": "Near"
+   }
+  ]
+ },
+ "k_under": {
+  "dur": 1.872,
+  "text": "Under.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.625,
+    "w": "Under"
+   }
+  ]
+ },
+ "k_in": {
+  "dur": 1.872,
+  "text": "In.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.567,
+    "w": "In"
    }
   ]
  },
