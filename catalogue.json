@@ -132,6 +132,17 @@
       "scenes": 6,
       "words": 8,
       "version": 1
+    },
+    {
+      "slug": "the-ant-and-the-grasshopper",
+      "titleAr": "النملة والجراد",
+      "titleEn": "The Ant and the Grasshopper",
+      "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-ant-and-the-grasshopper/images/s01.jpg",
+      "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-ant-and-the-grasshopper/",
+      "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-ant-and-the-grasshopper/manifest.txt",
+      "scenes": 6,
+      "words": 8,
+      "version": 1
     }
   ]
 }

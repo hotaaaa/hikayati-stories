@@ -1,0 +1,32 @@
+[
+ {
+  "q": "It was summer, and the ant worked all day.",
+  "a": "T",
+  "why": "كان الصيف، وكانت النملة تعمل طوال اليوم.",
+  "alt": "The ant worked in the summer."
+ },
+ {
+  "q": "The grasshopper worked all summer.",
+  "a": "F",
+  "why": "الجرادة كانت تلعب طوال اليوم، ولم تعمل.",
+  "alt": "The grasshopper played all summer."
+ },
+ {
+  "q": "The grasshopper played in the grass.",
+  "a": "T",
+  "why": "جلست الجرادة في العشب تلعب، ودعت النملة إلى اللعب.",
+  "alt": "The grasshopper had fun in the grass."
+ },
+ {
+  "q": "In the winter the ant was hungry.",
+  "a": "F",
+  "why": "الجرادة هي التي كانت تشعر بالبرد والجوع في الشتاء، لا النملة.",
+  "alt": "The grasshopper was cold and hungry in winter."
+ },
+ {
+  "q": "The ant gave the grasshopper food.",
+  "a": "T",
+  "why": "أعطتها النملة طعامًا، وعملت هي أيضًا في الصيف التالي.",
+  "alt": "The ant helped the grasshopper."
+ }
+]

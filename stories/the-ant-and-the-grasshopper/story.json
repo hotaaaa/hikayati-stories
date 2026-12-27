@@ -1,0 +1,169 @@
+{
+ "title": "The Ant and the Grasshopper",
+ "title_ar": "النملة والجراد",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "It was summer. An ant worked all day."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "A grasshopper sat in the grass. She played all day."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "The grasshopper said, Come and play. The ant said, I have work."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "The ant carried food to her home. She worked every day."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "Then winter came. The grasshopper was cold and hungry."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "The ant gave her food. Next summer she worked too."
+  }
+ ],
+ "words": [
+  {
+   "w": "ant",
+   "ar": "نملة",
+   "target": "ant",
+   "base": "",
+   "target_ar": "نملة",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.55,
+    0.6,
+    0.35
+   ]
+  },
+  {
+   "w": "summer",
+   "ar": "صيف",
+   "target": "summer",
+   "base": "",
+   "target_ar": "صيف",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.8,
+    0.2,
+    0.35
+   ]
+  },
+  {
+   "w": "grasshopper",
+   "ar": "جرادة",
+   "target": "grasshopper",
+   "base": "",
+   "target_ar": "جرادة",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.3,
+    0.45,
+    0.45
+   ]
+  },
+  {
+   "w": "played (play)",
+   "ar": "لعب",
+   "target": "played",
+   "base": "play",
+   "target_ar": "لعب",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.38,
+    0.52,
+    0.4
+   ]
+  },
+  {
+   "w": "worked (work)",
+   "ar": "عمل",
+   "target": "worked",
+   "base": "work",
+   "target_ar": "عمل",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.45,
+    0.55,
+    0.35
+   ]
+  },
+  {
+   "w": "food",
+   "ar": "طعام",
+   "target": "food",
+   "base": "",
+   "target_ar": "طعام",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.4,
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "w": "winter",
+   "ar": "شتاء",
+   "target": "winter",
+   "base": "",
+   "target_ar": "شتاء",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.5,
+    0.28,
+    0.45
+   ]
+  },
+  {
+   "w": "cold",
+   "ar": "بارد",
+   "target": "cold",
+   "base": "",
+   "target_ar": "بارد",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.42,
+    0.5,
+    0.4
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3"
+ },
+ "retired": []
+}
