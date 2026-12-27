@@ -1,0 +1,38 @@
+[
+ {
+  "q": "A little red hen had some wheat.",
+  "a": "T",
+  "why": "عاشت دجاجة صغيرة حمراء في حظيرة في مزرعة، وكان عندها بعض القمح.",
+  "alt": "The hen had wheat on the farm."
+ },
+ {
+  "q": "The duck and the pig planted the seeds for the hen.",
+  "a": "F",
+  "why": "سألت الدجاجة البطة والخنزير أن يزرعا البذور، فقالا: لا.",
+  "alt": "The duck and the pig both said no."
+ },
+ {
+  "q": "The hen planted the seeds by herself.",
+  "a": "T",
+  "why": "زرعت الدجاجة البذور بنفسها.",
+  "alt": "The hen did the planting alone."
+ },
+ {
+  "q": "The hen carried the wheat to the mill.",
+  "a": "T",
+  "why": "حملت الدجاجة القمح إلى الطاحونة، فصار طحينًا.",
+  "alt": "The wheat went to the mill."
+ },
+ {
+  "q": "The cat baked the bread.",
+  "a": "F",
+  "why": "الدجاجة هي التي خبزت الخبز بنفسها.",
+  "alt": "The hen baked the bread."
+ },
+ {
+  "q": "The hen ate the loaf by herself.",
+  "a": "T",
+  "why": "أكلت الدجاجة الرغيف بنفسها، لأنها عملت كل العمل.",
+  "alt": "Nobody shared the loaf with her."
+ }
+]

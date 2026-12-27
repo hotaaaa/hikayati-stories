@@ -187,6 +187,28 @@
       "scenes": 8,
       "words": 10,
       "version": 1
+    },
+    {
+      "slug": "the-little-red-hen",
+      "titleAr": "الدجاجة الصغيرة الحمراء",
+      "titleEn": "The Little Red Hen",
+      "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-little-red-hen/images/s01.jpg",
+      "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-little-red-hen/",
+      "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-little-red-hen/manifest.txt",
+      "scenes": 8,
+      "words": 10,
+      "version": 1
+    },
+    {
+      "slug": "the-bear-and-the-bees",
+      "titleAr": "الدبّ والنحل",
+      "titleEn": "The Bear and the Bees",
+      "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-bear-and-the-bees/images/s01.jpg",
+      "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-bear-and-the-bees/",
+      "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-bear-and-the-bees/manifest.txt",
+      "scenes": 8,
+      "words": 10,
+      "version": 1
     }
   ]
 }

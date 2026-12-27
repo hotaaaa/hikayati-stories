@@ -1,0 +1,213 @@
+{
+ "title": "The Bear and the Bees",
+ "title_ar": "الدبّ والنحل",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A big brown bear walked in the forest."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "He saw a hive high in a tree."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "The bear put his nose in the hive. He wanted the honey."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "The bees came out. They were angry. They made a loud buzz."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "The bees stung his nose. The bear fell back on the grass."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "He put his nose in the river. The water was cool."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "The bees flew back to the hive."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "The bear sat down and touched his nose. He learned to be careful."
+  }
+ ],
+ "words": [
+  {
+   "w": "bear",
+   "ar": "دبّ",
+   "target": "bear",
+   "base": "",
+   "target_ar": "دبّ",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.3,
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "w": "brown",
+   "ar": "بني",
+   "target": "brown",
+   "base": "",
+   "target_ar": "بني",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  },
+  {
+   "w": "hive",
+   "ar": "خلية",
+   "target": "hive",
+   "base": "",
+   "target_ar": "خلية",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.8,
+    0.25,
+    0.3
+   ]
+  },
+  {
+   "w": "nose",
+   "ar": "أنف",
+   "target": "nose",
+   "base": "",
+   "target_ar": "أنف",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.65,
+    0.24,
+    0.22
+   ]
+  },
+  {
+   "w": "honey",
+   "ar": "عسل",
+   "target": "honey",
+   "base": "",
+   "target_ar": "عسل",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.75,
+    0.18,
+    0.26
+   ]
+  },
+  {
+   "w": "bee",
+   "ar": "نحلة",
+   "target": "bee",
+   "base": "",
+   "target_ar": "نحلة",
+   "from": [
+    "bees"
+   ],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.55,
+    0.35,
+    0.25
+   ]
+  },
+  {
+   "w": "buzz",
+   "ar": "طنين",
+   "target": "buzz",
+   "base": "",
+   "target_ar": "طنين",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.7,
+    0.45,
+    0.35
+   ]
+  },
+  {
+   "w": "angry",
+   "ar": "غاضب",
+   "target": "angry",
+   "base": "",
+   "target_ar": "غاضب",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.35,
+    0.4,
+    0.3
+   ]
+  },
+  {
+   "w": "stung (sting)",
+   "ar": "لدغ",
+   "target": "stung",
+   "base": "sting",
+   "target_ar": "لدغ",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  },
+  {
+   "w": "careful",
+   "ar": "حذر",
+   "target": "careful",
+   "base": "",
+   "target_ar": "حذر",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.4,
+    0.45,
+    0.3
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3"
+ },
+ "retired": []
+}

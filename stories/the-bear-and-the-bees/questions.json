@@ -1,0 +1,38 @@
+[
+ {
+  "q": "A big brown bear walked in the forest.",
+  "a": "T",
+  "why": "مشى دبّ كبير بني في الغابة.",
+  "alt": "The bear was in the forest."
+ },
+ {
+  "q": "The bear found the hive on the ground.",
+  "a": "F",
+  "why": "رأى الدبّ الخلية عالية في شجرة، لا على الأرض.",
+  "alt": "The hive was high in a tree."
+ },
+ {
+  "q": "The bear wanted the honey in the hive.",
+  "a": "T",
+  "why": "أدخل الدبّ أنفه في الخلية لأنه كان يريد العسل.",
+  "alt": "The bear was after the honey."
+ },
+ {
+  "q": "The bees were happy to see the bear.",
+  "a": "F",
+  "why": "خرجت النحلات وهي غاضبة، وأصدرت طنينًا عاليًا.",
+  "alt": "The bees were angry."
+ },
+ {
+  "q": "The bees stung the bear's nose.",
+  "a": "T",
+  "why": "لدغت النحلات أنف الدبّ، فسقط على العشب.",
+  "alt": "The bear's nose was stung."
+ },
+ {
+  "q": "The bear got the honey in the end.",
+  "a": "F",
+  "why": "لم يحصل الدبّ على العسل، بل جلس يتعلّم أن يكون حذرًا.",
+  "alt": "The bear went away without honey."
+ }
+]

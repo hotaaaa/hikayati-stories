@@ -1,0 +1,213 @@
+{
+ "title": "The Little Red Hen",
+ "title_ar": "الدجاجة الصغيرة الحمراء",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A little red hen lived in a barn on a farm. She had some wheat."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "She asked the duck and the pig, Will you plant the seeds? They said, No."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "So the hen planted the seeds by herself."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "The wheat grew tall. The hen cut it by herself."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "She carried the wheat to the mill. The mill made flour."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "The hen baked bread by herself."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "The duck, the pig and the cat sat at the table. The hen said, I did all the work."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "So the hen ate the loaf by herself. She was happy."
+  }
+ ],
+ "words": [
+  {
+   "w": "hen",
+   "ar": "دجاجة",
+   "target": "hen",
+   "base": "",
+   "target_ar": "دجاجة",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.3,
+    0.45,
+    0.45
+   ]
+  },
+  {
+   "w": "wheat",
+   "ar": "قمح",
+   "target": "wheat",
+   "base": "",
+   "target_ar": "قمح",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.72,
+    0.82,
+    0.3
+   ]
+  },
+  {
+   "w": "seed",
+   "ar": "بذرة",
+   "target": "seed",
+   "base": "",
+   "target_ar": "بذرة",
+   "from": [
+    "seeds"
+   ],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.55,
+    0.72,
+    0.24
+   ]
+  },
+  {
+   "w": "planted (plant)",
+   "ar": "زرع",
+   "target": "planted",
+   "base": "plant",
+   "target_ar": "زرع",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.52,
+    0.58,
+    0.32
+   ]
+  },
+  {
+   "w": "cut",
+   "ar": "قطع",
+   "target": "cut",
+   "base": "",
+   "target_ar": "قطع",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.65,
+    0.55,
+    0.35
+   ]
+  },
+  {
+   "w": "mill",
+   "ar": "طاحونة",
+   "target": "mill",
+   "base": "",
+   "target_ar": "طاحونة",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.7,
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "w": "flour",
+   "ar": "طحين",
+   "target": "flour",
+   "base": "",
+   "target_ar": "طحين",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.55,
+    0.72,
+    0.32
+   ]
+  },
+  {
+   "w": "baked (bake)",
+   "ar": "خبز",
+   "target": "baked",
+   "base": "bake",
+   "target_ar": "خبز",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.75,
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "w": "barn",
+   "ar": "حظيرة",
+   "target": "barn",
+   "base": "",
+   "target_ar": "حظيرة",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.72,
+    0.28,
+    0.34
+   ]
+  },
+  {
+   "w": "loaf",
+   "ar": "رغيف",
+   "target": "loaf",
+   "base": "",
+   "target_ar": "رغيف",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.62,
+    0.65,
+    0.35
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3"
+ },
+ "retired": []
+}
