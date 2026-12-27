@@ -209,6 +209,17 @@
       "scenes": 8,
       "words": 10,
       "version": 1
+    },
+    {
+      "slug": "the-goose-that-laid-the-golden-eggs",
+      "titleAr": "الإوزة التي تبيض ذهبًا",
+      "titleEn": "The Goose That Laid the Golden Eggs",
+      "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-goose-that-laid-the-golden-eggs/images/s01.jpg",
+      "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-goose-that-laid-the-golden-eggs/",
+      "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-goose-that-laid-the-golden-eggs/manifest.txt",
+      "scenes": 8,
+      "words": 10,
+      "version": 1
     }
   ]
 }

@@ -1,0 +1,211 @@
+{
+ "title": "The Goose That Laid the Golden Eggs",
+ "title_ar": "الإوزة التي تبيض ذهبًا",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A poor farmer had a white goose."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "One morning the goose laid a golden egg in the straw."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "The farmer sold the egg. He got much money."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "Every day the goose laid one golden egg."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "The farmer became rich. He wore a green coat and wanted more."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "He shouted at the goose, Give me all the gold!"
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "The goose was afraid. She flew away."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "The farmer had no eggs and no gold. He was poor again."
+  }
+ ],
+ "words": [
+  {
+   "w": "goose",
+   "ar": "إوزة",
+   "target": "goose",
+   "base": "",
+   "target_ar": "إوزة",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.5,
+    0.68,
+    0.3
+   ]
+  },
+  {
+   "w": "farmer",
+   "ar": "مزارع",
+   "target": "farmer",
+   "base": "",
+   "target_ar": "مزارع",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.38,
+    0.3,
+    0.34
+   ]
+  },
+  {
+   "w": "poor",
+   "ar": "فقير",
+   "target": "poor",
+   "base": "",
+   "target_ar": "فقير",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.87,
+    0.5,
+    0.32
+   ]
+  },
+  {
+   "w": "laid (lay)",
+   "ar": "وضع",
+   "target": "laid",
+   "base": "lay",
+   "target_ar": "وضع",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.55,
+    0.78,
+    0.28
+   ]
+  },
+  {
+   "w": "golden",
+   "ar": "ذهبي",
+   "target": "golden",
+   "base": "",
+   "target_ar": "ذهبي",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.55,
+    0.75,
+    0.35
+   ]
+  },
+  {
+   "w": "sold (sell)",
+   "ar": "باع",
+   "target": "sold",
+   "base": "sell",
+   "target_ar": "باع",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.35,
+    0.3,
+    0.35
+   ]
+  },
+  {
+   "w": "straw",
+   "ar": "قش",
+   "target": "straw",
+   "base": "",
+   "target_ar": "قش",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.8,
+    0.6,
+    0.3
+   ]
+  },
+  {
+   "w": "rich",
+   "ar": "غني",
+   "target": "rich",
+   "base": "",
+   "target_ar": "غني",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.28,
+    0.42,
+    0.32
+   ]
+  },
+  {
+   "w": "green",
+   "ar": "أخضر",
+   "target": "green",
+   "base": "",
+   "target_ar": "أخضر",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.33,
+    0.33,
+    0.26
+   ]
+  },
+  {
+   "w": "shouted (shout)",
+   "ar": "صاح",
+   "target": "shouted",
+   "base": "shout",
+   "target_ar": "صاح",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.47,
+    0.22,
+    0.26
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3"
+ },
+ "retired": []
+}
