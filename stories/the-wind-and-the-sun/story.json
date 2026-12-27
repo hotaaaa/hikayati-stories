@@ -1,0 +1,169 @@
+{
+ "title": "The Wind and the Sun",
+ "title_ar": "الريح والشمس",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "The wind and the sun had a fight. The wind said, I am strong."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "A man walked on the road. He had a warm coat."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "The wind blew hard. A tree bent."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "The man held his coat. He pulled it close."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "The wind stopped. The sun came out. It was warm."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "The man took off his coat. He smiled. The sun was stronger."
+  }
+ ],
+ "words": [
+  {
+   "w": "wind",
+   "ar": "ريح",
+   "target": "wind",
+   "base": "",
+   "target_ar": "ريح",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.76,
+    0.25,
+    0.4
+   ]
+  },
+  {
+   "w": "sun",
+   "ar": "شمس",
+   "target": "sun",
+   "base": "",
+   "target_ar": "شمس",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.17,
+    0.3,
+    0.35
+   ]
+  },
+  {
+   "w": "man",
+   "ar": "رجل",
+   "target": "man",
+   "base": "",
+   "target_ar": "رجل",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.45,
+    0.45,
+    0.45
+   ]
+  },
+  {
+   "w": "coat",
+   "ar": "معطف",
+   "target": "coat",
+   "base": "",
+   "target_ar": "معطف",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.45,
+    0.55,
+    0.4
+   ]
+  },
+  {
+   "w": "blew (blow)",
+   "ar": "هبّ",
+   "target": "blew",
+   "base": "blow",
+   "target_ar": "هبّ",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.55,
+    0.25,
+    0.4
+   ]
+  },
+  {
+   "w": "tree",
+   "ar": "شجرة",
+   "target": "tree",
+   "base": "",
+   "target_ar": "شجرة",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.2,
+    0.35,
+    0.35
+   ]
+  },
+  {
+   "w": "warm",
+   "ar": "دافئ",
+   "target": "warm",
+   "base": "",
+   "target_ar": "دافئ",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.75,
+    0.25,
+    0.35
+   ]
+  },
+  {
+   "w": "smiled (smile)",
+   "ar": "ابتسم",
+   "target": "smiled",
+   "base": "smile",
+   "target_ar": "ابتسم",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.35,
+    0.3,
+    0.35
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3"
+ },
+ "retired": []
+}

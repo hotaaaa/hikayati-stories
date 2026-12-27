@@ -99,6 +99,28 @@
       "scenes": 7,
       "words": 8,
       "version": 1
+    },
+    {
+      "slug": "the-fox-and-the-stork",
+      "titleAr": "الثعلب واللقلق",
+      "titleEn": "The Fox and the Stork",
+      "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-fox-and-the-stork/images/s01.jpg",
+      "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-fox-and-the-stork/",
+      "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-fox-and-the-stork/manifest.txt",
+      "scenes": 6,
+      "words": 8,
+      "version": 1
+    },
+    {
+      "slug": "the-wind-and-the-sun",
+      "titleAr": "الريح والشمس",
+      "titleEn": "The Wind and the Sun",
+      "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-wind-and-the-sun/images/s01.jpg",
+      "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-wind-and-the-sun/",
+      "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-wind-and-the-sun/manifest.txt",
+      "scenes": 6,
+      "words": 8,
+      "version": 1
     }
   ]
 }

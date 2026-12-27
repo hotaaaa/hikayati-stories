@@ -1,0 +1,169 @@
+{
+ "title": "The Fox and the Stork",
+ "title_ar": "الثعلب واللقلق",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A fox asked a stork to dinner."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "The fox gave the stork soup in a flat dish. The stork could not eat."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "The fox ate all the soup. He laughed."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "The stork asked the fox to dinner."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "The stork gave the fox soup in a tall jar. The fox could not eat."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "The stork ate the soup. The fox went home hungry."
+  }
+ ],
+ "words": [
+  {
+   "w": "fox",
+   "ar": "ثعلب",
+   "target": "fox",
+   "base": "",
+   "target_ar": "ثعلب",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.3,
+    0.55,
+    0.4
+   ]
+  },
+  {
+   "w": "stork",
+   "ar": "لقلق",
+   "target": "stork",
+   "base": "",
+   "target_ar": "لقلق",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.72,
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "w": "soup",
+   "ar": "حساء",
+   "target": "soup",
+   "base": "",
+   "target_ar": "حساء",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.55,
+    0.62,
+    0.32
+   ]
+  },
+  {
+   "w": "dish",
+   "ar": "صحن",
+   "target": "dish",
+   "base": "",
+   "target_ar": "صحن",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.55,
+    0.65,
+    0.3
+   ]
+  },
+  {
+   "w": "eat",
+   "ar": "يأكل",
+   "target": "eat",
+   "base": "",
+   "target_ar": "يأكل",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.55,
+    0.38,
+    0.32
+   ]
+  },
+  {
+   "w": "laughed (laugh)",
+   "ar": "ضحك",
+   "target": "laughed",
+   "base": "laugh",
+   "target_ar": "ضحك",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.28,
+    0.35,
+    0.38
+   ]
+  },
+  {
+   "w": "jar",
+   "ar": "جرة",
+   "target": "jar",
+   "base": "",
+   "target_ar": "جرة",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.47,
+    0.55,
+    0.4
+   ]
+  },
+  {
+   "w": "hungry",
+   "ar": "جائع",
+   "target": "hungry",
+   "base": "",
+   "target_ar": "جائع",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.8,
+    0.55,
+    0.4
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3"
+ },
+ "retired": []
+}

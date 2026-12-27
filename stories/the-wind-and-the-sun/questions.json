@@ -1,0 +1,32 @@
+[
+ {
+  "q": "The wind and the sun had a fight.",
+  "a": "T",
+  "why": "تخاصمت الريح والشمس، وكل واحدة قالت إنها أقوى.",
+  "alt": "The wind and the sun argued."
+ },
+ {
+  "q": "The man took off his coat when the wind blew.",
+  "a": "F",
+  "why": "حين هبّت الريح أمسك الرجل بمعطفه وضمّه إليه.",
+  "alt": "The wind made the man hold his coat."
+ },
+ {
+  "q": "The wind blew hard, and a tree bent.",
+  "a": "T",
+  "why": "هبّت الريح بقوة، فانحنت شجرة.",
+  "alt": "The wind was very strong."
+ },
+ {
+  "q": "The wind made the man take off his coat.",
+  "a": "F",
+  "why": "الذي جعله يخلع معطفه هو شمس دافئة، لا الريح.",
+  "alt": "The sun made the man take off his coat."
+ },
+ {
+  "q": "The man took off his coat when the sun was warm.",
+  "a": "T",
+  "why": "ظهرت الشمس وكان الجو دافئًا، فخلع الرجل معطفه وابتسم.",
+  "alt": "The warm sun won."
+ }
+]

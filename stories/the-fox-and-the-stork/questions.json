@@ -1,0 +1,32 @@
+[
+ {
+  "q": "The fox asked the stork to dinner.",
+  "a": "T",
+  "why": "دعا الثعلب اللقلق إلى العشاء في بيته.",
+  "alt": "The stork was a guest of the fox."
+ },
+ {
+  "q": "The fox gave the stork soup in a tall jar.",
+  "a": "F",
+  "why": "قدّم الثعلب الحساء في صحن مسطح، لا في جرة.",
+  "alt": "The fox used a flat dish."
+ },
+ {
+  "q": "The stork could not eat the soup.",
+  "a": "T",
+  "why": "كان الصحن مسطحًا، فلم يستطع اللقلق أن يأكل بمنقاره الطويل.",
+  "alt": "The flat dish was no good for the stork."
+ },
+ {
+  "q": "The stork gave the fox a flat dish.",
+  "a": "F",
+  "why": "قدّم اللقلق الحساء في جرة طويلة، لا في صحن مسطح.",
+  "alt": "The stork used a tall jar."
+ },
+ {
+  "q": "The fox went home hungry.",
+  "a": "T",
+  "why": "لم يستطع الثعلب أن يأكل من الجرة الطويلة، فعاد إلى بيته جائعًا.",
+  "alt": "The fox did not get any dinner."
+ }
+]
