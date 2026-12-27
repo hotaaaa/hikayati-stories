@@ -1,0 +1,38 @@
+[
+ {
+  "q": "A peacock lived in a garden.",
+  "a": "T",
+  "why": "عاش طاووس في حديقة، وكان له ألوان كثيرة.",
+  "alt": "The peacock had a garden to live in."
+ },
+ {
+  "q": "The peacock had many colours.",
+  "a": "T",
+  "why": "كان للطاووس ألوان كثيرة في ريشه.",
+  "alt": "The peacock was full of colour."
+ },
+ {
+  "q": "The crane had bright feathers like the peacock.",
+  "a": "F",
+  "why": "الكركي كان رماديًا وبسيطًا، لا ألوان له مثل الطاووس.",
+  "alt": "The crane's feathers were plain grey."
+ },
+ {
+  "q": "The peacock said the crane's feathers were dull.",
+  "a": "T",
+  "why": "ضحك الطاووس وقال للكركي: ريشك باهت.",
+  "alt": "The peacock made fun of the crane's feathers."
+ },
+ {
+  "q": "The crane could fly high.",
+  "a": "T",
+  "why": "فتح الكركي جناحيه وطار عاليًا.",
+  "alt": "The crane flew up into the sky."
+ },
+ {
+  "q": "The peacock could fly better than the crane.",
+  "a": "F",
+  "why": "الطاووس لم يستطع مغادرة الأرض، أما الكركي فطار عاليًا.",
+  "alt": "The peacock could not leave the ground."
+ }
+]

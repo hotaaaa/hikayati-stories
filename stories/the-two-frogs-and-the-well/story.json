@@ -1,0 +1,213 @@
+{
+ "title": "The Two Frogs and the Well",
+ "title_ar": "الضفدعان والبئر",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "Two frogs lived in a small pond."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "In summer the pond was hot and dry."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "They left the pond. They looked for water."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "They found a deep well. The water was cool."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "One frog said, Let us jump in. It is cool down there."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "The other frog said, Wait. What if the water goes away?"
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "The first frog thought. He said, You are right."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "They stayed out and found a new pond."
+  }
+ ],
+ "words": [
+  {
+   "w": "frog",
+   "ar": "ضفدع",
+   "target": "frog",
+   "base": "",
+   "target_ar": "ضفدع",
+   "from": [
+    "Two frogs lived"
+   ],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.45,
+    0.55,
+    0.3
+   ]
+  },
+  {
+   "w": "pond",
+   "ar": "بركة",
+   "target": "pond",
+   "base": "",
+   "target_ar": "بركة",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.8,
+    0.6,
+    0.35
+   ]
+  },
+  {
+   "w": "hot",
+   "ar": "حار",
+   "target": "hot",
+   "base": "",
+   "target_ar": "حار",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.86,
+    0.1,
+    0.24
+   ]
+  },
+  {
+   "w": "dry",
+   "ar": "جاف",
+   "target": "dry",
+   "base": "",
+   "target_ar": "جاف",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.3,
+    0.8,
+    0.35
+   ]
+  },
+  {
+   "w": "deep",
+   "ar": "عميق",
+   "target": "deep",
+   "base": "",
+   "target_ar": "عميق",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.5,
+    0.78,
+    0.35
+   ]
+  },
+  {
+   "w": "well",
+   "ar": "بئر",
+   "target": "well",
+   "base": "",
+   "target_ar": "بئر",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.45,
+    0.35,
+    0.4
+   ]
+  },
+  {
+   "w": "cool",
+   "ar": "بارد",
+   "target": "cool",
+   "base": "",
+   "target_ar": "بارد",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.58,
+    0.72,
+    0.3
+   ]
+  },
+  {
+   "w": "thought (think)",
+   "ar": "فكّر",
+   "target": "thought",
+   "base": "think",
+   "target_ar": "فكّر",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.35,
+    0.45,
+    0.35
+   ]
+  },
+  {
+   "w": "found (find)",
+   "ar": "وجد",
+   "target": "found",
+   "base": "find",
+   "target_ar": "وجد",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.45,
+    0.45,
+    0.35
+   ]
+  },
+  {
+   "w": "new",
+   "ar": "جديد",
+   "target": "new",
+   "base": "",
+   "target_ar": "جديد",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.6,
+    0.55,
+    0.4
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3"
+ },
+ "retired": []
+}

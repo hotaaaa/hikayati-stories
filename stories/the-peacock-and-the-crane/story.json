@@ -1,0 +1,215 @@
+{
+ "title": "The Peacock and the Crane",
+ "title_ar": "الطاووس والكركي",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A peacock lived in a garden. He had many colours."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "He opened his tail wide. It was beautiful."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "A crane came to the garden. He was grey and plain."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "The peacock laughed. He said, Your feathers are dull."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "The crane said, I cannot shine like you. But I can fly."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "The crane opened his wings. He flew up high."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "The peacock tried to fly. He could not leave the ground."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "The crane said, You are pretty. I am free."
+  }
+ ],
+ "words": [
+  {
+   "w": "garden",
+   "ar": "حديقة",
+   "target": "garden",
+   "base": "",
+   "target_ar": "حديقة",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.75,
+    0.3,
+    0.35
+   ]
+  },
+  {
+   "w": "colour",
+   "ar": "لون",
+   "target": "colour",
+   "base": "",
+   "target_ar": "لون",
+   "from": [
+    "many colours"
+   ],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.45,
+    0.55,
+    0.3
+   ]
+  },
+  {
+   "w": "tail",
+   "ar": "ذيل",
+   "target": "tail",
+   "base": "",
+   "target_ar": "ذيل",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.5,
+    0.6,
+    0.4
+   ]
+  },
+  {
+   "w": "feather",
+   "ar": "ريشة",
+   "target": "feather",
+   "base": "",
+   "target_ar": "ريشة",
+   "from": [
+    "Your feathers are dull"
+   ],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.35,
+    0.55,
+    0.35
+   ]
+  },
+  {
+   "w": "dull",
+   "ar": "باهت",
+   "target": "dull",
+   "base": "",
+   "target_ar": "باهت",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.78,
+    0.45,
+    0.3
+   ]
+  },
+  {
+   "w": "shine",
+   "ar": "يلمع",
+   "target": "shine",
+   "base": "",
+   "target_ar": "يلمع",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.3,
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "w": "high",
+   "ar": "عالي",
+   "target": "high",
+   "base": "",
+   "target_ar": "عالي",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.7,
+    0.25,
+    0.35
+   ]
+  },
+  {
+   "w": "ground",
+   "ar": "أرض",
+   "target": "ground",
+   "base": "",
+   "target_ar": "أرض",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.5,
+    0.85,
+    0.3
+   ]
+  },
+  {
+   "w": "pretty",
+   "ar": "جميل",
+   "target": "pretty",
+   "base": "",
+   "target_ar": "جميل",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.35,
+    0.6,
+    0.35
+   ]
+  },
+  {
+   "w": "free",
+   "ar": "حر",
+   "target": "free",
+   "base": "",
+   "target_ar": "حر",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.72,
+    0.35,
+    0.3
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3"
+ },
+ "retired": []
+}

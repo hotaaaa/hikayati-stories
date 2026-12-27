@@ -165,6 +165,28 @@
       "scenes": 8,
       "words": 10,
       "version": 1
+    },
+    {
+      "slug": "the-peacock-and-the-crane",
+      "titleAr": "الطاووس والكركي",
+      "titleEn": "The Peacock and the Crane",
+      "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-peacock-and-the-crane/images/s01.jpg",
+      "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-peacock-and-the-crane/",
+      "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-peacock-and-the-crane/manifest.txt",
+      "scenes": 8,
+      "words": 10,
+      "version": 1
+    },
+    {
+      "slug": "the-two-frogs-and-the-well",
+      "titleAr": "الضفدعان والبئر",
+      "titleEn": "The Two Frogs and the Well",
+      "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-two-frogs-and-the-well/images/s01.jpg",
+      "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-two-frogs-and-the-well/",
+      "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-two-frogs-and-the-well/manifest.txt",
+      "scenes": 8,
+      "words": 10,
+      "version": 1
     }
   ]
 }
