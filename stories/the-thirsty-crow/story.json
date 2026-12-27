@@ -1,0 +1,169 @@
+{
+ "title": "The Thirsty Crow",
+ "title_ar": "الغراب العطشان",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A crow was very thirsty. He flew over the field."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "He saw a jar of water. The jar was tall."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "The water was low. The crow could not drink."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "The crow had an idea. He found small stones."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "He put the stones in the jar. The water went up."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "The crow drank the water. He was happy."
+  }
+ ],
+ "words": [
+  {
+   "w": "crow",
+   "ar": "غراب",
+   "target": "crow",
+   "base": "",
+   "target_ar": "غراب",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "w": "thirsty",
+   "ar": "عطشان",
+   "target": "thirsty",
+   "base": "",
+   "target_ar": "عطشان",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.5,
+    0.45,
+    0.3
+   ]
+  },
+  {
+   "w": "flew (fly)",
+   "ar": "طار",
+   "target": "flew",
+   "base": "fly",
+   "target_ar": "طار",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.55,
+    0.45,
+    0.45
+   ]
+  },
+  {
+   "w": "jar",
+   "ar": "جرّة",
+   "target": "jar",
+   "base": "",
+   "target_ar": "جرّة",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.55,
+    0.55,
+    0.35
+   ]
+  },
+  {
+   "w": "water",
+   "ar": "ماء",
+   "target": "water",
+   "base": "",
+   "target_ar": "ماء",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.55,
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "w": "stones",
+   "ar": "حجارة",
+   "target": "stones",
+   "base": "",
+   "target_ar": "حجارة",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.45,
+    0.7,
+    0.35
+   ]
+  },
+  {
+   "w": "drank (drink)",
+   "ar": "شرب",
+   "target": "drank",
+   "base": "drink",
+   "target_ar": "شرب",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.5,
+    0.45,
+    0.35
+   ]
+  },
+  {
+   "w": "happy",
+   "ar": "سعيد",
+   "target": "happy",
+   "base": "",
+   "target_ar": "سعيد",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.5,
+    0.45,
+    0.3
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3"
+ },
+ "retired": []
+}

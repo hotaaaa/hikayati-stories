@@ -1,0 +1,32 @@
+[
+ {
+  "q": "The fox walked in the field.",
+  "a": "T",
+  "why": "مشى الثعلب في الحقل، وكان جائعًا.",
+  "alt": "The fox was walking in a field."
+ },
+ {
+  "q": "The fox was hungry.",
+  "a": "T",
+  "why": "القصة تقول إن الثعلب كان جائعًا.",
+  "alt": "The fox wanted something to eat."
+ },
+ {
+  "q": "The fox reached the grapes and ate them.",
+  "a": "F",
+  "why": "لم يستطع الثعلب الوصول إلى العنب.",
+  "alt": "The fox could reach the grapes."
+ },
+ {
+  "q": "The grapes were sour.",
+  "a": "F",
+  "why": "قال الثعلب إن العنب حامض، لكن القصة تقول إنه كان حلوًا.",
+  "alt": "The grapes really were sour."
+ },
+ {
+  "q": "The fox walked away without the grapes.",
+  "a": "T",
+  "why": "مشى الثعلب بعيدًا وترك العنب على الشجرة.",
+  "alt": "The fox left without eating the grapes."
+ }
+]

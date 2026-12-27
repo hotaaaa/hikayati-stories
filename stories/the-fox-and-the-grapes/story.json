@@ -1,0 +1,169 @@
+{
+ "title": "The Fox and the Grapes",
+ "title_ar": "الثعلب والعنب",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A fox walked in the field. He was hungry."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "He saw grapes on a tall tree. The grapes were purple."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "The fox jumped up. He could not reach the grapes."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "He jumped again and again. He was tired."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "The fox said: The grapes are sour. I do not want them."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "He walked away. The grapes were sweet."
+  }
+ ],
+ "words": [
+  {
+   "w": "fox",
+   "ar": "ثعلب",
+   "target": "fox",
+   "base": "",
+   "target_ar": "ثعلب",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.5,
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "w": "hungry",
+   "ar": "جائع",
+   "target": "hungry",
+   "base": "",
+   "target_ar": "جائع",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.45,
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "w": "grapes",
+   "ar": "عنب",
+   "target": "grapes",
+   "base": "",
+   "target_ar": "عنب",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.62,
+    0.3,
+    0.4
+   ]
+  },
+  {
+   "w": "tree",
+   "ar": "شجرة",
+   "target": "tree",
+   "base": "",
+   "target_ar": "شجرة",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.7,
+    0.35,
+    0.5
+   ]
+  },
+  {
+   "w": "jumped (jump)",
+   "ar": "قفز",
+   "target": "jumped",
+   "base": "jump",
+   "target_ar": "قفز",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "w": "reach",
+   "ar": "يصل إلى",
+   "target": "reach",
+   "base": "",
+   "target_ar": "يصل إلى",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.55,
+    0.35,
+    0.35
+   ]
+  },
+  {
+   "w": "sour",
+   "ar": "حامض",
+   "target": "sour",
+   "base": "",
+   "target_ar": "حامض",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.45,
+    0.45,
+    0.35
+   ]
+  },
+  {
+   "w": "sweet",
+   "ar": "حلو",
+   "target": "sweet",
+   "base": "",
+   "target_ar": "حلو",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.55,
+    0.4,
+    0.45
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3"
+ },
+ "retired": []
+}

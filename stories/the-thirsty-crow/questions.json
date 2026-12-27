@@ -1,0 +1,32 @@
+[
+ {
+  "q": "The crow was very thirsty.",
+  "a": "T",
+  "why": "كان الغراب عطشان جدًّا، فطار فوق الحقل يبحث عن ماء.",
+  "alt": "The crow wanted water."
+ },
+ {
+  "q": "The crow saw a jar of water.",
+  "a": "T",
+  "why": "رأى الغراب جرّة ماء عالية.",
+  "alt": "The crow found a jar with water in it."
+ },
+ {
+  "q": "The crow drank the water at once, because the water was high.",
+  "a": "F",
+  "why": "كان الماء قليلًا في أول الأمر، فلم يستطع الغراب أن يشرب.",
+  "alt": "The crow could drink straight away."
+ },
+ {
+  "q": "The crow put small stones in the jar.",
+  "a": "T",
+  "why": "وضع الغراب الحجارة الصغيرة في الجرّة.",
+  "alt": "The crow dropped stones into the jar."
+ },
+ {
+  "q": "The crow could not drink, so he flew away.",
+  "a": "F",
+  "why": "لم يطر الغراب بعيدًا؛ صعد الماء بالحجارة، فشرب وكان سعيدًا.",
+  "alt": "The crow gave up and flew away."
+ }
+]

@@ -33,6 +33,28 @@
       "scenes": 12,
       "words": 25,
       "version": 3
+    },
+    {
+      "slug": "the-fox-and-the-grapes",
+      "titleAr": "الثعلب والعنب",
+      "titleEn": "The Fox and the Grapes",
+      "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-fox-and-the-grapes/images/s01.jpg",
+      "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-fox-and-the-grapes/",
+      "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-fox-and-the-grapes/manifest.txt",
+      "scenes": 6,
+      "words": 8,
+      "version": 1
+    },
+    {
+      "slug": "the-thirsty-crow",
+      "titleAr": "الغراب العطشان",
+      "titleEn": "The Thirsty Crow",
+      "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-thirsty-crow/images/s01.jpg",
+      "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-thirsty-crow/",
+      "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-thirsty-crow/manifest.txt",
+      "scenes": 6,
+      "words": 8,
+      "version": 1
     }
   ]
 }
