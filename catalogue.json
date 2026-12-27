@@ -253,6 +253,17 @@
       "scenes": 10,
       "words": 12,
       "version": 1
+    },
+    {
+      "slug": "the-hares-and-the-frogs",
+      "titleAr": "الأرانب والضفادع",
+      "titleEn": "The Hares and the Frogs",
+      "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-hares-and-the-frogs/images/s01.jpg",
+      "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-hares-and-the-frogs/",
+      "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-hares-and-the-frogs/manifest.txt",
+      "scenes": 10,
+      "words": 12,
+      "version": 1
     }
   ]
 }

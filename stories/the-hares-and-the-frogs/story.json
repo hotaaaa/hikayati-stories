@@ -1,0 +1,257 @@
+{
+ "title": "The Hares and the Frogs",
+ "title_ar": "الأرانب والضفادع",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "The hares lived in fear in the meadow."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "Every little sound frightened them."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "One day they ran to the pond."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "The frogs were calm beside the water."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "The hares reached the bank and stopped."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "The frogs jumped into the water in fright."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "The lead hare looked at the water and smiled."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "She said, We are not the most afraid."
+  },
+  {
+   "id": "s09",
+   "img": "images/s09.jpg",
+   "say": "The hares were no longer afraid."
+  },
+  {
+   "id": "s10",
+   "img": "images/s10.jpg",
+   "say": "They sat together in the evening light."
+  }
+ ],
+ "words": [
+  {
+   "w": "hare",
+   "ar": "أرنب",
+   "target": "hare",
+   "base": "",
+   "target_ar": "أرنب",
+   "from": [
+    "hares"
+   ],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.3,
+    0.4,
+    0.3
+   ]
+  },
+  {
+   "w": "meadow",
+   "ar": "مرج",
+   "target": "meadow",
+   "base": "",
+   "target_ar": "مرج",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.75,
+    0.72,
+    0.34
+   ]
+  },
+  {
+   "w": "afraid",
+   "ar": "خائف",
+   "target": "afraid",
+   "base": "",
+   "target_ar": "خائف",
+   "from": [],
+   "img": "images/s09.jpg",
+   "crop": [
+    0.65,
+    0.4,
+    0.3
+   ]
+  },
+  {
+   "w": "sound",
+   "ar": "صوت",
+   "target": "sound",
+   "base": "",
+   "target_ar": "صوت",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.4,
+    0.35,
+    0.3
+   ]
+  },
+  {
+   "w": "ran (run)",
+   "ar": "جرى",
+   "target": "ran",
+   "base": "run",
+   "target_ar": "جرى",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.55,
+    0.45,
+    0.34
+   ]
+  },
+  {
+   "w": "pond",
+   "ar": "بركة",
+   "target": "pond",
+   "base": "",
+   "target_ar": "بركة",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.78,
+    0.55,
+    0.34
+   ]
+  },
+  {
+   "w": "frog",
+   "ar": "ضفدع",
+   "target": "frog",
+   "base": "",
+   "target_ar": "ضفدع",
+   "from": [
+    "frogs"
+   ],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.3,
+    0.55,
+    0.26
+   ]
+  },
+  {
+   "w": "calm",
+   "ar": "هادئ",
+   "target": "calm",
+   "base": "",
+   "target_ar": "هادئ",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.55,
+    0.4,
+    0.3
+   ]
+  },
+  {
+   "w": "bank",
+   "ar": "ضفة",
+   "target": "bank",
+   "base": "",
+   "target_ar": "ضفة",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.45,
+    0.6,
+    0.3
+   ]
+  },
+  {
+   "w": "jumped (jump)",
+   "ar": "قفز",
+   "target": "jumped",
+   "base": "jump",
+   "target_ar": "قفز",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.6,
+    0.55,
+    0.3
+   ]
+  },
+  {
+   "w": "smiled (smile)",
+   "ar": "ابتسم",
+   "target": "smiled",
+   "base": "smile",
+   "target_ar": "ابتسم",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.4,
+    0.35,
+    0.3
+   ]
+  },
+  {
+   "w": "evening",
+   "ar": "مساء",
+   "target": "evening",
+   "base": "",
+   "target_ar": "مساء",
+   "from": [],
+   "img": "images/s10.jpg",
+   "crop": [
+    0.55,
+    0.3,
+    0.34
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg",
+  "s09": "images/s09.jpg",
+  "s10": "images/s10.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3",
+  "s09": "audio/s09.mp3",
+  "s10": "audio/s10.mp3"
+ },
+ "retired": []
+}
