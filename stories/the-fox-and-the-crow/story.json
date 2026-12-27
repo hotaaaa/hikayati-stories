@@ -1,0 +1,169 @@
+{
+ "title": "The Fox and the Crow",
+ "title_ar": "الثعلب والغراب",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A crow had a piece of cheese. He sat in a tree."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "A fox walked by. He saw the cheese."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "The fox said: You are beautiful. Your voice is beautiful too."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "The crow was happy. He opened his mouth to sing."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "The cheese fell down. The fox took it."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "The crow had no cheese. The fox had it all."
+  }
+ ],
+ "words": [
+  {
+   "w": "crow",
+   "ar": "غراب",
+   "target": "crow",
+   "base": "",
+   "target_ar": "غراب",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.35,
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "w": "cheese",
+   "ar": "جبن",
+   "target": "cheese",
+   "base": "",
+   "target_ar": "جبن",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.4,
+    0.35,
+    0.3
+   ]
+  },
+  {
+   "w": "fox",
+   "ar": "ثعلب",
+   "target": "fox",
+   "base": "",
+   "target_ar": "ثعلب",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.5,
+    0.55,
+    0.4
+   ]
+  },
+  {
+   "w": "tree",
+   "ar": "شجرة",
+   "target": "tree",
+   "base": "",
+   "target_ar": "شجرة",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.2,
+    0.45,
+    0.45
+   ]
+  },
+  {
+   "w": "beautiful",
+   "ar": "جميل",
+   "target": "beautiful",
+   "base": "",
+   "target_ar": "جميل",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.45,
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "w": "voice",
+   "ar": "صوت",
+   "target": "voice",
+   "base": "",
+   "target_ar": "صوت",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.35,
+    0.45,
+    0.3
+   ]
+  },
+  {
+   "w": "opened (open)",
+   "ar": "فتح",
+   "target": "opened",
+   "base": "open",
+   "target_ar": "فتح",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.35,
+    0.4,
+    0.3
+   ]
+  },
+  {
+   "w": "fell (fall)",
+   "ar": "سقط",
+   "target": "fell",
+   "base": "fall",
+   "target_ar": "سقط",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.5,
+    0.55,
+    0.4
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3"
+ },
+ "retired": []
+}

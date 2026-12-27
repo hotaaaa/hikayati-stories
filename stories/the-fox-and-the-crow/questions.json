@@ -1,0 +1,32 @@
+[
+ {
+  "q": "The crow had a piece of cheese.",
+  "a": "T",
+  "why": "كان مع الغراب قطعة جبن، وكان جالسًا في الشجرة.",
+  "alt": "The crow was holding some cheese."
+ },
+ {
+  "q": "The fox took the cheese from the crow.",
+  "a": "T",
+  "why": "سقط الجبن من فم الغراب، فأخذه الثعلب.",
+  "alt": "The fox got the cheese in the end."
+ },
+ {
+  "q": "The fox said the crow was ugly.",
+  "a": "F",
+  "why": "قال الثعلب للغراب إنه جميل، وإن صوته جميل أيضًا.",
+  "alt": "The fox told the crow it was not beautiful."
+ },
+ {
+  "q": "The crow opened his mouth to sing.",
+  "a": "T",
+  "why": "فرح الغراب بكلام الثعلب، وفتح فمه ليغني.",
+  "alt": "The crow wanted to sing for the fox."
+ },
+ {
+  "q": "The cheese stayed in the tree.",
+  "a": "F",
+  "why": "سقط الجبن إلى الأرض، وأخذه الثعلب.",
+  "alt": "The crow kept the cheese."
+ }
+]

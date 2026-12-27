@@ -77,6 +77,17 @@
       "scenes": 6,
       "words": 8,
       "version": 1
+    },
+    {
+      "slug": "the-fox-and-the-crow",
+      "titleAr": "الثعلب والغراب",
+      "titleEn": "The Fox and the Crow",
+      "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-fox-and-the-crow/images/s01.jpg",
+      "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-fox-and-the-crow/",
+      "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-fox-and-the-crow/manifest.txt",
+      "scenes": 6,
+      "words": 8,
+      "version": 1
     }
   ]
 }
