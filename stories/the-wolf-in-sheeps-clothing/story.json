@@ -1,0 +1,213 @@
+{
+ "title": "The Wolf in Sheep's Clothing",
+ "title_ar": "الذئب في ثياب الخروف",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A grey wolf walked near a sheep farm."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "He saw a sheep's skin on the grass."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "He wore the skin. Now he looked like a sheep."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "He walked into the flock. The sheep did not know him."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "But his grey legs and his big tail showed."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "The shepherd saw the legs. He shouted, A wolf!"
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "The dogs ran after him. The wolf ran away."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "The skin fell off. A trick cannot hide a wolf."
+  }
+ ],
+ "words": [
+  {
+   "w": "wolf",
+   "ar": "ذئب",
+   "target": "wolf",
+   "base": "",
+   "target_ar": "ذئب",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.3,
+    0.4,
+    0.4
+   ]
+  },
+  {
+   "w": "sheep",
+   "ar": "خروف",
+   "target": "sheep",
+   "base": "",
+   "target_ar": "خروف",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.85,
+    0.55,
+    0.3
+   ]
+  },
+  {
+   "w": "skin",
+   "ar": "جلد",
+   "target": "skin",
+   "base": "",
+   "target_ar": "جلد",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.78,
+    0.6,
+    0.3
+   ]
+  },
+  {
+   "w": "wore (wear)",
+   "ar": "لبس",
+   "target": "wore",
+   "base": "wear",
+   "target_ar": "لبس",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.45,
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "w": "flock",
+   "ar": "قطيع",
+   "target": "flock",
+   "base": "",
+   "target_ar": "قطيع",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.7,
+    0.45,
+    0.35
+   ]
+  },
+  {
+   "w": "leg",
+   "ar": "ساق",
+   "target": "leg",
+   "base": "",
+   "target_ar": "ساق",
+   "from": [
+    "legs"
+   ],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.35,
+    0.7,
+    0.28
+   ]
+  },
+  {
+   "w": "showed (show)",
+   "ar": "ظهر",
+   "target": "showed",
+   "base": "show",
+   "target_ar": "ظهر",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.55,
+    0.45,
+    0.3
+   ]
+  },
+  {
+   "w": "shepherd",
+   "ar": "راعي",
+   "target": "shepherd",
+   "base": "",
+   "target_ar": "راعي",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.8,
+    0.45,
+    0.35
+   ]
+  },
+  {
+   "w": "trick",
+   "ar": "حيلة",
+   "target": "trick",
+   "base": "",
+   "target_ar": "حيلة",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.5,
+    0.55,
+    0.4
+   ]
+  },
+  {
+   "w": "hide",
+   "ar": "يخفي",
+   "target": "hide",
+   "base": "",
+   "target_ar": "يخفي",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.45,
+    0.4,
+    0.35
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3"
+ },
+ "retired": []
+}

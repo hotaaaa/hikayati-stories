@@ -1,0 +1,38 @@
+[
+ {
+  "q": "A grey wolf walked near a sheep farm.",
+  "a": "T",
+  "why": "مشى ذئب رمادي قرب مزرعة أغنام.",
+  "alt": "The wolf was near the sheep."
+ },
+ {
+  "q": "The wolf put on a sheep's skin.",
+  "a": "T",
+  "why": "رأى الذئب جلد خروف فلبسه، وصار يشبه خروفًا.",
+  "alt": "He wore the skin to look like a sheep."
+ },
+ {
+  "q": "The sheep knew the wolf at once.",
+  "a": "F",
+  "why": "دخل الذئب بين القطيع ولم يعرفه الخراف.",
+  "alt": "The sheep did not know him."
+ },
+ {
+  "q": "The shepherd saw the wolf's grey legs.",
+  "a": "T",
+  "why": "ظهرت ساقا الذئب وذيله الكبير، فرأى الراعي الساقين وصاح: ذئب!",
+  "alt": "His grey legs gave him away."
+ },
+ {
+  "q": "The dogs ran after the wolf.",
+  "a": "T",
+  "why": "جرت الكلاب خلفه وهرب الذئب.",
+  "alt": "The dogs chased him away."
+ },
+ {
+  "q": "The wolf stayed with the flock in the end.",
+  "a": "F",
+  "why": "سقط الجلد وهرب الذئب، فالحيلة لا تخفي ذئبًا.",
+  "alt": "He ran away and did not stay."
+ }
+]

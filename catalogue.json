@@ -220,6 +220,17 @@
       "scenes": 8,
       "words": 10,
       "version": 1
+    },
+    {
+      "slug": "the-wolf-in-sheeps-clothing",
+      "titleAr": "الذئب في ثياب الخروف",
+      "titleEn": "The Wolf in Sheep's Clothing",
+      "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-wolf-in-sheeps-clothing/images/s01.jpg",
+      "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-wolf-in-sheeps-clothing/",
+      "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-wolf-in-sheeps-clothing/manifest.txt",
+      "scenes": 8,
+      "words": 10,
+      "version": 1
     }
   ]
 }
