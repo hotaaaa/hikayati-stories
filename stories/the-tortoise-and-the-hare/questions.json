@@ -1,0 +1,50 @@
+[
+ {
+  "q": "The hare was very fast.",
+  "a": "T",
+  "why": "كان الأرنب سريعًا جدًّا ويركض طوال اليوم.",
+  "alt": "The hare could run very fast."
+ },
+ {
+  "q": "The tortoise had a big house with a garden.",
+  "a": "N",
+  "why": "القصة تقول إن بيته على ظهره، ولا تذكر بيتًا بحديقة.",
+  "alt": "The story says the tortoise had a house on his back."
+ },
+ {
+  "q": "The tortoise got angry when the hare laughed.",
+  "a": "F",
+  "why": "لم تغضب السلحفاة، بل ابتسمت واقترحت أن يتسابقا.",
+  "alt": "The tortoise did not get angry at the hare."
+ },
+ {
+  "q": "The fox said ready, go.",
+  "a": "T",
+  "why": "الثعلب هو الذي قال: استعدّوا، انطلقوا.",
+  "alt": "The fox started the race."
+ },
+ {
+  "q": "The hare stopped to sleep under a tree.",
+  "a": "T",
+  "why": "جلس الأرنب تحت شجرة ونام.",
+  "alt": "The hare sat under a tree and fell asleep."
+ },
+ {
+  "q": "The tortoise stopped to watch the hare sleep.",
+  "a": "F",
+  "why": "رأته نائمًا ولم تتوقف.",
+  "alt": "The tortoise stopped and waited for the hare."
+ },
+ {
+  "q": "The hare woke up before the tortoise reached the line.",
+  "a": "T",
+  "why": "استيقظ والسلحفاة قريبة من خط النهاية، ثم ركض لكنه تأخّر.",
+  "alt": "The hare woke up while the tortoise was near the finish line."
+ },
+ {
+  "q": "The tortoise crossed the line first.",
+  "a": "T",
+  "why": "عبرت السلحفاة الخط قبل الأرنب وهتف كل الحيوانات.",
+  "alt": "The tortoise was the first to cross the line."
+ }
+]

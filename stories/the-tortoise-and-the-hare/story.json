@@ -1,0 +1,348 @@
+{
+ "title": "The Tortoise and the Hare",
+ "title_ar": "السلحفاة والأرنب",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A hare lived in the forest. He was very fast. He ran all day. He liked to show his speed. Look at me, he said. I am the fastest. Nobody can run faster than me."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "A tortoise lived near the river. She was slow. She walked and walked. Her house was on her back. She was never in a hurry. Slow was her way."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "The hare saw the tortoise. You are so slow, he said. I can run ten times faster than you. The tortoise looked at him. She did not get angry. She only smiled."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "Let's have a race, the tortoise said. The hare laughed. A race? With you? Yes, said the tortoise. To the big tree and back. The hare said: I will win."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "All the animals came to watch. Ready, go! said the fox. The hare ran fast. He was gone in a moment. The tortoise walked slowly. Step, step, step."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "The hare looked back. He could not see the tortoise. This is easy, he said. I have time. I will rest a little under that tree."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "The hare sat under a tree. The grass was soft. The sun was warm. He closed his eyes. He was tired. He fell asleep. The tree was quiet."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "The tortoise walked and walked. Step by step. She did not stop. She passed the tree. She saw the hare sleeping. She did not stop. She walked and walked."
+  },
+  {
+   "id": "s09",
+   "img": "images/s09.jpg",
+   "say": "The hare woke up. He looked back. Nobody was there. He looked ahead. The tortoise was near the finish line! He jumped up and ran. He ran fast."
+  },
+  {
+   "id": "s10",
+   "img": "images/s10.jpg",
+   "say": "The hare ran as fast as he could. The wind was in his ears. The dust was on his feet. But the tortoise was very near the end. Too late. Too late."
+  },
+  {
+   "id": "s11",
+   "img": "images/s11.jpg",
+   "say": "The tortoise crossed the line. All the animals cheered. The hare came after her. He was too late. He sat down and looked at the ground. Nobody laughed at him."
+  },
+  {
+   "id": "s12",
+   "img": "images/s12.jpg",
+   "say": "The tortoise was slow. The hare was fast. But the tortoise did not stop, not one time. The hare learned a lesson that day. Slow and steady wins the race."
+  }
+ ],
+ "words": [
+  {
+   "w": "A hare lived in the forest",
+   "ar": "عاش أرنب في الغابة",
+   "img": "images/s01.jpg",
+   "crop": [
+    0.4,
+    0.45,
+    0.55
+   ]
+  },
+  {
+   "w": "he ran all day",
+   "ar": "ركض الأرنب طوال اليوم",
+   "img": "images/s01.jpg",
+   "crop": [
+    0.4,
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "w": "A tortoise lived near the river",
+   "ar": "عاشت سلحفاة قرب النهر",
+   "img": "images/s02.jpg",
+   "crop": [
+    0.45,
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "w": "she walked and walked",
+   "ar": "مشت السلحفاة ومشت",
+   "img": "images/s02.jpg",
+   "crop": [
+    0.42,
+    0.58,
+    0.4
+   ]
+  },
+  {
+   "w": "the hare saw the tortoise",
+   "ar": "الأرنب رأى السلحفاة",
+   "img": "images/s03.jpg",
+   "crop": [
+    0.46,
+    0.48,
+    0.55
+   ]
+  },
+  {
+   "w": "you are so slow",
+   "ar": "أنت بطيئة جدًّا",
+   "img": "images/s03.jpg",
+   "crop": [
+    0.3,
+    0.6,
+    0.3
+   ]
+  },
+  {
+   "w": "let's have a race",
+   "ar": "لنتسابق",
+   "img": "images/s04.jpg",
+   "crop": [
+    0.3,
+    0.58,
+    0.34
+   ]
+  },
+  {
+   "w": "the hare laughed",
+   "ar": "ضحك الأرنب",
+   "img": "images/s04.jpg",
+   "crop": [
+    0.68,
+    0.3,
+    0.38
+   ]
+  },
+  {
+   "w": "the hare ran fast",
+   "ar": "ركض الأرنب سريعًا",
+   "img": "images/s05.jpg",
+   "crop": [
+    0.26,
+    0.48,
+    0.42
+   ]
+  },
+  {
+   "w": "he was gone in a moment",
+   "ar": "اختفى الأرنب في لحظة",
+   "img": "images/s05.jpg",
+   "crop": [
+    0.4,
+    0.62,
+    0.3
+   ]
+  },
+  {
+   "w": "the tortoise walked slowly",
+   "ar": "مشت السلحفاة ببطء",
+   "img": "images/s05.jpg",
+   "crop": [
+    0.78,
+    0.58,
+    0.36
+   ]
+  },
+  {
+   "w": "he could not see the tortoise",
+   "ar": "الأرنب لم يرَ السلحفاة",
+   "img": "images/s06.jpg",
+   "crop": [
+    0.3,
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "w": "I will rest a little",
+   "ar": "سأستريح قليلًا",
+   "img": "images/s06.jpg",
+   "crop": [
+    0.63,
+    0.5,
+    0.42
+   ]
+  },
+  {
+   "w": "the hare sat under a tree",
+   "ar": "جلس الأرنب تحت شجرة",
+   "img": "images/s07.jpg",
+   "crop": [
+    0.4,
+    0.45,
+    0.55
+   ]
+  },
+  {
+   "w": "he fell asleep",
+   "ar": "نام الأرنب",
+   "img": "images/s07.jpg",
+   "crop": [
+    0.33,
+    0.52,
+    0.3
+   ]
+  },
+  {
+   "w": "she passed the tree",
+   "ar": "مرّت السلحفاة بالشجرة",
+   "img": "images/s08.jpg",
+   "crop": [
+    0.62,
+    0.58,
+    0.4
+   ]
+  },
+  {
+   "w": "she did not stop",
+   "ar": "لم تتوقف السلحفاة",
+   "img": "images/s08.jpg",
+   "crop": [
+    0.75,
+    0.55,
+    0.28
+   ]
+  },
+  {
+   "w": "step by step",
+   "ar": "خطوة بخطوة",
+   "img": "images/s08.jpg",
+   "crop": [
+    0.55,
+    0.72,
+    0.28
+   ]
+  },
+  {
+   "w": "the hare woke up",
+   "ar": "استيقظ الأرنب",
+   "img": "images/s09.jpg",
+   "crop": [
+    0.25,
+    0.42,
+    0.42
+   ]
+  },
+  {
+   "w": "he looked back",
+   "ar": "نظر الأرنب إلى الوراء",
+   "img": "images/s09.jpg",
+   "crop": [
+    0.26,
+    0.35,
+    0.3
+   ]
+  },
+  {
+   "w": "the hare ran as fast as he could",
+   "ar": "ركض الأرنب بأسرع ما يستطيع",
+   "img": "images/s10.jpg",
+   "crop": [
+    0.33,
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "w": "the tortoise crossed the line",
+   "ar": "عبرت السلحفاة الخط",
+   "img": "images/s11.jpg",
+   "crop": [
+    0.55,
+    0.6,
+    0.45
+   ]
+  },
+  {
+   "w": "he was too late",
+   "ar": "كان الأرنب قد تأخّر",
+   "img": "images/s11.jpg",
+   "crop": [
+    0.22,
+    0.45,
+    0.35
+   ]
+  },
+  {
+   "w": "the tortoise did not stop",
+   "ar": "لم تتوقف السلحفاة، ولا مرة",
+   "img": "images/s12.jpg",
+   "crop": [
+    0.38,
+    0.6,
+    0.38
+   ]
+  },
+  {
+   "w": "slow and steady wins the race",
+   "ar": "البطيء الذي لا يتوقف يفوز في السباق",
+   "img": "images/s12.jpg",
+   "crop": [
+    0.5,
+    0.55,
+    0.55
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg",
+  "s09": "images/s09.jpg",
+  "s10": "images/s10.jpg",
+  "s11": "images/s11.jpg",
+  "s12": "images/s12.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3",
+  "s09": "audio/s09.mp3",
+  "s10": "audio/s10.mp3",
+  "s11": "audio/s11.mp3",
+  "s12": "audio/s12.mp3"
+ }
+}
