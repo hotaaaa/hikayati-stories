@@ -1,0 +1,32 @@
+[
+ {
+  "q": "A mouse lived in the country.",
+  "a": "T",
+  "why": "عاش فأر في الريف، وكان له بيت صغير.",
+  "alt": "The first mouse was a country mouse."
+ },
+ {
+  "q": "The city mouse lived in the country.",
+  "a": "F",
+  "why": "فأر المدينة كان يعيش في المدينة، وجاء لزيارة ابن عمه في الريف.",
+  "alt": "The cousin came from the city."
+ },
+ {
+  "q": "The city mouse came to visit his cousin.",
+  "a": "T",
+  "why": "جاء ابن عمه من المدينة ليزوره، فقدم له الفأر الريفي الخبز والجبن.",
+  "alt": "The two mice were cousins."
+ },
+ {
+  "q": "A big dog came into the room.",
+  "a": "F",
+  "why": "الذي دخل هو قط كبير، لا كلب.",
+  "alt": "A big cat came in."
+ },
+ {
+  "q": "The country mouse went home to his own food.",
+  "a": "T",
+  "why": "عاد الفأر الريفي إلى بيته، وكان آمنًا وخبزه لذيذًا.",
+  "alt": "The country mouse was happy at home."
+ }
+]

@@ -1,0 +1,169 @@
+{
+ "title": "The Town Mouse and the Country Mouse",
+ "title_ar": "فأر المدينة وفأر الريف",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A mouse lived in the country. He had a small home."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "His cousin came from the city. He had a big bag."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "The country mouse gave him bread and cheese."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "The city mouse said, Come to my home. There is good food there."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "A big cat came in. They ran fast."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "The country mouse went home. He was safe, and his bread was good."
+  }
+ ],
+ "words": [
+  {
+   "w": "mouse",
+   "ar": "فأر",
+   "target": "mouse",
+   "base": "",
+   "target_ar": "فأر",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.3,
+    0.55,
+    0.4
+   ]
+  },
+  {
+   "w": "country",
+   "ar": "ريف",
+   "target": "country",
+   "base": "",
+   "target_ar": "ريف",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.78,
+    0.55,
+    0.4
+   ]
+  },
+  {
+   "w": "city",
+   "ar": "مدينة",
+   "target": "city",
+   "base": "",
+   "target_ar": "مدينة",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.76,
+    0.32,
+    0.4
+   ]
+  },
+  {
+   "w": "bread",
+   "ar": "خبز",
+   "target": "bread",
+   "base": "",
+   "target_ar": "خبز",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.4,
+    0.55,
+    0.3
+   ]
+  },
+  {
+   "w": "cheese",
+   "ar": "جبن",
+   "target": "cheese",
+   "base": "",
+   "target_ar": "جبن",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.62,
+    0.55,
+    0.3
+   ]
+  },
+  {
+   "w": "cat",
+   "ar": "قط",
+   "target": "cat",
+   "base": "",
+   "target_ar": "قط",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.35,
+    0.28,
+    0.45
+   ]
+  },
+  {
+   "w": "ran (run)",
+   "ar": "ركض",
+   "target": "ran",
+   "base": "run",
+   "target_ar": "ركض",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.58,
+    0.7,
+    0.35
+   ]
+  },
+  {
+   "w": "home",
+   "ar": "بيت",
+   "target": "home",
+   "base": "",
+   "target_ar": "بيت",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.18,
+    0.42,
+    0.4
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3"
+ },
+ "retired": []
+}

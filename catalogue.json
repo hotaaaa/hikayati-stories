@@ -121,6 +121,17 @@
       "scenes": 6,
       "words": 8,
       "version": 1
+    },
+    {
+      "slug": "the-town-mouse-and-the-country-mouse",
+      "titleAr": "فأر المدينة وفأر الريف",
+      "titleEn": "The Town Mouse and the Country Mouse",
+      "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-town-mouse-and-the-country-mouse/images/s01.jpg",
+      "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-town-mouse-and-the-country-mouse/",
+      "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-town-mouse-and-the-country-mouse/manifest.txt",
+      "scenes": 6,
+      "words": 8,
+      "version": 1
     }
   ]
 }
