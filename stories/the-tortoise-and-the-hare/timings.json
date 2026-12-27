@@ -56,208 +56,159 @@
    }
   ]
  },
- "k_aharelivedintheforest": {
-  "dur": 2.928,
-  "text": "A hare lived in the forest.",
+ "k_intheforest": {
+  "dur": 2.208,
+  "text": "In the forest.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.145,
-    "w": "A"
+    "d": 0.203,
+    "w": "In"
    },
    {
-    "t": 0.268,
-    "d": 0.378,
-    "w": "hare"
-   },
-   {
-    "t": 0.66,
-    "d": 0.32,
-    "w": "lived"
-   },
-   {
-    "t": 0.995,
-    "d": 0.073,
-    "w": "in"
-   },
-   {
-    "t": 1.082,
+    "t": 0.326,
     "d": 0.102,
     "w": "the"
    },
    {
-    "t": 1.198,
-    "d": 0.727,
+    "t": 0.442,
+    "d": 0.756,
     "w": "forest"
    }
   ]
  },
- "k_heranallday": {
-  "dur": 2.4,
-  "text": "He ran all day.",
+ "k_veryfast": {
+  "dur": 2.304,
+  "text": "Very fast.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.189,
-    "w": "He"
+    "d": 0.48,
+    "w": "Very"
    },
    {
-    "t": 0.312,
-    "d": 0.349,
-    "w": "ran"
+    "t": 0.602,
+    "d": 0.698,
+    "w": "fast"
+   }
+  ]
+ },
+ "k_ranallday": {
+  "dur": 2.376,
+  "text": "Ran all day.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.509,
+    "w": "Ran"
    },
    {
-    "t": 0.675,
+    "t": 0.631,
     "d": 0.233,
     "w": "all"
    },
    {
-    "t": 0.922,
-    "d": 0.451,
+    "t": 0.878,
+    "d": 0.48,
     "w": "day"
    }
   ]
  },
- "k_atortoiselivedneartheriver": {
-  "dur": 3.048,
-  "text": "A tortoise lived near the river.",
+ "k_neartheriver": {
+  "dur": 2.16,
+  "text": "Near the river.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.174,
-    "w": "A"
+    "d": 0.363,
+    "w": "Near"
    },
    {
-    "t": 0.297,
-    "d": 0.494,
-    "w": "tortoise"
-   },
-   {
-    "t": 0.806,
-    "d": 0.349,
-    "w": "lived"
-   },
-   {
-    "t": 1.169,
-    "d": 0.203,
-    "w": "near"
-   },
-   {
-    "t": 1.387,
+    "t": 0.486,
     "d": 0.131,
     "w": "the"
    },
    {
-    "t": 1.533,
-    "d": 0.494,
+    "t": 0.631,
+    "d": 0.523,
     "w": "river"
    }
   ]
  },
- "k_shewalkedandwalked": {
-  "dur": 2.52,
-  "text": "She walked and walked.",
+ "k_wasslow": {
+  "dur": 2.04,
+  "text": "Was slow.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.276,
-    "w": "She"
+    "d": 0.291,
+    "w": "Was"
    },
    {
-    "t": 0.399,
-    "d": 0.407,
-    "w": "walked"
+    "t": 0.413,
+    "d": 0.625,
+    "w": "slow"
+   }
+  ]
+ },
+ "k_walkedandwalked": {
+  "dur": 2.328,
+  "text": "Walked and walked.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.494,
+    "w": "Walked"
    },
    {
-    "t": 0.82,
-    "d": 0.102,
+    "t": 0.617,
+    "d": 0.116,
     "w": "and"
    },
    {
-    "t": 0.937,
+    "t": 0.748,
     "d": 0.567,
     "w": "walked"
    }
   ]
  },
- "k_theharesawthetortoise": {
-  "dur": 2.808,
-  "text": "The hare saw the tortoise.",
+ "k_sawthetortoise": {
+  "dur": 2.4,
+  "text": "Saw the tortoise.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.174,
-    "w": "The"
+    "d": 0.392,
+    "w": "Saw"
    },
    {
-    "t": 0.297,
-    "d": 0.378,
-    "w": "hare"
-   },
-   {
-    "t": 0.69,
-    "d": 0.247,
-    "w": "saw"
-   },
-   {
-    "t": 0.951,
+    "t": 0.515,
     "d": 0.131,
     "w": "the"
    },
    {
-    "t": 1.097,
-    "d": 0.698,
+    "t": 0.66,
+    "d": 0.727,
     "w": "tortoise"
    }
   ]
  },
- "k_youaresoslow": {
-  "dur": 2.496,
-  "text": "You are so slow.",
+ "k_havearace": {
+  "dur": 2.112,
+  "text": "Have a race.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.233,
-    "w": "You"
+    "d": 0.262,
+    "w": "Have"
    },
    {
-    "t": 0.355,
-    "d": 0.174,
-    "w": "are"
-   },
-   {
-    "t": 0.544,
-    "d": 0.32,
-    "w": "so"
-   },
-   {
-    "t": 0.878,
-    "d": 0.61,
-    "w": "slow"
-   }
-  ]
- },
- "k_letshavearace": {
-  "dur": 2.376,
-  "text": "Let's have a race.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.349,
-    "w": "Let's"
-   },
-   {
-    "t": 0.471,
-    "d": 0.174,
-    "w": "have"
-   },
-   {
-    "t": 0.66,
+    "t": 0.384,
     "d": 0.058,
     "w": "a"
    },
    {
-    "t": 0.733,
+    "t": 0.457,
     "d": 0.64,
     "w": "race"
    }
@@ -284,267 +235,130 @@
    }
   ]
  },
- "k_thehareranfast": {
-  "dur": 2.736,
-  "text": "The hare ran fast.",
+ "k_wasgone": {
+  "dur": 1.992,
+  "text": "Was gone.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.174,
-    "w": "The"
-   },
-   {
-    "t": 0.297,
-    "d": 0.392,
-    "w": "hare"
-   },
-   {
-    "t": 0.704,
     "d": 0.291,
-    "w": "ran"
+    "w": "Was"
    },
    {
-    "t": 1.009,
-    "d": 0.712,
-    "w": "fast"
-   }
-  ]
- },
- "k_hewasgoneinamoment": {
-  "dur": 2.616,
-  "text": "He was gone in a moment.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.189,
-    "w": "He"
-   },
-   {
-    "t": 0.312,
-    "d": 0.174,
-    "w": "was"
-   },
-   {
-    "t": 0.501,
-    "d": 0.334,
+    "t": 0.413,
+    "d": 0.552,
     "w": "gone"
-   },
-   {
-    "t": 0.849,
-    "d": 0.102,
-    "w": "in"
-   },
-   {
-    "t": 0.966,
-    "d": 0.044,
-    "w": "a"
-   },
-   {
-    "t": 1.024,
-    "d": 0.581,
-    "w": "moment"
    }
   ]
  },
- "k_thetortoisewalkedslowly": {
-  "dur": 2.88,
-  "text": "The tortoise walked slowly.",
+ "k_walkedslowly": {
+  "dur": 2.28,
+  "text": "Walked slowly.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.189,
-    "w": "The"
-   },
-   {
-    "t": 0.312,
     "d": 0.451,
-    "w": "tortoise"
+    "w": "Walked"
    },
    {
-    "t": 0.777,
-    "d": 0.392,
-    "w": "walked"
-   },
-   {
-    "t": 1.184,
+    "t": 0.573,
     "d": 0.683,
     "w": "slowly"
    }
   ]
  },
- "k_hecouldnotseethetortoise": {
-  "dur": 2.832,
-  "text": "He could not see the tortoise.",
+ "k_lookedback": {
+  "dur": 2.088,
+  "text": "Looked back.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.16,
-    "w": "He"
+    "d": 0.407,
+    "w": "Looked"
    },
    {
-    "t": 0.283,
-    "d": 0.189,
-    "w": "could"
+    "t": 0.53,
+    "d": 0.538,
+    "w": "back"
+   }
+  ]
+ },
+ "k_couldnotsee": {
+  "dur": 2.16,
+  "text": "Could not see.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.233,
+    "w": "Could"
    },
    {
-    "t": 0.486,
+    "t": 0.355,
     "d": 0.291,
     "w": "not"
    },
    {
-    "t": 0.791,
-    "d": 0.189,
+    "t": 0.66,
+    "d": 0.48,
     "w": "see"
-   },
-   {
-    "t": 0.995,
-    "d": 0.131,
-    "w": "the"
-   },
-   {
-    "t": 1.14,
-    "d": 0.683,
-    "w": "tortoise"
    }
   ]
  },
- "k_iwillrestalittle": {
-  "dur": 2.424,
-  "text": "I will rest a little.",
+ "k_restalittle": {
+  "dur": 2.088,
+  "text": "Rest a little.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.174,
-    "w": "I"
-   },
-   {
-    "t": 0.297,
-    "d": 0.233,
-    "w": "will"
+    "d": 0.421,
+    "w": "Rest"
    },
    {
     "t": 0.544,
-    "d": 0.349,
-    "w": "rest"
-   },
-   {
-    "t": 0.908,
-    "d": 0.058,
+    "d": 0.073,
     "w": "a"
    },
    {
-    "t": 0.98,
-    "d": 0.421,
+    "t": 0.631,
+    "d": 0.451,
     "w": "little"
    }
   ]
  },
- "k_theharesatunderatree": {
-  "dur": 3.072,
-  "text": "The hare sat under a tree.",
+ "k_underatree": {
+  "dur": 2.208,
+  "text": "Under a tree.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.174,
-    "w": "The"
-   },
-   {
-    "t": 0.297,
     "d": 0.407,
-    "w": "hare"
+    "w": "Under"
    },
    {
-    "t": 0.719,
-    "d": 0.378,
-    "w": "sat"
-   },
-   {
-    "t": 1.111,
-    "d": 0.305,
-    "w": "under"
-   },
-   {
-    "t": 1.431,
-    "d": 0.058,
+    "t": 0.53,
+    "d": 0.073,
     "w": "a"
    },
    {
-    "t": 1.504,
+    "t": 0.617,
     "d": 0.552,
     "w": "tree"
    }
   ]
  },
- "k_hefellasleep": {
-  "dur": 2.28,
-  "text": "He fell asleep.",
+ "k_fellasleep": {
+  "dur": 2.184,
+  "text": "Fell asleep.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.203,
-    "w": "He"
+    "d": 0.334,
+    "w": "Fell"
    },
    {
-    "t": 0.326,
-    "d": 0.276,
-    "w": "fell"
-   },
-   {
-    "t": 0.617,
-    "d": 0.654,
+    "t": 0.457,
+    "d": 0.712,
     "w": "asleep"
-   }
-  ]
- },
- "k_shepassedthetree": {
-  "dur": 2.472,
-  "text": "She passed the tree.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.262,
-    "w": "She"
-   },
-   {
-    "t": 0.384,
-    "d": 0.436,
-    "w": "passed"
-   },
-   {
-    "t": 0.835,
-    "d": 0.102,
-    "w": "the"
-   },
-   {
-    "t": 0.951,
-    "d": 0.509,
-    "w": "tree"
-   }
-  ]
- },
- "k_shedidnotstop": {
-  "dur": 2.544,
-  "text": "She did not stop.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.276,
-    "w": "She"
-   },
-   {
-    "t": 0.399,
-    "d": 0.189,
-    "w": "did"
-   },
-   {
-    "t": 0.602,
-    "d": 0.291,
-    "w": "not"
-   },
-   {
-    "t": 0.908,
-    "d": 0.61,
-    "w": "stop"
    }
   ]
  },
@@ -569,219 +383,160 @@
    }
   ]
  },
- "k_theharewokeup": {
-  "dur": 2.424,
-  "text": "The hare woke up.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.189,
-    "w": "The"
-   },
-   {
-    "t": 0.312,
-    "d": 0.378,
-    "w": "hare"
-   },
-   {
-    "t": 0.704,
-    "d": 0.262,
-    "w": "woke"
-   },
-   {
-    "t": 0.98,
-    "d": 0.436,
-    "w": "up"
-   }
-  ]
- },
- "k_helookedback": {
-  "dur": 2.208,
-  "text": "He looked back.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.189,
-    "w": "He"
-   },
-   {
-    "t": 0.312,
-    "d": 0.334,
-    "w": "looked"
-   },
-   {
-    "t": 0.66,
-    "d": 0.538,
-    "w": "back"
-   }
-  ]
- },
- "k_thehareranasfastashecould": {
-  "dur": 3.384,
-  "text": "The hare ran as fast as he could.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.174,
-    "w": "The"
-   },
-   {
-    "t": 0.297,
-    "d": 0.407,
-    "w": "hare"
-   },
-   {
-    "t": 0.719,
-    "d": 0.262,
-    "w": "ran"
-   },
-   {
-    "t": 0.995,
-    "d": 0.145,
-    "w": "as"
-   },
-   {
-    "t": 1.155,
-    "d": 0.436,
-    "w": "fast"
-   },
-   {
-    "t": 1.605,
-    "d": 0.102,
-    "w": "as"
-   },
-   {
-    "t": 1.722,
-    "d": 0.131,
-    "w": "he"
-   },
-   {
-    "t": 1.867,
-    "d": 0.509,
-    "w": "could"
-   }
-  ]
- },
- "k_thetortoisecrossedtheline": {
-  "dur": 2.976,
-  "text": "The tortoise crossed the line.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.203,
-    "w": "The"
-   },
-   {
-    "t": 0.326,
-    "d": 0.509,
-    "w": "tortoise"
-   },
-   {
-    "t": 0.849,
-    "d": 0.451,
-    "w": "crossed"
-   },
-   {
-    "t": 1.315,
-    "d": 0.116,
-    "w": "the"
-   },
-   {
-    "t": 1.445,
-    "d": 0.509,
-    "w": "line"
-   }
-  ]
- },
- "k_hewastoolate": {
+ "k_didnotstop": {
   "dur": 2.328,
-  "text": "He was too late.",
+  "text": "Did not stop.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.203,
-    "w": "He"
+    "d": 0.262,
+    "w": "Did"
    },
    {
-    "t": 0.326,
-    "d": 0.203,
-    "w": "was"
-   },
-   {
-    "t": 0.544,
-    "d": 0.247,
-    "w": "too"
-   },
-   {
-    "t": 0.806,
-    "d": 0.494,
-    "w": "late"
-   }
-  ]
- },
- "k_thetortoisedidnotstop": {
-  "dur": 2.928,
-  "text": "The tortoise did not stop.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.189,
-    "w": "The"
-   },
-   {
-    "t": 0.312,
-    "d": 0.48,
-    "w": "tortoise"
-   },
-   {
-    "t": 0.806,
-    "d": 0.174,
-    "w": "did"
-   },
-   {
-    "t": 0.995,
+    "t": 0.384,
     "d": 0.291,
     "w": "not"
    },
    {
-    "t": 1.3,
-    "d": 0.61,
+    "t": 0.69,
+    "d": 0.625,
     "w": "stop"
    }
   ]
  },
- "k_slowandsteadywinstherace": {
-  "dur": 3.312,
-  "text": "Slow and steady wins the race.",
+ "k_passedthetree": {
+  "dur": 2.232,
+  "text": "Passed the tree.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.509,
-    "w": "Slow"
+    "d": 0.465,
+    "w": "Passed"
    },
    {
-    "t": 0.631,
-    "d": 0.145,
-    "w": "and"
+    "t": 0.588,
+    "d": 0.102,
+    "w": "the"
    },
    {
-    "t": 0.791,
-    "d": 0.407,
-    "w": "steady"
+    "t": 0.704,
+    "d": 0.523,
+    "w": "tree"
+   }
+  ]
+ },
+ "k_wokeup": {
+  "dur": 1.992,
+  "text": "Woke up.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.392,
+    "w": "Woke"
    },
    {
-    "t": 1.213,
-    "d": 0.378,
-    "w": "wins"
+    "t": 0.515,
+    "d": 0.465,
+    "w": "up"
+   }
+  ]
+ },
+ "k_asfastas": {
+  "dur": 2.352,
+  "text": "As fast as.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.276,
+    "w": "As"
    },
    {
-    "t": 1.605,
+    "t": 0.399,
+    "d": 0.451,
+    "w": "fast"
+   },
+   {
+    "t": 0.864,
+    "d": 0.48,
+    "w": "as"
+   }
+  ]
+ },
+ "k_crossedtheline": {
+  "dur": 2.28,
+  "text": "Crossed the line.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.494,
+    "w": "Crossed"
+   },
+   {
+    "t": 0.617,
     "d": 0.116,
     "w": "the"
    },
    {
-    "t": 1.736,
-    "d": 0.552,
+    "t": 0.748,
+    "d": 0.523,
+    "w": "line"
+   }
+  ]
+ },
+ "k_toolate": {
+  "dur": 1.944,
+  "text": "Too late.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.305,
+    "w": "Too"
+   },
+   {
+    "t": 0.428,
+    "d": 0.509,
+    "w": "late"
+   }
+  ]
+ },
+ "k_learnedalesson": {
+  "dur": 2.28,
+  "text": "Learned a lesson.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.436,
+    "w": "Learned"
+   },
+   {
+    "t": 0.559,
+    "d": 0.058,
+    "w": "a"
+   },
+   {
+    "t": 0.631,
+    "d": 0.625,
+    "w": "lesson"
+   }
+  ]
+ },
+ "k_winstherace": {
+  "dur": 2.328,
+  "text": "Wins the race.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.451,
+    "w": "Wins"
+   },
+   {
+    "t": 0.573,
+    "d": 0.131,
+    "w": "the"
+   },
+   {
+    "t": 0.719,
+    "d": 0.596,
     "w": "race"
    }
   ]

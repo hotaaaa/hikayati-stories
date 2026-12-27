@@ -68,252 +68,302 @@
  "words": [
   {
    "w": "looks down",
-   "ar": "ينظر إلى الأسفل",
+   "ar": "ينظر إلى أسفل",
+   "target": "down",
+   "target_ar": "إلى أسفل",
    "img": "images/s01.jpg",
    "crop": [
-    0.5,
-    0.5,
-    1.0
+    0.14,
+    0.35,
+    0.3
+   ]
+  },
+  {
+   "w": "made a nest",
+   "ar": "صنعت عشًّا",
+   "target": "nest",
+   "target_ar": "عش",
+   "img": "images/s02.jpg",
+   "crop": [
+    0.33,
+    0.52,
+    0.4
    ]
   },
   {
    "w": "by the water",
    "ar": "بجانب الماء",
+   "target": "by",
+   "target_ar": "بجانب",
    "img": "images/s02.jpg",
    "crop": [
-    0.5,
-    0.5,
-    1.0
+    0.45,
+    0.45,
+    0.55
    ]
   },
   {
-   "w": "made a nest",
-   "ar": "بنَت عُشًّا",
+   "w": "five eggs",
+   "ar": "خمس بيضات",
+   "target": "eggs",
+   "target_ar": "بيضات",
    "img": "images/s02.jpg",
    "crop": [
-    0.5,
-    0.5,
-    1.0
+    0.33,
+    0.58,
+    0.28
    ]
   },
   {
-   "w": "sat on five eggs",
-   "ar": "جلست على خمس بيضات",
+   "w": "mother duck",
+   "ar": "الأم البطة",
+   "target": "duck",
+   "target_ar": "بطة",
    "img": "images/s02.jpg",
    "crop": [
-    0.5,
-    0.5,
-    1.0
-   ]
-  },
-  {
-   "w": "waited for her babies",
-   "ar": "انتظرت صغارها",
-   "img": "images/s02.jpg",
-   "crop": [
-    0.5,
-    0.5,
-    1.0
+    0.32,
+    0.38,
+    0.35
    ]
   },
   {
    "w": "came out",
-   "ar": "خرجوا",
+   "ar": "خرجت",
+   "target": "came out",
+   "target_ar": "خرج",
    "img": "images/s03.jpg",
    "crop": [
-    0.5,
-    0.5,
-    1.0
+    0.42,
+    0.55,
+    0.4
+   ]
+  },
+  {
+   "w": "small and yellow",
+   "ar": "صغيرة وصفراء",
+   "target": "yellow",
+   "target_ar": "أصفر",
+   "img": "images/s03.jpg",
+   "crop": [
+    0.55,
+    0.55,
+    0.3
    ]
   },
   {
    "w": "did not open",
-   "ar": "لم ينفتح",
+   "ar": "لم تنفتح",
+   "target": "open",
+   "target_ar": "ينفتح",
    "img": "images/s04.jpg",
    "crop": [
+    0.72,
     0.5,
-    0.5,
-    1.0
+    0.35
    ]
   },
   {
-   "w": "a big grey bird",
-   "ar": "طائر رمادي كبير",
+   "w": "grey bird",
+   "ar": "طائر رمادي",
+   "target": "grey",
+   "target_ar": "رمادي",
    "img": "images/s04.jpg",
    "crop": [
-    0.5,
-    0.5,
-    1.0
+    0.72,
+    0.45,
+    0.3
    ]
   },
   {
    "w": "looked at him",
-   "ar": "نظروا إليه",
+   "ar": "نظر إليه",
+   "target": "looked",
+   "target_ar": "نظر",
    "img": "images/s05.jpg",
    "crop": [
-    0.5,
-    0.5,
-    1.0
+    0.72,
+    0.42,
+    0.28
    ]
   },
   {
    "w": "did not understand",
    "ar": "لم يفهم",
+   "target": "understand",
+   "target_ar": "يفهم",
    "img": "images/s05.jpg",
    "crop": [
+    0.7,
     0.5,
-    0.5,
-    1.0
+    0.35
    ]
   },
   {
    "w": "felt sad",
    "ar": "شعر بالحزن",
+   "target": "sad",
+   "target_ar": "حزين",
    "img": "images/s05.jpg",
    "crop": [
-    0.5,
-    0.5,
-    1.0
+    0.74,
+    0.4,
+    0.25
    ]
   },
   {
-   "w": "walked to the water",
-   "ar": "مشى إلى الماء",
+   "w": "to the water",
+   "ar": "إلى الماء",
+   "target": "to",
+   "target_ar": "إلى",
    "img": "images/s06.jpg",
    "crop": [
-    0.5,
-    0.5,
-    1.0
+    0.55,
+    0.55,
+    0.4
    ]
   },
   {
    "w": "Go away",
-   "ar": "ابتعد عني",
+   "ar": "اذهب بعيدًا",
+   "target": "away",
+   "target_ar": "بعيدا",
    "img": "images/s07.jpg",
    "crop": [
-    0.5,
-    0.5,
-    1.0
-   ]
-  },
-  {
-   "w": "saw him",
-   "ar": "رأوه",
-   "img": "images/s07.jpg",
-   "crop": [
-    0.5,
-    0.5,
-    1.0
-   ]
-  },
-  {
-   "w": "walked and walked",
-   "ar": "مشى ومشى",
-   "img": "images/s07.jpg",
-   "crop": [
-    0.5,
-    0.5,
-    1.0
+    0.15,
+    0.3,
+    0.3
    ]
   },
   {
    "w": "all alone",
    "ar": "وحده تمامًا",
+   "target": "alone",
+   "target_ar": "وحده",
    "img": "images/s07.jpg",
    "crop": [
-    0.5,
-    0.5,
-    1.0
+    0.72,
+    0.55,
+    0.35
    ]
   },
   {
-   "w": "flew over the water",
-   "ar": "طارت الطيور فوق الماء",
+   "w": "flew over",
+   "ar": "طارت فوق",
+   "target": "over",
+   "target_ar": "فوق",
    "img": "images/s08.jpg",
    "crop": [
-    0.5,
-    0.5,
-    1.0
+    0.72,
+    0.28,
+    0.35
    ]
   },
   {
-   "w": "watched them and wished",
-   "ar": "نظر إليهم وتمنّى",
+   "w": "long necks",
+   "ar": "أعناق طويلة",
+   "target": "necks",
+   "target_ar": "أعناق",
    "img": "images/s08.jpg",
    "crop": [
-    0.5,
-    0.5,
-    1.0
+    0.62,
+    0.28,
+    0.25
    ]
   },
   {
-   "w": "he hid",
-   "ar": "اختبأ",
-   "img": "images/s09.jpg",
+   "w": "wide wings",
+   "ar": "أجنحة واسعة",
+   "target": "wings",
+   "target_ar": "أجنحة",
+   "img": "images/s08.jpg",
    "crop": [
-    0.5,
-    0.5,
-    1.0
+    0.85,
+    0.3,
+    0.28
    ]
   },
   {
-   "w": "under the tall grass",
-   "ar": "تحت العشب الطويل",
+   "w": "hid under",
+   "ar": "اختبأ تحت",
+   "target": "under",
+   "target_ar": "تحت",
    "img": "images/s09.jpg",
    "crop": [
-    0.5,
-    0.5,
-    1.0
+    0.12,
+    0.58,
+    0.3
    ]
   },
   {
    "w": "closed his eyes",
-   "ar": "أغمض عينيه",
+   "ar": "أغلق عينيه",
+   "target": "closed",
+   "target_ar": "أغلق",
    "img": "images/s09.jpg",
    "crop": [
-    0.5,
-    0.5,
-    1.0
+    0.1,
+    0.55,
+    0.22
    ]
   },
   {
    "w": "stood up",
    "ar": "وقف",
+   "target": "stood up",
+   "target_ar": "وقف",
    "img": "images/s10.jpg",
    "crop": [
+    0.4,
     0.5,
-    0.5,
-    1.0
+    0.35
    ]
   },
   {
-   "w": "long neck and wide wings",
-   "ar": "رقبة طويلة وأجنحة عريضة",
+   "w": "big and strong",
+   "ar": "كبير وقوي",
+   "target": "strong",
+   "target_ar": "قوي",
+   "img": "images/s10.jpg",
+   "crop": [
+    0.4,
+    0.55,
+    0.3
+   ]
+  },
+  {
+   "w": "looked back",
+   "ar": "نظر إلى الوراء",
+   "target": "back",
+   "target_ar": "إلى الوراء",
    "img": "images/s11.jpg",
    "crop": [
-    0.5,
-    0.5,
-    1.0
+    0.3,
+    0.42,
+    0.25
    ]
   },
   {
-   "w": "come and fly with us",
-   "ar": "تعال وطِر معنا",
+   "w": "fly with us",
+   "ar": "طر معنا",
+   "target": "fly",
+   "target_ar": "يطير",
    "img": "images/s12.jpg",
    "crop": [
-    0.5,
-    0.5,
-    1.0
+    0.72,
+    0.35,
+    0.35
    ]
   },
   {
    "w": "a beautiful swan",
    "ar": "بجعة جميلة",
+   "target": "swan",
+   "target_ar": "بجعة",
    "img": "images/s12.jpg",
    "crop": [
-    0.5,
-    0.5,
-    1.0
+    0.45,
+    0.45,
+    0.35
    ]
   }
  ],

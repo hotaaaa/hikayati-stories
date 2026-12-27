@@ -2,49 +2,49 @@
  {
   "q": "The lion slept in the tall grass.",
   "a": "T",
-  "why": "نام الأسد في العشب الطويل.",
-  "alt": "The lion slept in the tall grass."
+  "why": "نام الأسد في العشب الطويل تحت الشمس الدافئة.",
+  "alt": "The lion was asleep in the tall grass."
  },
  {
-  "q": "The mouse was big and strong.",
+  "q": "The lion ate the little mouse.",
   "a": "F",
-  "why": "كان الفأر صغيرًا وسريعًا.",
-  "alt": "The mouse was a big, strong animal."
- },
- {
-  "q": "The lion let the mouse go home.",
-  "a": "T",
-  "why": "فتح الأسد كفّه وقال للفأر: اذهب إلى بيتك.",
-  "alt": "The lion opened his paw and let the mouse go."
- },
- {
-  "q": "The lion laughed because he was afraid.",
-  "a": "F",
-  "why": "ضحك الأسد لأنه ظنّ الفأر صغيرًا لا يستطيع مساعدته.",
-  "alt": "The lion laughed because the mouse was too small to help him."
- },
- {
-  "q": "A net fell on the lion in the forest.",
-  "a": "T",
-  "why": "سقطت الشبكة على الأسد في الغابة.",
-  "alt": "The lion got caught in a net in the forest."
- },
- {
-  "q": "The mouse bit the ropes with his teeth.",
-  "a": "T",
-  "why": "عضّ الفأر الحبال حتى انقطعت.",
-  "alt": "The little mouse bit the ropes and broke them."
- },
- {
-  "q": "The lion found water in the forest.",
-  "a": "N",
-  "why": "القصة لا تقول إنه وجد الماء.",
-  "alt": "The story says the lion found water."
+  "why": "لم يأكل الأسد الفأر، بل فتح كفّه وتركه يذهب إلى بيته.",
+  "alt": "The lion had the little mouse for lunch."
  },
  {
   "q": "The mouse was bigger than the lion.",
   "a": "F",
-  "why": "كان الفأر أصغر من الأسد بكثير.",
-  "alt": "The mouse was bigger than the lion."
+  "why": "كان الفأر صغيرًا وسريعًا، وكان الأسد كبيرًا وقويًّا.",
+  "alt": "The little mouse was stronger than the lion."
+ },
+ {
+  "q": "The lion laughed at the mouse because the mouse was too small to help him.",
+  "a": "T",
+  "why": "ضحك الأسد لأن الفأر صغير ولا يستطيع مساعدته.",
+  "alt": "The lion thought the mouse was too small to help him."
+ },
+ {
+  "q": "The lion let the little mouse go home.",
+  "a": "T",
+  "why": "فتح الأسد كفّه وقال للفأر: اذهب إلى بيتك.",
+  "alt": "The lion opened his paw and the mouse went home."
+ },
+ {
+  "q": "A net fell on the lion in the forest.",
+  "a": "T",
+  "why": "سقطت الشبكة على الأسد في الغابة ولم يستطع الخروج.",
+  "alt": "The lion was caught in a net in the forest."
+ },
+ {
+  "q": "The mouse heard the lion roar and ran to help him.",
+  "a": "T",
+  "why": "سمع الفأر زئير الأسد، فعرف صوته وركض ليساعده.",
+  "alt": "The little mouse ran to the lion when it heard the lion roar."
+ },
+ {
+  "q": "The lion and the mouse became enemies.",
+  "a": "F",
+  "why": "صار الأسد والفأر صديقين، وساعد الفأر الصغير الأسد الكبير.",
+  "alt": "The lion and the mouse stayed enemies after that day."
  }
 ]

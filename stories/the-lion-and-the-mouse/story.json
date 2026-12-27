@@ -69,251 +69,301 @@
   {
    "w": "the lion slept",
    "ar": "نام الأسد",
+   "target": "slept",
+   "target_ar": "نام",
    "img": "images/s01.jpg",
+   "crop": [
+    0.28,
+    0.4,
+    0.4
+   ]
+  },
+  {
+   "w": "in the grass",
+   "ar": "في العشب",
+   "target": "in",
+   "target_ar": "في",
+   "img": "images/s02.jpg",
+   "crop": [
+    0.45,
+    0.75,
+    0.35
+   ]
+  },
+  {
+   "w": "little mouse",
+   "ar": "فأر صغير",
+   "target": "mouse",
+   "target_ar": "فأر",
+   "img": "images/s02.jpg",
+   "crop": [
+    0.55,
+    0.55,
+    0.22
+   ]
+  },
+  {
+   "w": "ran by",
+   "ar": "مرّ راكضًا",
+   "target": "ran",
+   "target_ar": "ركض",
+   "img": "images/s02.jpg",
+   "crop": [
+    0.55,
+    0.55,
+    0.25
+   ]
+  },
+  {
+   "w": "looked for",
+   "ar": "بحث عن",
+   "target": "looked for",
+   "target_ar": "بحث عن",
+   "img": "images/s02.jpg",
+   "crop": [
+    0.53,
+    0.6,
+    0.22
+   ]
+  },
+  {
+   "w": "did not see",
+   "ar": "لم يرَ",
+   "target": "see",
+   "target_ar": "يرى",
+   "img": "images/s02.jpg",
+   "crop": [
+    0.12,
+    0.3,
+    0.35
+   ]
+  },
+  {
+   "w": "ran over",
+   "ar": "ركض فوق",
+   "target": "over",
+   "target_ar": "فوق",
+   "img": "images/s03.jpg",
+   "crop": [
+    0.62,
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "w": "woke up",
+   "ar": "استيقظ",
+   "target": "woke up",
+   "target_ar": "استيقظ",
+   "img": "images/s03.jpg",
    "crop": [
     0.25,
-    0.33,
-    0.52
+    0.32,
+    0.35
    ]
   },
   {
-   "w": "in the tall grass",
-   "ar": "في العشب الطويل",
-   "img": "images/s01.jpg",
+   "w": "let him go",
+   "ar": "تركه يذهب",
+   "target": "let",
+   "target_ar": "يدع",
+   "img": "images/s03.jpg",
    "crop": [
-    0.62,
-    0.92,
+    0.7,
+    0.55,
     0.3
    ]
   },
   {
-   "w": "a little mouse ran by",
-   "ar": "مرّ فأر صغير راكضًا",
-   "img": "images/s02.jpg",
+   "w": "was afraid",
+   "ar": "كان خائفًا",
+   "target": "afraid",
+   "target_ar": "خائف",
+   "img": "images/s04.jpg",
+   "crop": [
+    0.85,
+    0.55,
+    0.25
+   ]
+  },
+  {
+   "w": "looked at him",
+   "ar": "نظر إليه",
+   "target": "looked",
+   "target_ar": "نظر",
+   "img": "images/s04.jpg",
+   "crop": [
+    0.55,
+    0.35,
+    0.35
+   ]
+  },
+  {
+   "w": "too small",
+   "ar": "صغير جدًّا",
+   "target": "small",
+   "target_ar": "صغير",
+   "img": "images/s05.jpg",
+   "crop": [
+    0.62,
+    0.6,
+    0.22
+   ]
+  },
+  {
+   "w": "opened his paw",
+   "ar": "فتح كفّه",
+   "target": "opened",
+   "target_ar": "فتح",
+   "img": "images/s05.jpg",
+   "crop": [
+    0.35,
+    0.6,
+    0.3
+   ]
+  },
+  {
+   "w": "Go home",
+   "ar": "اذهب إلى بيتك",
+   "target": "home",
+   "target_ar": "بيت",
+   "img": "images/s05.jpg",
+   "crop": [
+    0.66,
+    0.62,
+    0.25
+   ]
+  },
+  {
+   "w": "ran away",
+   "ar": "هرب",
+   "target": "ran away",
+   "target_ar": "هرب",
+   "img": "images/s06.jpg",
+   "crop": [
+    0.62,
+    0.55,
+    0.25
+   ]
+  },
+  {
+   "w": "under the roots",
+   "ar": "تحت الجذور",
+   "target": "roots",
+   "target_ar": "جذور",
+   "img": "images/s06.jpg",
    "crop": [
     0.78,
-    0.7,
+    0.6,
     0.3
-   ]
-  },
-  {
-   "w": "he looked for food",
-   "ar": "بحث عن الطعام",
-   "img": "images/s02.jpg",
-   "crop": [
-    0.83,
-    0.75,
-    0.26
-   ]
-  },
-  {
-   "w": "he did not see the lion",
-   "ar": "لم يرَ الأسد",
-   "img": "images/s02.jpg",
-   "crop": [
-    0.22,
-    0.34,
-    0.5
-   ]
-  },
-  {
-   "w": "ran over the lion's paw",
-   "ar": "ركض فوق كفّ الأسد",
-   "img": "images/s03.jpg",
-   "crop": [
-    0.24,
-    0.52,
-    0.34
-   ]
-  },
-  {
-   "w": "the lion woke up",
-   "ar": "استيقظ الأسد",
-   "img": "images/s03.jpg",
-   "crop": [
-    0.36,
-    0.3,
-    0.48
-   ]
-  },
-  {
-   "w": "the mouse was afraid",
-   "ar": "كان الفأر خائفًا",
-   "img": "images/s04.jpg",
-   "crop": [
-    0.56,
-    0.63,
-    0.26
-   ]
-  },
-  {
-   "w": "please let me go",
-   "ar": "أرجوك، دعني أذهب",
-   "img": "images/s04.jpg",
-   "crop": [
-    0.62,
-    0.7,
-    0.34
-   ]
-  },
-  {
-   "w": "one day I will help you",
-   "ar": "في يوم من الأيام سأساعدك",
-   "img": "images/s05.jpg",
-   "crop": [
-    0.68,
-    0.67,
-    0.28
-   ]
-  },
-  {
-   "w": "the lion laughed",
-   "ar": "ضحك الأسد",
-   "img": "images/s05.jpg",
-   "crop": [
-    0.37,
-    0.28,
-    0.42
-   ]
-  },
-  {
-   "w": "you are too small",
-   "ar": "أنت صغير جدًّا",
-   "img": "images/s05.jpg",
-   "crop": [
-    0.68,
-    0.72,
-    0.34
-   ]
-  },
-  {
-   "w": "the mouse ran away fast",
-   "ar": "هرب الفأر مسرعًا",
-   "img": "images/s06.jpg",
-   "crop": [
-    0.58,
-    0.57,
-    0.3
-   ]
-  },
-  {
-   "w": "under the roots of a tree",
-   "ar": "تحت جذور شجرة",
-   "img": "images/s06.jpg",
-   "crop": [
-    0.88,
-    0.72,
-    0.4
    ]
   },
   {
    "w": "many days later",
    "ar": "بعد أيام كثيرة",
+   "target": "later",
+   "target_ar": "لاحقًا",
    "img": "images/s07.jpg",
    "crop": [
-    0.3,
+    0.45,
     0.4,
-    0.46
+    0.55
    ]
   },
   {
-   "w": "the net fell on the lion",
-   "ar": "سقطت الشبكة على الأسد",
+   "w": "the net fell",
+   "ar": "سقطت الشبكة",
+   "target": "fell",
+   "target_ar": "سقط",
    "img": "images/s08.jpg",
    "crop": [
-    0.42,
+    0.75,
     0.45,
-    0.5
-   ]
-  },
-  {
-   "w": "he could not get out",
-   "ar": "لم يستطع الخروج",
-   "img": "images/s08.jpg",
-   "crop": [
-    0.45,
-    0.65,
     0.4
    ]
   },
   {
-   "w": "he roared and roared",
-   "ar": "زأر وزأر",
+   "w": "get out",
+   "ar": "يخرج",
+   "target": "get out",
+   "target_ar": "يخرج",
    "img": "images/s08.jpg",
    "crop": [
-    0.44,
-    0.42,
+    0.8,
+    0.55,
+    0.28
+   ]
+  },
+  {
+   "w": "roared and roared",
+   "ar": "زأر وزأر",
+   "target": "roared",
+   "target_ar": "زأر",
+   "img": "images/s08.jpg",
+   "crop": [
+    0.65,
+    0.35,
     0.3
    ]
   },
   {
    "w": "heard the roar",
    "ar": "سمع الزئير",
+   "target": "roar",
+   "target_ar": "زئير",
    "img": "images/s09.jpg",
    "crop": [
-    0.2,
-    0.32,
-    0.34
+    0.45,
+    0.62,
+    0.25
    ]
   },
   {
    "w": "through the grass",
    "ar": "عبر العشب",
+   "target": "through",
+   "target_ar": "عبر",
    "img": "images/s09.jpg",
    "crop": [
-    0.55,
-    0.86,
-    0.34
+    0.35,
+    0.75,
+    0.35
    ]
   },
   {
-   "w": "he bit and bit",
-   "ar": "عضّ وعضّ",
+   "w": "bit the ropes",
+   "ar": "عضّ الحبال",
+   "target": "bit",
+   "target_ar": "عضّ",
    "img": "images/s10.jpg",
    "crop": [
-    0.42,
-    0.62,
+    0.38,
+    0.55,
     0.28
    ]
   },
   {
-   "w": "the rope broke",
-   "ar": "انقطع الحبل",
-   "img": "images/s10.jpg",
-   "crop": [
-    0.6,
-    0.8,
-    0.3
-   ]
-  },
-  {
-   "w": "you helped me",
+   "w": "helped me",
    "ar": "ساعدتني",
+   "target": "helped",
+   "target_ar": "ساعد",
    "img": "images/s11.jpg",
    "crop": [
-    0.73,
-    0.68,
-    0.26
+    0.72,
+    0.6,
+    0.25
    ]
   },
   {
-   "w": "they were friends",
-   "ar": "كانا صديقين",
+   "w": "a big help",
+   "ar": "عون كبير",
+   "target": "help",
+   "target_ar": "عون",
    "img": "images/s12.jpg",
    "crop": [
-    0.52,
-    0.55,
-    0.6
-   ]
-  },
-  {
-   "w": "a small friend can be a big help",
-   "ar": "الصديق الصغير قد يكون عونًا كبيرًا",
-   "img": "images/s12.jpg",
-   "crop": [
-    0.58,
-    0.68,
-    0.3
+    0.6,
+    0.5,
+    0.45
    ]
   }
  ],

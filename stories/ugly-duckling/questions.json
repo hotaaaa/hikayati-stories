@@ -2,49 +2,49 @@
  {
   "q": "Mother Duck sat on five eggs.",
   "a": "T",
-  "why": "جلست الأم على خمس بيضات.",
-  "alt": "There were five eggs under Mother Duck."
+  "why": "جلست الأم البطة على خمس بيضات وانتظرت صغارها.",
+  "alt": "Five eggs were under Mother Duck."
  },
  {
   "q": "The last egg was small and yellow.",
   "a": "F",
-  "why": "آخر بيضة كانت كبيرة ورمادية.",
-  "alt": "The big egg was yellow like the others."
+  "why": "آخر بيضة كانت كبيرة، وخرج منها طائر رمادي كبير.",
+  "alt": "The big grey bird came out of a small yellow egg."
  },
  {
-  "q": "The little ducks were kind to the grey bird.",
+  "q": "The little yellow ducks said kind words to the grey bird.",
   "a": "F",
-  "why": "قالوا له إنه قبيح وكبير.",
-  "alt": "The grey bird's brothers said kind words to him."
+  "why": "قال البط الصغير للطائر الرمادي إنه كبير وقبيح.",
+  "alt": "The little yellow ducks were kind to the grey bird."
  },
  {
-  "q": "The cat wanted the grey bird to stay.",
+  "q": "The cat asked the grey bird to stay with her.",
   "a": "F",
-  "why": "القطة قالت له: اذهب بعيدا.",
-  "alt": "The cat asked the grey bird to stay with her."
+  "why": "قالت القطة للطائر الرمادي: اذهب بعيدًا.",
+  "alt": "The cat wanted the grey bird to live with her."
  },
  {
   "q": "The grey bird hid under the tall grass in winter.",
   "a": "T",
-  "why": "اختبأ تحت العشب الطويل من البرد.",
+  "why": "في الشتاء اختبأ الطائر الرمادي تحت العشب الطويل وانتظر الشمس.",
   "alt": "In winter the grey bird hid in the tall grass."
  },
  {
-  "q": "The grey bird learned to swim in the river.",
-  "a": "N",
-  "why": "القصة لا تقول ذلك.",
-  "alt": "The story says the grey bird learned to swim."
- },
- {
-  "q": "In spring he saw a white bird in the water, and it was him.",
+  "q": "The grey bird saw big white birds flying over the water in autumn.",
   "a": "T",
-  "why": "نظر في الماء فرأى نفسه بجعة بيضاء.",
-  "alt": "The white bird he saw in the water was his own reflection."
+  "why": "في الخريف رأى الطائر الرمادي طيورًا بيضاء كبيرة تطير فوق الماء.",
+  "alt": "Big white birds flew over the water in autumn, and the grey bird watched them."
  },
  {
-  "q": "The grey bird had a name.",
-  "a": "N",
-  "why": "القصة لا تذكر له اسما.",
-  "alt": "The story tells us the grey bird's name."
+  "q": "In spring the grey bird saw a white bird in the water, and that white bird was his own reflection.",
+  "a": "T",
+  "why": "في الربيع نظر الطائر الرمادي في الماء، فرأى نفسه بجعة بيضاء.",
+  "alt": "The white bird the grey bird saw in the water in spring was himself."
+ },
+ {
+  "q": "The two white swans told the grey bird to go away.",
+  "a": "F",
+  "why": "قالت البجعتان البيضاوتان للطائر الرمادي: أنت واحد منا، تعال وطر معنا.",
+  "alt": "The two white swans chased the grey bird away from the water."
  }
 ]

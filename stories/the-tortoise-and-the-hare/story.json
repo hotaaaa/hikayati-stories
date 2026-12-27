@@ -67,8 +67,10 @@
  ],
  "words": [
   {
-   "w": "A hare lived in the forest",
-   "ar": "عاش أرنب في الغابة",
+   "w": "in the forest",
+   "ar": "في الغابة",
+   "target": "in",
+   "target_ar": "في",
    "img": "images/s01.jpg",
    "crop": [
     0.4,
@@ -77,38 +79,70 @@
    ]
   },
   {
-   "w": "he ran all day",
-   "ar": "ركض الأرنب طوال اليوم",
+   "w": "very fast",
+   "ar": "سريع جدًّا",
+   "target": "fast",
+   "target_ar": "سريع",
    "img": "images/s01.jpg",
    "crop": [
     0.4,
-    0.55,
+    0.5,
     0.45
    ]
   },
   {
-   "w": "A tortoise lived near the river",
-   "ar": "عاشت سلحفاة قرب النهر",
-   "img": "images/s02.jpg",
-   "crop": [
-    0.45,
-    0.5,
-    0.55
-   ]
-  },
-  {
-   "w": "she walked and walked",
-   "ar": "مشت السلحفاة ومشت",
-   "img": "images/s02.jpg",
+   "w": "ran all day",
+   "ar": "ركض طوال اليوم",
+   "target": "ran",
+   "target_ar": "ركض",
+   "img": "images/s01.jpg",
    "crop": [
     0.42,
-    0.58,
+    0.55,
     0.4
    ]
   },
   {
-   "w": "the hare saw the tortoise",
-   "ar": "الأرنب رأى السلحفاة",
+   "w": "near the river",
+   "ar": "قرب النهر",
+   "target": "near",
+   "target_ar": "قرب",
+   "img": "images/s02.jpg",
+   "crop": [
+    0.72,
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "w": "was slow",
+   "ar": "كانت بطيئة",
+   "target": "slow",
+   "target_ar": "بطيء",
+   "img": "images/s02.jpg",
+   "crop": [
+    0.42,
+    0.55,
+    0.4
+   ]
+  },
+  {
+   "w": "walked and walked",
+   "ar": "مشت ومشت",
+   "target": "walked",
+   "target_ar": "مشى",
+   "img": "images/s02.jpg",
+   "crop": [
+    0.42,
+    0.6,
+    0.38
+   ]
+  },
+  {
+   "w": "saw the tortoise",
+   "ar": "رأى السلحفاة",
+   "target": "saw",
+   "target_ar": "رأى",
    "img": "images/s03.jpg",
    "crop": [
     0.46,
@@ -117,18 +151,10 @@
    ]
   },
   {
-   "w": "you are so slow",
-   "ar": "أنت بطيئة جدًّا",
-   "img": "images/s03.jpg",
-   "crop": [
-    0.3,
-    0.6,
-    0.3
-   ]
-  },
-  {
-   "w": "let's have a race",
-   "ar": "لنتسابق",
+   "w": "have a race",
+   "ar": "نتسابق",
+   "target": "race",
+   "target_ar": "سباق",
    "img": "images/s04.jpg",
    "crop": [
     0.3,
@@ -139,6 +165,8 @@
   {
    "w": "the hare laughed",
    "ar": "ضحك الأرنب",
+   "target": "laughed",
+   "target_ar": "ضحك",
    "img": "images/s04.jpg",
    "crop": [
     0.68,
@@ -147,18 +175,10 @@
    ]
   },
   {
-   "w": "the hare ran fast",
-   "ar": "ركض الأرنب سريعًا",
-   "img": "images/s05.jpg",
-   "crop": [
-    0.26,
-    0.48,
-    0.42
-   ]
-  },
-  {
-   "w": "he was gone in a moment",
-   "ar": "اختفى الأرنب في لحظة",
+   "w": "was gone",
+   "ar": "اختفى",
+   "target": "gone",
+   "target_ar": "اختفى",
    "img": "images/s05.jpg",
    "crop": [
     0.4,
@@ -167,8 +187,10 @@
    ]
   },
   {
-   "w": "the tortoise walked slowly",
-   "ar": "مشت السلحفاة ببطء",
+   "w": "walked slowly",
+   "ar": "مشت ببطء",
+   "target": "slowly",
+   "target_ar": "ببطء",
    "img": "images/s05.jpg",
    "crop": [
     0.78,
@@ -177,8 +199,22 @@
    ]
   },
   {
-   "w": "he could not see the tortoise",
-   "ar": "الأرنب لم يرَ السلحفاة",
+   "w": "looked back",
+   "ar": "نظر إلى الوراء",
+   "target": "back",
+   "target_ar": "إلى الوراء",
+   "img": "images/s06.jpg",
+   "crop": [
+    0.63,
+    0.35,
+    0.35
+   ]
+  },
+  {
+   "w": "could not see",
+   "ar": "لم يرَ",
+   "target": "see",
+   "target_ar": "يرى",
    "img": "images/s06.jpg",
    "crop": [
     0.3,
@@ -187,28 +223,34 @@
    ]
   },
   {
-   "w": "I will rest a little",
-   "ar": "سأستريح قليلًا",
+   "w": "rest a little",
+   "ar": "أستريح قليلًا",
+   "target": "rest",
+   "target_ar": "يستريح",
    "img": "images/s06.jpg",
    "crop": [
     0.63,
     0.5,
-    0.42
+    0.4
    ]
   },
   {
-   "w": "the hare sat under a tree",
-   "ar": "جلس الأرنب تحت شجرة",
+   "w": "under a tree",
+   "ar": "تحت شجرة",
+   "target": "under",
+   "target_ar": "تحت",
    "img": "images/s07.jpg",
    "crop": [
     0.4,
-    0.45,
-    0.55
+    0.42,
+    0.45
    ]
   },
   {
-   "w": "he fell asleep",
-   "ar": "نام الأرنب",
+   "w": "fell asleep",
+   "ar": "نام",
+   "target": "asleep",
+   "target_ar": "نائم",
    "img": "images/s07.jpg",
    "crop": [
     0.33,
@@ -217,28 +259,10 @@
    ]
   },
   {
-   "w": "she passed the tree",
-   "ar": "مرّت السلحفاة بالشجرة",
-   "img": "images/s08.jpg",
-   "crop": [
-    0.62,
-    0.58,
-    0.4
-   ]
-  },
-  {
-   "w": "she did not stop",
-   "ar": "لم تتوقف السلحفاة",
-   "img": "images/s08.jpg",
-   "crop": [
-    0.75,
-    0.55,
-    0.28
-   ]
-  },
-  {
    "w": "step by step",
    "ar": "خطوة بخطوة",
+   "target": "step",
+   "target_ar": "خطوة",
    "img": "images/s08.jpg",
    "crop": [
     0.55,
@@ -247,8 +271,34 @@
    ]
   },
   {
-   "w": "the hare woke up",
-   "ar": "استيقظ الأرنب",
+   "w": "did not stop",
+   "ar": "لم تتوقف",
+   "target": "stop",
+   "target_ar": "يتوقف",
+   "img": "images/s08.jpg",
+   "crop": [
+    0.62,
+    0.58,
+    0.4
+   ]
+  },
+  {
+   "w": "passed the tree",
+   "ar": "مرّت بالشجرة",
+   "target": "passed",
+   "target_ar": "مرّ",
+   "img": "images/s08.jpg",
+   "crop": [
+    0.25,
+    0.35,
+    0.4
+   ]
+  },
+  {
+   "w": "woke up",
+   "ar": "استيقظ",
+   "target": "woke up",
+   "target_ar": "استيقظ",
    "img": "images/s09.jpg",
    "crop": [
     0.25,
@@ -257,18 +307,10 @@
    ]
   },
   {
-   "w": "he looked back",
-   "ar": "نظر الأرنب إلى الوراء",
-   "img": "images/s09.jpg",
-   "crop": [
-    0.26,
-    0.35,
-    0.3
-   ]
-  },
-  {
-   "w": "the hare ran as fast as he could",
-   "ar": "ركض الأرنب بأسرع ما يستطيع",
+   "w": "as fast as",
+   "ar": "بأسرع ما",
+   "target": "as fast as",
+   "target_ar": "بأسرع ما",
    "img": "images/s10.jpg",
    "crop": [
     0.33,
@@ -277,8 +319,10 @@
    ]
   },
   {
-   "w": "the tortoise crossed the line",
-   "ar": "عبرت السلحفاة الخط",
+   "w": "crossed the line",
+   "ar": "عبرت الخط",
+   "target": "crossed",
+   "target_ar": "عبر",
    "img": "images/s11.jpg",
    "crop": [
     0.55,
@@ -287,8 +331,10 @@
    ]
   },
   {
-   "w": "he was too late",
-   "ar": "كان الأرنب قد تأخّر",
+   "w": "too late",
+   "ar": "فات الأوان",
+   "target": "late",
+   "target_ar": "متأخّر",
    "img": "images/s11.jpg",
    "crop": [
     0.22,
@@ -297,18 +343,22 @@
    ]
   },
   {
-   "w": "the tortoise did not stop",
-   "ar": "لم تتوقف السلحفاة، ولا مرة",
+   "w": "learned a lesson",
+   "ar": "تعلّم درسًا",
+   "target": "learned",
+   "target_ar": "تعلّم",
    "img": "images/s12.jpg",
    "crop": [
-    0.38,
-    0.6,
-    0.38
+    0.62,
+    0.5,
+    0.45
    ]
   },
   {
-   "w": "slow and steady wins the race",
-   "ar": "البطيء الذي لا يتوقف يفوز في السباق",
+   "w": "wins the race",
+   "ar": "يفوز في السباق",
+   "target": "wins",
+   "target_ar": "يفوز",
    "img": "images/s12.jpg",
    "crop": [
     0.5,
