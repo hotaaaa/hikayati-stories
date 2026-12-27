@@ -67,22 +67,31 @@
  ],
  "words": [
   {
-   "w": "looks down",
-   "ar": "ينظر إلى أسفل",
-   "target": "down",
-   "target_ar": "إلى أسفل",
-   "img": "images/s01.jpg",
+   "w": "looked (look)",
+   "ar": "نظر",
+   "target": "looked",
+   "base": "look",
+   "target_ar": "نظر",
+   "from": [
+    "looks down",
+    "looked at him"
+   ],
+   "img": "images/s05.jpg",
    "crop": [
-    0.14,
-    0.35,
-    0.3
+    0.72,
+    0.42,
+    0.28
    ]
   },
   {
-   "w": "made a nest",
-   "ar": "صنعت عشًّا",
+   "w": "nest",
+   "ar": "عش",
    "target": "nest",
+   "base": "",
    "target_ar": "عش",
+   "from": [
+    "made a nest"
+   ],
    "img": "images/s02.jpg",
    "crop": [
     0.33,
@@ -91,10 +100,14 @@
    ]
   },
   {
-   "w": "by the water",
-   "ar": "بجانب الماء",
+   "w": "by",
+   "ar": "بجانب",
    "target": "by",
+   "base": "",
    "target_ar": "بجانب",
+   "from": [
+    "by the water"
+   ],
    "img": "images/s02.jpg",
    "crop": [
     0.45,
@@ -103,10 +116,14 @@
    ]
   },
   {
-   "w": "five eggs",
-   "ar": "خمس بيضات",
-   "target": "eggs",
-   "target_ar": "بيضات",
+   "w": "egg",
+   "ar": "بيضة",
+   "target": "egg",
+   "base": "",
+   "target_ar": "بيضة",
+   "from": [
+    "five eggs"
+   ],
    "img": "images/s02.jpg",
    "crop": [
     0.33,
@@ -115,10 +132,14 @@
    ]
   },
   {
-   "w": "mother duck",
-   "ar": "الأم البطة",
+   "w": "duck",
+   "ar": "بطة",
    "target": "duck",
+   "base": "",
    "target_ar": "بطة",
+   "from": [
+    "mother duck"
+   ],
    "img": "images/s02.jpg",
    "crop": [
     0.32,
@@ -127,22 +148,14 @@
    ]
   },
   {
-   "w": "came out",
-   "ar": "خرجت",
-   "target": "came out",
-   "target_ar": "خرج",
-   "img": "images/s03.jpg",
-   "crop": [
-    0.42,
-    0.55,
-    0.4
-   ]
-  },
-  {
-   "w": "small and yellow",
-   "ar": "صغيرة وصفراء",
+   "w": "yellow",
+   "ar": "أصفر",
    "target": "yellow",
+   "base": "",
    "target_ar": "أصفر",
+   "from": [
+    "small and yellow"
+   ],
    "img": "images/s03.jpg",
    "crop": [
     0.55,
@@ -151,10 +164,14 @@
    ]
   },
   {
-   "w": "did not open",
-   "ar": "لم تنفتح",
+   "w": "open",
+   "ar": "ينفتح",
    "target": "open",
+   "base": "",
    "target_ar": "ينفتح",
+   "from": [
+    "did not open"
+   ],
    "img": "images/s04.jpg",
    "crop": [
     0.72,
@@ -163,10 +180,14 @@
    ]
   },
   {
-   "w": "grey bird",
-   "ar": "طائر رمادي",
+   "w": "grey",
+   "ar": "رمادي",
    "target": "grey",
+   "base": "",
    "target_ar": "رمادي",
+   "from": [
+    "grey bird"
+   ],
    "img": "images/s04.jpg",
    "crop": [
     0.72,
@@ -175,22 +196,14 @@
    ]
   },
   {
-   "w": "looked at him",
-   "ar": "نظر إليه",
-   "target": "looked",
-   "target_ar": "نظر",
-   "img": "images/s05.jpg",
-   "crop": [
-    0.72,
-    0.42,
-    0.28
-   ]
-  },
-  {
-   "w": "did not understand",
-   "ar": "لم يفهم",
+   "w": "understand",
+   "ar": "يفهم",
    "target": "understand",
+   "base": "",
    "target_ar": "يفهم",
+   "from": [
+    "did not understand"
+   ],
    "img": "images/s05.jpg",
    "crop": [
     0.7,
@@ -199,10 +212,14 @@
    ]
   },
   {
-   "w": "felt sad",
-   "ar": "شعر بالحزن",
+   "w": "sad",
+   "ar": "حزين",
    "target": "sad",
+   "base": "",
    "target_ar": "حزين",
+   "from": [
+    "felt sad"
+   ],
    "img": "images/s05.jpg",
    "crop": [
     0.74,
@@ -211,10 +228,14 @@
    ]
   },
   {
-   "w": "to the water",
-   "ar": "إلى الماء",
+   "w": "to",
+   "ar": "إلى",
    "target": "to",
+   "base": "",
    "target_ar": "إلى",
+   "from": [
+    "to the water"
+   ],
    "img": "images/s06.jpg",
    "crop": [
     0.55,
@@ -223,10 +244,14 @@
    ]
   },
   {
-   "w": "Go away",
-   "ar": "اذهب بعيدًا",
+   "w": "away",
+   "ar": "بعيدا",
    "target": "away",
+   "base": "",
    "target_ar": "بعيدا",
+   "from": [
+    "Go away"
+   ],
    "img": "images/s07.jpg",
    "crop": [
     0.15,
@@ -235,10 +260,14 @@
    ]
   },
   {
-   "w": "all alone",
-   "ar": "وحده تمامًا",
+   "w": "alone",
+   "ar": "وحده",
    "target": "alone",
+   "base": "",
    "target_ar": "وحده",
+   "from": [
+    "all alone"
+   ],
    "img": "images/s07.jpg",
    "crop": [
     0.72,
@@ -247,10 +276,14 @@
    ]
   },
   {
-   "w": "flew over",
-   "ar": "طارت فوق",
+   "w": "over",
+   "ar": "فوق",
    "target": "over",
+   "base": "",
    "target_ar": "فوق",
+   "from": [
+    "flew over"
+   ],
    "img": "images/s08.jpg",
    "crop": [
     0.72,
@@ -259,10 +292,14 @@
    ]
   },
   {
-   "w": "long necks",
-   "ar": "أعناق طويلة",
-   "target": "necks",
-   "target_ar": "أعناق",
+   "w": "neck",
+   "ar": "عنق",
+   "target": "neck",
+   "base": "",
+   "target_ar": "عنق",
+   "from": [
+    "long necks"
+   ],
    "img": "images/s08.jpg",
    "crop": [
     0.62,
@@ -271,10 +308,14 @@
    ]
   },
   {
-   "w": "wide wings",
-   "ar": "أجنحة واسعة",
-   "target": "wings",
-   "target_ar": "أجنحة",
+   "w": "wing",
+   "ar": "جناح",
+   "target": "wing",
+   "base": "",
+   "target_ar": "جناح",
+   "from": [
+    "wide wings"
+   ],
    "img": "images/s08.jpg",
    "crop": [
     0.85,
@@ -283,10 +324,14 @@
    ]
   },
   {
-   "w": "hid under",
-   "ar": "اختبأ تحت",
+   "w": "under",
+   "ar": "تحت",
    "target": "under",
+   "base": "",
    "target_ar": "تحت",
+   "from": [
+    "hid under"
+   ],
    "img": "images/s09.jpg",
    "crop": [
     0.12,
@@ -295,10 +340,14 @@
    ]
   },
   {
-   "w": "closed his eyes",
-   "ar": "أغلق عينيه",
+   "w": "closed (close)",
+   "ar": "أغلق",
    "target": "closed",
+   "base": "close",
    "target_ar": "أغلق",
+   "from": [
+    "closed his eyes"
+   ],
    "img": "images/s09.jpg",
    "crop": [
     0.1,
@@ -307,10 +356,14 @@
    ]
   },
   {
-   "w": "stood up",
+   "w": "stood (stand)",
    "ar": "وقف",
-   "target": "stood up",
+   "target": "stood",
+   "base": "stand",
    "target_ar": "وقف",
+   "from": [
+    "stood up"
+   ],
    "img": "images/s10.jpg",
    "crop": [
     0.4,
@@ -319,10 +372,14 @@
    ]
   },
   {
-   "w": "big and strong",
-   "ar": "كبير وقوي",
+   "w": "strong",
+   "ar": "قوي",
    "target": "strong",
+   "base": "",
    "target_ar": "قوي",
+   "from": [
+    "big and strong"
+   ],
    "img": "images/s10.jpg",
    "crop": [
     0.4,
@@ -331,10 +388,14 @@
    ]
   },
   {
-   "w": "looked back",
-   "ar": "نظر إلى الوراء",
+   "w": "back",
+   "ar": "إلى الوراء",
    "target": "back",
+   "base": "",
    "target_ar": "إلى الوراء",
+   "from": [
+    "looked back"
+   ],
    "img": "images/s11.jpg",
    "crop": [
     0.3,
@@ -343,10 +404,14 @@
    ]
   },
   {
-   "w": "fly with us",
-   "ar": "طر معنا",
+   "w": "fly",
+   "ar": "يطير",
    "target": "fly",
+   "base": "",
    "target_ar": "يطير",
+   "from": [
+    "fly with us"
+   ],
    "img": "images/s12.jpg",
    "crop": [
     0.72,
@@ -355,15 +420,47 @@
    ]
   },
   {
-   "w": "a beautiful swan",
-   "ar": "بجعة جميلة",
+   "w": "swan",
+   "ar": "بجعة",
    "target": "swan",
+   "base": "",
    "target_ar": "بجعة",
+   "from": [
+    "a beautiful swan"
+   ],
    "img": "images/s12.jpg",
    "crop": [
     0.45,
     0.45,
     0.35
+   ]
+  },
+  {
+   "w": "waited (wait)",
+   "ar": "انتظر",
+   "target": "waited",
+   "base": "wait",
+   "target_ar": "انتظر",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.32,
+    0.38,
+    0.35
+   ]
+  },
+  {
+   "w": "bird",
+   "ar": "طائر",
+   "target": "bird",
+   "base": "",
+   "target_ar": "طائر",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.15,
+    0.35,
+    0.3
    ]
   }
  ],
@@ -394,5 +491,8 @@
   "s10": "audio/s10.mp3",
   "s11": "audio/s11.mp3",
   "s12": "audio/s12.mp3"
- }
+ },
+ "retired": [
+  "came out"
+ ]
 }

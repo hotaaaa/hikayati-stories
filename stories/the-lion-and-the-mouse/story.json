@@ -67,10 +67,14 @@
  ],
  "words": [
   {
-   "w": "the lion slept",
-   "ar": "نام الأسد",
+   "w": "slept (sleep)",
+   "ar": "نام",
    "target": "slept",
+   "base": "sleep",
    "target_ar": "نام",
+   "from": [
+    "the lion slept"
+   ],
    "img": "images/s01.jpg",
    "crop": [
     0.28,
@@ -79,10 +83,14 @@
    ]
   },
   {
-   "w": "in the grass",
-   "ar": "في العشب",
+   "w": "in",
+   "ar": "في",
    "target": "in",
+   "base": "",
    "target_ar": "في",
+   "from": [
+    "in the grass"
+   ],
    "img": "images/s02.jpg",
    "crop": [
     0.45,
@@ -91,10 +99,14 @@
    ]
   },
   {
-   "w": "little mouse",
-   "ar": "فأر صغير",
+   "w": "mouse",
+   "ar": "فأر",
    "target": "mouse",
+   "base": "",
    "target_ar": "فأر",
+   "from": [
+    "little mouse"
+   ],
    "img": "images/s02.jpg",
    "crop": [
     0.55,
@@ -103,10 +115,14 @@
    ]
   },
   {
-   "w": "ran by",
-   "ar": "مرّ راكضًا",
+   "w": "ran (run)",
+   "ar": "ركض",
    "target": "ran",
+   "base": "run",
    "target_ar": "ركض",
+   "from": [
+    "ran by"
+   ],
    "img": "images/s02.jpg",
    "crop": [
     0.55,
@@ -115,22 +131,14 @@
    ]
   },
   {
-   "w": "looked for",
-   "ar": "بحث عن",
-   "target": "looked for",
-   "target_ar": "بحث عن",
-   "img": "images/s02.jpg",
-   "crop": [
-    0.53,
-    0.6,
-    0.22
-   ]
-  },
-  {
-   "w": "did not see",
-   "ar": "لم يرَ",
+   "w": "see",
+   "ar": "يرى",
    "target": "see",
+   "base": "",
    "target_ar": "يرى",
+   "from": [
+    "did not see"
+   ],
    "img": "images/s02.jpg",
    "crop": [
     0.12,
@@ -139,10 +147,14 @@
    ]
   },
   {
-   "w": "ran over",
-   "ar": "ركض فوق",
+   "w": "over",
+   "ar": "فوق",
    "target": "over",
+   "base": "",
    "target_ar": "فوق",
+   "from": [
+    "ran over"
+   ],
    "img": "images/s03.jpg",
    "crop": [
     0.62,
@@ -151,10 +163,14 @@
    ]
   },
   {
-   "w": "woke up",
+   "w": "woke (wake)",
    "ar": "استيقظ",
-   "target": "woke up",
+   "target": "woke",
+   "base": "wake",
    "target_ar": "استيقظ",
+   "from": [
+    "woke up"
+   ],
    "img": "images/s03.jpg",
    "crop": [
     0.25,
@@ -163,10 +179,14 @@
    ]
   },
   {
-   "w": "let him go",
-   "ar": "تركه يذهب",
+   "w": "let",
+   "ar": "يدع",
    "target": "let",
+   "base": "",
    "target_ar": "يدع",
+   "from": [
+    "let him go"
+   ],
    "img": "images/s03.jpg",
    "crop": [
     0.7,
@@ -175,10 +195,14 @@
    ]
   },
   {
-   "w": "was afraid",
-   "ar": "كان خائفًا",
+   "w": "afraid",
+   "ar": "خائف",
    "target": "afraid",
+   "base": "",
    "target_ar": "خائف",
+   "from": [
+    "was afraid"
+   ],
    "img": "images/s04.jpg",
    "crop": [
     0.85,
@@ -187,10 +211,14 @@
    ]
   },
   {
-   "w": "looked at him",
-   "ar": "نظر إليه",
+   "w": "looked (look)",
+   "ar": "نظر",
    "target": "looked",
+   "base": "look",
    "target_ar": "نظر",
+   "from": [
+    "looked at him"
+   ],
    "img": "images/s04.jpg",
    "crop": [
     0.55,
@@ -199,10 +227,14 @@
    ]
   },
   {
-   "w": "too small",
-   "ar": "صغير جدًّا",
+   "w": "small",
+   "ar": "صغير",
    "target": "small",
+   "base": "",
    "target_ar": "صغير",
+   "from": [
+    "too small"
+   ],
    "img": "images/s05.jpg",
    "crop": [
     0.62,
@@ -211,10 +243,14 @@
    ]
   },
   {
-   "w": "opened his paw",
-   "ar": "فتح كفّه",
+   "w": "opened (open)",
+   "ar": "فتح",
    "target": "opened",
+   "base": "open",
    "target_ar": "فتح",
+   "from": [
+    "opened his paw"
+   ],
    "img": "images/s05.jpg",
    "crop": [
     0.35,
@@ -223,10 +259,14 @@
    ]
   },
   {
-   "w": "Go home",
-   "ar": "اذهب إلى بيتك",
+   "w": "home",
+   "ar": "بيت",
    "target": "home",
+   "base": "",
    "target_ar": "بيت",
+   "from": [
+    "Go home"
+   ],
    "img": "images/s05.jpg",
    "crop": [
     0.66,
@@ -235,22 +275,14 @@
    ]
   },
   {
-   "w": "ran away",
-   "ar": "هرب",
-   "target": "ran away",
-   "target_ar": "هرب",
-   "img": "images/s06.jpg",
-   "crop": [
-    0.62,
-    0.55,
-    0.25
-   ]
-  },
-  {
-   "w": "under the roots",
-   "ar": "تحت الجذور",
+   "w": "roots",
+   "ar": "جذور",
    "target": "roots",
+   "base": "",
    "target_ar": "جذور",
+   "from": [
+    "under the roots"
+   ],
    "img": "images/s06.jpg",
    "crop": [
     0.78,
@@ -259,10 +291,14 @@
    ]
   },
   {
-   "w": "many days later",
-   "ar": "بعد أيام كثيرة",
+   "w": "later",
+   "ar": "لاحقًا",
    "target": "later",
+   "base": "",
    "target_ar": "لاحقًا",
+   "from": [
+    "many days later"
+   ],
    "img": "images/s07.jpg",
    "crop": [
     0.45,
@@ -271,10 +307,14 @@
    ]
   },
   {
-   "w": "the net fell",
-   "ar": "سقطت الشبكة",
+   "w": "fell (fall)",
+   "ar": "سقط",
    "target": "fell",
+   "base": "fall",
    "target_ar": "سقط",
+   "from": [
+    "the net fell"
+   ],
    "img": "images/s08.jpg",
    "crop": [
     0.75,
@@ -283,22 +323,14 @@
    ]
   },
   {
-   "w": "get out",
-   "ar": "يخرج",
-   "target": "get out",
-   "target_ar": "يخرج",
-   "img": "images/s08.jpg",
-   "crop": [
-    0.8,
-    0.55,
-    0.28
-   ]
-  },
-  {
-   "w": "roared and roared",
-   "ar": "زأر وزأر",
+   "w": "roared (roar)",
+   "ar": "زأر",
    "target": "roared",
+   "base": "roar",
    "target_ar": "زأر",
+   "from": [
+    "roared and roared"
+   ],
    "img": "images/s08.jpg",
    "crop": [
     0.65,
@@ -307,10 +339,14 @@
    ]
   },
   {
-   "w": "heard the roar",
-   "ar": "سمع الزئير",
+   "w": "roar",
+   "ar": "زئير",
    "target": "roar",
+   "base": "",
    "target_ar": "زئير",
+   "from": [
+    "heard the roar"
+   ],
    "img": "images/s09.jpg",
    "crop": [
     0.45,
@@ -319,10 +355,14 @@
    ]
   },
   {
-   "w": "through the grass",
-   "ar": "عبر العشب",
+   "w": "through",
+   "ar": "عبر",
    "target": "through",
+   "base": "",
    "target_ar": "عبر",
+   "from": [
+    "through the grass"
+   ],
    "img": "images/s09.jpg",
    "crop": [
     0.35,
@@ -331,10 +371,14 @@
    ]
   },
   {
-   "w": "bit the ropes",
-   "ar": "عضّ الحبال",
+   "w": "bit (bite)",
+   "ar": "عضّ",
    "target": "bit",
+   "base": "bite",
    "target_ar": "عضّ",
+   "from": [
+    "bit the ropes"
+   ],
    "img": "images/s10.jpg",
    "crop": [
     0.38,
@@ -343,10 +387,14 @@
    ]
   },
   {
-   "w": "helped me",
-   "ar": "ساعدتني",
+   "w": "helped (help)",
+   "ar": "ساعد",
    "target": "helped",
+   "base": "help",
    "target_ar": "ساعد",
+   "from": [
+    "helped me"
+   ],
    "img": "images/s11.jpg",
    "crop": [
     0.72,
@@ -355,14 +403,60 @@
    ]
   },
   {
-   "w": "a big help",
-   "ar": "عون كبير",
+   "w": "help",
+   "ar": "عون",
    "target": "help",
+   "base": "",
    "target_ar": "عون",
+   "from": [
+    "a big help"
+   ],
    "img": "images/s12.jpg",
    "crop": [
     0.6,
     0.5,
+    0.45
+   ]
+  },
+  {
+   "w": "lion",
+   "ar": "أسد",
+   "target": "lion",
+   "base": "",
+   "target_ar": "أسد",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.28,
+    0.4,
+    0.45
+   ]
+  },
+  {
+   "w": "net",
+   "ar": "شبكة",
+   "target": "net",
+   "base": "",
+   "target_ar": "شبكة",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.75,
+    0.45,
+    0.45
+   ]
+  },
+  {
+   "w": "big",
+   "ar": "كبير",
+   "target": "big",
+   "base": "",
+   "target_ar": "كبير",
+   "from": [],
+   "img": "images/s12.jpg",
+   "crop": [
+    0.55,
+    0.45,
     0.45
    ]
   }
@@ -394,5 +488,10 @@
   "s10": "audio/s10.mp3",
   "s11": "audio/s11.mp3",
   "s12": "audio/s12.mp3"
- }
+ },
+ "retired": [
+  "looked for",
+  "ran away",
+  "get out"
+ ]
 }

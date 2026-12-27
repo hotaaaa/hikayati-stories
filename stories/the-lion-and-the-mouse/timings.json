@@ -56,473 +56,278 @@
    }
   ]
  },
- "k_thelionslept": {
-  "dur": 2.448,
-  "text": "The lion slept.",
+ "k_slept": {
+  "dur": 1.872,
+  "text": "Slept.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.189,
-    "w": "The"
-   },
-   {
-    "t": 0.312,
-    "d": 0.465,
-    "w": "lion"
-   },
-   {
-    "t": 0.791,
-    "d": 0.64,
-    "w": "slept"
+    "d": 0.77,
+    "w": "Slept"
    }
   ]
  },
- "k_inthegrass": {
-  "dur": 2.112,
-  "text": "In the grass.",
+ "k_in": {
+  "dur": 1.872,
+  "text": "In.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.203,
+    "d": 0.567,
     "w": "In"
-   },
-   {
-    "t": 0.326,
-    "d": 0.087,
-    "w": "the"
-   },
-   {
-    "t": 0.428,
-    "d": 0.669,
-    "w": "grass"
    }
   ]
  },
- "k_littlemouse": {
-  "dur": 2.04,
-  "text": "Little mouse.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.334,
-    "w": "Little"
-   },
-   {
-    "t": 0.457,
-    "d": 0.581,
-    "w": "mouse"
-   }
-  ]
- },
- "k_ranby": {
-  "dur": 2.136,
-  "text": "Ran by.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.436,
-    "w": "Ran"
-   },
-   {
-    "t": 0.559,
-    "d": 0.538,
-    "w": "by"
-   }
-  ]
- },
- "k_lookedfor": {
-  "dur": 2.136,
-  "text": "Looked for.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.436,
-    "w": "Looked"
-   },
-   {
-    "t": 0.559,
-    "d": 0.538,
-    "w": "for"
-   }
-  ]
- },
- "k_didnotsee": {
-  "dur": 2.232,
-  "text": "Did not see.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.247,
-    "w": "Did"
-   },
-   {
-    "t": 0.37,
-    "d": 0.32,
-    "w": "not"
-   },
-   {
-    "t": 0.704,
-    "d": 0.494,
-    "w": "see"
-   }
-  ]
- },
- "k_ranover": {
-  "dur": 2.088,
-  "text": "Ran over.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.436,
-    "w": "Ran"
-   },
-   {
-    "t": 0.559,
-    "d": 0.523,
-    "w": "over"
-   }
-  ]
- },
- "k_wokeup": {
-  "dur": 1.992,
-  "text": "Woke up.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.392,
-    "w": "Woke"
-   },
-   {
-    "t": 0.515,
-    "d": 0.465,
-    "w": "up"
-   }
-  ]
- },
- "k_lethimgo": {
-  "dur": 2.136,
-  "text": "Let him go.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.291,
-    "w": "Let"
-   },
-   {
-    "t": 0.413,
-    "d": 0.174,
-    "w": "him"
-   },
-   {
-    "t": 0.602,
-    "d": 0.494,
-    "w": "go"
-   }
-  ]
- },
- "k_wasafraid": {
-  "dur": 2.088,
-  "text": "Was afraid.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.247,
-    "w": "Was"
-   },
-   {
-    "t": 0.37,
-    "d": 0.712,
-    "w": "afraid"
-   }
-  ]
- },
- "k_lookedathim": {
-  "dur": 2.04,
-  "text": "Looked at him.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.407,
-    "w": "Looked"
-   },
-   {
-    "t": 0.53,
-    "d": 0.073,
-    "w": "at"
-   },
-   {
-    "t": 0.617,
-    "d": 0.407,
-    "w": "him"
-   }
-  ]
- },
- "k_toosmall": {
-  "dur": 2.04,
-  "text": "Too small.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.305,
-    "w": "Too"
-   },
-   {
-    "t": 0.428,
-    "d": 0.581,
-    "w": "small"
-   }
-  ]
- },
- "k_openedhispaw": {
-  "dur": 2.208,
-  "text": "Opened his paw.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.407,
-    "w": "Opened"
-   },
-   {
-    "t": 0.53,
-    "d": 0.174,
-    "w": "his"
-   },
-   {
-    "t": 0.719,
-    "d": 0.465,
-    "w": "paw"
-   }
-  ]
- },
- "k_gohome": {
-  "dur": 1.968,
-  "text": "Go home.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.291,
-    "w": "Go"
-   },
-   {
-    "t": 0.413,
-    "d": 0.523,
-    "w": "home"
-   }
-  ]
- },
- "k_ranaway": {
-  "dur": 2.136,
-  "text": "Ran away.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.363,
-    "w": "Ran"
-   },
-   {
-    "t": 0.486,
-    "d": 0.61,
-    "w": "away"
-   }
-  ]
- },
- "k_undertheroots": {
-  "dur": 2.16,
-  "text": "Under the roots.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.32,
-    "w": "Under"
-   },
-   {
-    "t": 0.442,
-    "d": 0.116,
-    "w": "the"
-   },
-   {
-    "t": 0.573,
-    "d": 0.581,
-    "w": "roots"
-   }
-  ]
- },
- "k_manydayslater": {
-  "dur": 2.4,
-  "text": "Many days later.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.407,
-    "w": "Many"
-   },
-   {
-    "t": 0.53,
-    "d": 0.349,
-    "w": "days"
-   },
-   {
-    "t": 0.893,
-    "d": 0.494,
-    "w": "later"
-   }
-  ]
- },
- "k_thenetfell": {
-  "dur": 2.184,
-  "text": "The net fell.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.189,
-    "w": "The"
-   },
-   {
-    "t": 0.312,
-    "d": 0.32,
-    "w": "net"
-   },
-   {
-    "t": 0.646,
-    "d": 0.523,
-    "w": "fell"
-   }
-  ]
- },
- "k_getout": {
+ "k_mouse": {
   "dur": 1.896,
-  "text": "Get out.",
+  "text": "Mouse.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.262,
-    "w": "Get"
-   },
-   {
-    "t": 0.384,
-    "d": 0.509,
-    "w": "out"
+    "d": 0.799,
+    "w": "Mouse"
    }
   ]
  },
- "k_roaredandroared": {
-  "dur": 2.352,
-  "text": "Roared and roared.",
+ "k_ran": {
+  "dur": 1.872,
+  "text": "Ran.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.48,
-    "w": "Roared"
-   },
-   {
-    "t": 0.602,
-    "d": 0.145,
-    "w": "and"
-   },
-   {
-    "t": 0.762,
-    "d": 0.567,
-    "w": "roared"
+    "d": 0.698,
+    "w": "Ran"
    }
   ]
  },
- "k_heardtheroar": {
-  "dur": 2.208,
-  "text": "Heard the roar.",
+ "k_see": {
+  "dur": 1.872,
+  "text": "See.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.363,
-    "w": "Heard"
-   },
-   {
-    "t": 0.486,
-    "d": 0.116,
-    "w": "the"
-   },
-   {
-    "t": 0.617,
-    "d": 0.567,
-    "w": "roar"
+    "d": 0.712,
+    "w": "See"
    }
   ]
  },
- "k_throughthegrass": {
-  "dur": 2.208,
-  "text": "Through the grass.",
+ "k_over": {
+  "dur": 1.872,
+  "text": "Over.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.262,
-    "w": "Through"
-   },
+    "d": 0.683,
+    "w": "Over"
+   }
+  ]
+ },
+ "k_woke": {
+  "dur": 1.872,
+  "text": "Woke.",
+  "words": [
    {
-    "t": 0.384,
-    "d": 0.116,
-    "w": "the"
-   },
-   {
-    "t": 0.515,
+    "t": 0.108,
     "d": 0.654,
-    "w": "grass"
+    "w": "Woke"
    }
   ]
  },
- "k_bittheropes": {
-  "dur": 2.16,
-  "text": "Bit the ropes.",
+ "k_let": {
+  "dur": 1.872,
+  "text": "Let.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.262,
-    "w": "Bit"
-   },
+    "d": 0.669,
+    "w": "Let"
+   }
+  ]
+ },
+ "k_afraid": {
+  "dur": 1.968,
+  "text": "Afraid.",
+  "words": [
    {
-    "t": 0.384,
-    "d": 0.116,
-    "w": "the"
-   },
+    "t": 0.108,
+    "d": 0.872,
+    "w": "Afraid"
+   }
+  ]
+ },
+ "k_looked": {
+  "dur": 1.872,
+  "text": "Looked.",
+  "words": [
    {
-    "t": 0.515,
+    "t": 0.108,
+    "d": 0.698,
+    "w": "Looked"
+   }
+  ]
+ },
+ "k_small": {
+  "dur": 1.944,
+  "text": "Small.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.814,
+    "w": "Small"
+   }
+  ]
+ },
+ "k_opened": {
+  "dur": 1.872,
+  "text": "Opened.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.741,
+    "w": "Opened"
+   }
+  ]
+ },
+ "k_home": {
+  "dur": 1.872,
+  "text": "Home.",
+  "words": [
+   {
+    "t": 0.108,
     "d": 0.625,
-    "w": "ropes"
+    "w": "Home"
    }
   ]
  },
- "k_helpedme": {
-  "dur": 1.92,
-  "text": "Helped me.",
+ "k_roots": {
+  "dur": 1.872,
+  "text": "Roots.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.421,
+    "d": 0.756,
+    "w": "Roots"
+   }
+  ]
+ },
+ "k_later": {
+  "dur": 1.872,
+  "text": "Later.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.669,
+    "w": "Later"
+   }
+  ]
+ },
+ "k_fell": {
+  "dur": 1.872,
+  "text": "Fell.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.727,
+    "w": "Fell"
+   }
+  ]
+ },
+ "k_roared": {
+  "dur": 1.872,
+  "text": "Roared.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.712,
+    "w": "Roared"
+   }
+  ]
+ },
+ "k_roar": {
+  "dur": 1.872,
+  "text": "Roar.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.727,
+    "w": "Roar"
+   }
+  ]
+ },
+ "k_through": {
+  "dur": 1.872,
+  "text": "Through.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.64,
+    "w": "Through"
+   }
+  ]
+ },
+ "k_bit": {
+  "dur": 1.872,
+  "text": "Bit.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.523,
+    "w": "Bit"
+   }
+  ]
+ },
+ "k_helped": {
+  "dur": 1.872,
+  "text": "Helped.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.64,
     "w": "Helped"
-   },
-   {
-    "t": 0.544,
-    "d": 0.349,
-    "w": "me"
    }
   ]
  },
- "k_abighelp": {
-  "dur": 2.136,
-  "text": "A big help.",
+ "k_help": {
+  "dur": 1.872,
+  "text": "Help.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.189,
-    "w": "A"
-   },
+    "d": 0.64,
+    "w": "Help"
+   }
+  ]
+ },
+ "k_lion": {
+  "dur": 1.872,
+  "text": "Lion.",
+  "words": [
    {
-    "t": 0.312,
-    "d": 0.247,
-    "w": "big"
-   },
+    "t": 0.108,
+    "d": 0.712,
+    "w": "Lion"
+   }
+  ]
+ },
+ "k_net": {
+  "dur": 1.872,
+  "text": "Net.",
+  "words": [
    {
-    "t": 0.573,
-    "d": 0.538,
-    "w": "help"
+    "t": 0.108,
+    "d": 0.669,
+    "w": "Net"
+   }
+  ]
+ },
+ "k_big": {
+  "dur": 1.872,
+  "text": "Big.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.61,
+    "w": "Big"
    }
   ]
  },

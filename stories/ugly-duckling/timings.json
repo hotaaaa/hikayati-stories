@@ -46,458 +46,278 @@
    }
   ]
  },
- "k_looksdown": {
-  "dur": 2.136,
-  "text": "Looks down.",
+ "k_looked": {
+  "dur": 1.872,
+  "text": "Looked.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.451,
-    "w": "Looks"
-   },
-   {
-    "t": 0.573,
-    "d": 0.538,
-    "w": "down"
-   }
-  ]
- },
- "k_madeanest": {
-  "dur": 2.208,
-  "text": "Made a nest.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.378,
-    "w": "Made"
-   },
-   {
-    "t": 0.501,
-    "d": 0.044,
-    "w": "a"
-   },
-   {
-    "t": 0.559,
-    "d": 0.625,
-    "w": "nest"
-   }
-  ]
- },
- "k_bythewater": {
-  "dur": 2.112,
-  "text": "By the water.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.276,
-    "w": "By"
-   },
-   {
-    "t": 0.399,
-    "d": 0.131,
-    "w": "the"
-   },
-   {
-    "t": 0.544,
-    "d": 0.552,
-    "w": "water"
-   }
-  ]
- },
- "k_fiveeggs": {
-  "dur": 2.208,
-  "text": "Five eggs.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.465,
-    "w": "Five"
-   },
-   {
-    "t": 0.588,
-    "d": 0.61,
-    "w": "eggs"
-   }
-  ]
- },
- "k_motherduck": {
-  "dur": 2.112,
-  "text": "Mother duck.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.465,
-    "w": "Mother"
-   },
-   {
-    "t": 0.588,
-    "d": 0.509,
-    "w": "duck"
-   }
-  ]
- },
- "k_cameout": {
-  "dur": 1.968,
-  "text": "Came out.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.334,
-    "w": "Came"
-   },
-   {
-    "t": 0.457,
-    "d": 0.494,
-    "w": "out"
-   }
-  ]
- },
- "k_smallandyellow": {
-  "dur": 2.472,
-  "text": "Small and yellow.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.567,
-    "w": "Small"
-   },
-   {
-    "t": 0.69,
-    "d": 0.145,
-    "w": "and"
-   },
-   {
-    "t": 0.849,
-    "d": 0.596,
-    "w": "yellow"
-   }
-  ]
- },
- "k_didnotopen": {
-  "dur": 2.208,
-  "text": "Did not open.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.247,
-    "w": "Did"
-   },
-   {
-    "t": 0.37,
-    "d": 0.291,
-    "w": "not"
-   },
-   {
-    "t": 0.675,
-    "d": 0.509,
-    "w": "open"
-   }
-  ]
- },
- "k_greybird": {
-  "dur": 2.064,
-  "text": "Grey bird.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.349,
-    "w": "Grey"
-   },
-   {
-    "t": 0.471,
-    "d": 0.581,
-    "w": "bird"
-   }
-  ]
- },
- "k_lookedathim": {
-  "dur": 2.04,
-  "text": "Looked at him.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.407,
+    "d": 0.698,
     "w": "Looked"
-   },
-   {
-    "t": 0.53,
-    "d": 0.073,
-    "w": "at"
-   },
-   {
-    "t": 0.617,
-    "d": 0.407,
-    "w": "him"
    }
   ]
  },
- "k_didnotunderstand": {
-  "dur": 2.568,
-  "text": "Did not understand.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.233,
-    "w": "Did"
-   },
-   {
-    "t": 0.355,
-    "d": 0.276,
-    "w": "not"
-   },
-   {
-    "t": 0.646,
-    "d": 0.901,
-    "w": "understand"
-   }
-  ]
- },
- "k_feltsad": {
-  "dur": 2.16,
-  "text": "Felt sad.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.421,
-    "w": "Felt"
-   },
-   {
-    "t": 0.544,
-    "d": 0.581,
-    "w": "sad"
-   }
-  ]
- },
- "k_tothewater": {
-  "dur": 2.016,
-  "text": "To the water.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.189,
-    "w": "To"
-   },
-   {
-    "t": 0.312,
-    "d": 0.131,
-    "w": "the"
-   },
-   {
-    "t": 0.457,
-    "d": 0.552,
-    "w": "water"
-   }
-  ]
- },
- "k_goaway": {
-  "dur": 2.04,
-  "text": "Go away.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.305,
-    "w": "Go"
-   },
-   {
-    "t": 0.428,
-    "d": 0.581,
-    "w": "away"
-   }
-  ]
- },
- "k_allalone": {
-  "dur": 2.016,
-  "text": "All alone.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.291,
-    "w": "All"
-   },
-   {
-    "t": 0.413,
-    "d": 0.596,
-    "w": "alone"
-   }
-  ]
- },
- "k_flewover": {
-  "dur": 2.04,
-  "text": "Flew over.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.407,
-    "w": "Flew"
-   },
-   {
-    "t": 0.53,
-    "d": 0.509,
-    "w": "over"
-   }
-  ]
- },
- "k_longnecks": {
-  "dur": 2.184,
-  "text": "Long necks.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.451,
-    "w": "Long"
-   },
-   {
-    "t": 0.573,
-    "d": 0.596,
-    "w": "necks"
-   }
-  ]
- },
- "k_widewings": {
-  "dur": 2.16,
-  "text": "Wide wings.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.421,
-    "w": "Wide"
-   },
-   {
-    "t": 0.544,
-    "d": 0.596,
-    "w": "wings"
-   }
-  ]
- },
- "k_hidunder": {
+ "k_nest": {
   "dur": 1.92,
-  "text": "Hid under.",
+  "text": "Nest.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.291,
-    "w": "Hid"
-   },
-   {
-    "t": 0.413,
-    "d": 0.494,
-    "w": "under"
+    "d": 0.814,
+    "w": "Nest"
    }
   ]
  },
- "k_closedhiseyes": {
-  "dur": 2.352,
-  "text": "Closed his eyes.",
+ "k_by": {
+  "dur": 1.872,
+  "text": "By.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.436,
-    "w": "Closed"
-   },
-   {
-    "t": 0.559,
-    "d": 0.16,
-    "w": "his"
-   },
-   {
-    "t": 0.733,
     "d": 0.61,
-    "w": "eyes"
+    "w": "By"
    }
   ]
  },
- "k_stoodup": {
-  "dur": 2.016,
-  "text": "Stood up.",
+ "k_egg": {
+  "dur": 1.872,
+  "text": "Egg.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.451,
-    "w": "Stood"
-   },
-   {
-    "t": 0.573,
-    "d": 0.421,
-    "w": "up"
+    "d": 0.64,
+    "w": "Egg"
    }
   ]
  },
- "k_bigandstrong": {
-  "dur": 2.256,
-  "text": "Big and strong.",
+ "k_duck": {
+  "dur": 1.872,
+  "text": "Duck.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.32,
-    "w": "Big"
-   },
+    "d": 0.61,
+    "w": "Duck"
+   }
+  ]
+ },
+ "k_yellow": {
+  "dur": 1.872,
+  "text": "Yellow.",
+  "words": [
    {
-    "t": 0.442,
-    "d": 0.145,
-    "w": "and"
-   },
+    "t": 0.108,
+    "d": 0.741,
+    "w": "Yellow"
+   }
+  ]
+ },
+ "k_open": {
+  "dur": 1.872,
+  "text": "Open.",
+  "words": [
    {
-    "t": 0.602,
+    "t": 0.108,
     "d": 0.625,
-    "w": "strong"
+    "w": "Open"
    }
   ]
  },
- "k_lookedback": {
-  "dur": 2.088,
-  "text": "Looked back.",
+ "k_grey": {
+  "dur": 1.872,
+  "text": "Grey.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.407,
-    "w": "Looked"
-   },
-   {
-    "t": 0.53,
-    "d": 0.538,
-    "w": "back"
+    "d": 0.654,
+    "w": "Grey"
    }
   ]
  },
- "k_flywithus": {
-  "dur": 2.232,
-  "text": "Fly with us.",
+ "k_understand": {
+  "dur": 2.16,
+  "text": "Understand.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.407,
-    "w": "Fly"
-   },
-   {
-    "t": 0.53,
-    "d": 0.203,
-    "w": "with"
-   },
-   {
-    "t": 0.748,
-    "d": 0.48,
-    "w": "us"
+    "d": 1.032,
+    "w": "Understand"
    }
   ]
  },
- "k_abeautifulswan": {
-  "dur": 2.472,
-  "text": "A beautiful swan.",
+ "k_sad": {
+  "dur": 1.896,
+  "text": "Sad.",
   "words": [
    {
     "t": 0.108,
-    "d": 0.189,
-    "w": "A"
-   },
+    "d": 0.785,
+    "w": "Sad"
+   }
+  ]
+ },
+ "k_to": {
+  "dur": 1.872,
+  "text": "To.",
+  "words": [
    {
-    "t": 0.312,
-    "d": 0.523,
-    "w": "beautiful"
-   },
-   {
-    "t": 0.849,
+    "t": 0.108,
     "d": 0.596,
-    "w": "swan"
+    "w": "To"
+   }
+  ]
+ },
+ "k_away": {
+  "dur": 1.872,
+  "text": "Away.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.741,
+    "w": "Away"
+   }
+  ]
+ },
+ "k_alone": {
+  "dur": 1.896,
+  "text": "Alone.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.77,
+    "w": "Alone"
+   }
+  ]
+ },
+ "k_over": {
+  "dur": 1.872,
+  "text": "Over.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.683,
+    "w": "Over"
+   }
+  ]
+ },
+ "k_neck": {
+  "dur": 1.872,
+  "text": "Neck.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.669,
+    "w": "Neck"
+   }
+  ]
+ },
+ "k_wing": {
+  "dur": 1.872,
+  "text": "Wing.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.61,
+    "w": "Wing"
+   }
+  ]
+ },
+ "k_under": {
+  "dur": 1.872,
+  "text": "Under.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.625,
+    "w": "Under"
+   }
+  ]
+ },
+ "k_closed": {
+  "dur": 1.872,
+  "text": "Closed.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.77,
+    "w": "Closed"
+   }
+  ]
+ },
+ "k_stood": {
+  "dur": 1.872,
+  "text": "Stood.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.77,
+    "w": "Stood"
+   }
+  ]
+ },
+ "k_strong": {
+  "dur": 1.896,
+  "text": "Strong.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.77,
+    "w": "Strong"
+   }
+  ]
+ },
+ "k_back": {
+  "dur": 1.872,
+  "text": "Back.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.625,
+    "w": "Back"
+   }
+  ]
+ },
+ "k_fly": {
+  "dur": 1.872,
+  "text": "Fly.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.741,
+    "w": "Fly"
+   }
+  ]
+ },
+ "k_swan": {
+  "dur": 1.944,
+  "text": "Swan.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.814,
+    "w": "Swan"
+   }
+  ]
+ },
+ "k_waited": {
+  "dur": 1.872,
+  "text": "Waited.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.669,
+    "w": "Waited"
+   }
+  ]
+ },
+ "k_bird": {
+  "dur": 1.872,
+  "text": "Bird.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.654,
+    "w": "Bird"
    }
   ]
  },
