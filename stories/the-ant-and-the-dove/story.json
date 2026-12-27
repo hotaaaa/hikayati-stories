@@ -1,0 +1,176 @@
+{
+ "title": "The Ant and the Dove",
+ "title_ar": "النملة والحمامة",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "An ant was thirsty. She went to the water."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "She fell in the water. She could not get out."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "A dove saw the ant. She dropped a leaf."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "The ant climbed on the leaf. She was safe."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "A man came with a net. He wanted the dove."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "The ant bit the man's foot. The dove flew away."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "The dove was safe too. The ant helped her friend."
+  }
+ ],
+ "words": [
+  {
+   "w": "ant",
+   "ar": "نملة",
+   "target": "ant",
+   "base": "",
+   "target_ar": "نملة",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.4,
+    0.6,
+    0.35
+   ]
+  },
+  {
+   "w": "dove",
+   "ar": "حمامة",
+   "target": "dove",
+   "base": "",
+   "target_ar": "حمامة",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.35,
+    0.4,
+    0.4
+   ]
+  },
+  {
+   "w": "water",
+   "ar": "ماء",
+   "target": "water",
+   "base": "",
+   "target_ar": "ماء",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.6,
+    0.65,
+    0.45
+   ]
+  },
+  {
+   "w": "leaf",
+   "ar": "ورقة",
+   "target": "leaf",
+   "base": "",
+   "target_ar": "ورقة",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.55,
+    0.55,
+    0.35
+   ]
+  },
+  {
+   "w": "climbed (climb)",
+   "ar": "صعد",
+   "target": "climbed",
+   "base": "climb",
+   "target_ar": "صعد",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.45,
+    0.55,
+    0.35
+   ]
+  },
+  {
+   "w": "net",
+   "ar": "شبكة",
+   "target": "net",
+   "base": "",
+   "target_ar": "شبكة",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.45,
+    0.55,
+    0.4
+   ]
+  },
+  {
+   "w": "bit (bite)",
+   "ar": "عضّ",
+   "target": "bit",
+   "base": "bite",
+   "target_ar": "عضّ",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.55,
+    0.55,
+    0.35
+   ]
+  },
+  {
+   "w": "safe",
+   "ar": "آمن",
+   "target": "safe",
+   "base": "",
+   "target_ar": "آمن",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.45,
+    0.5,
+    0.35
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3"
+ },
+ "retired": []
+}
