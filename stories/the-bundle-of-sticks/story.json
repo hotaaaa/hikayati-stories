@@ -1,0 +1,257 @@
+{
+ "title": "The Bundle of Sticks",
+ "title_ar": "حزمة العصي",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "An old man lived with his three sons."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "The sons quarrelled every day."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "One day the father called them."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "He gave them a bundle of sticks tied with a cord."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "He said, Break it."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "They tried and tried. Nobody could break it."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "The father untied the cord."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "He gave one stick to each son."
+  },
+  {
+   "id": "s09",
+   "img": "images/s09.jpg",
+   "say": "They broke the sticks at once."
+  },
+  {
+   "id": "s10",
+   "img": "images/s10.jpg",
+   "say": "He said, Together you are strong. Alone you are weak."
+  }
+ ],
+ "words": [
+  {
+   "w": "father",
+   "ar": "أب",
+   "target": "father",
+   "base": "",
+   "target_ar": "أب",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.72,
+    0.42,
+    0.3
+   ]
+  },
+  {
+   "w": "son",
+   "ar": "ابن",
+   "target": "son",
+   "base": "",
+   "target_ar": "ابن",
+   "from": [
+    "sons"
+   ],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.12,
+    0.34,
+    0.3
+   ]
+  },
+  {
+   "w": "quarrelled (quarrel)",
+   "ar": "تخاصم",
+   "target": "quarrelled",
+   "base": "quarrel",
+   "target_ar": "تخاصم",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.48,
+    0.36,
+    0.34
+   ]
+  },
+  {
+   "w": "bundle",
+   "ar": "حزمة",
+   "target": "bundle",
+   "base": "",
+   "target_ar": "حزمة",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.63,
+    0.5,
+    0.34
+   ]
+  },
+  {
+   "w": "stick",
+   "ar": "عصا",
+   "target": "stick",
+   "base": "",
+   "target_ar": "عصا",
+   "from": [
+    "sticks"
+   ],
+   "img": "images/s09.jpg",
+   "crop": [
+    0.25,
+    0.46,
+    0.24
+   ]
+  },
+  {
+   "w": "cord",
+   "ar": "حبل",
+   "target": "cord",
+   "base": "",
+   "target_ar": "حبل",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.55,
+    0.62,
+    0.24
+   ]
+  },
+  {
+   "w": "break",
+   "ar": "يكسر",
+   "target": "break",
+   "base": "",
+   "target_ar": "يكسر",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.55,
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "w": "untied (untie)",
+   "ar": "حلّ",
+   "target": "untied",
+   "base": "untie",
+   "target_ar": "حلّ",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.55,
+    0.58,
+    0.4
+   ]
+  },
+  {
+   "w": "each",
+   "ar": "كل",
+   "target": "each",
+   "base": "",
+   "target_ar": "كل",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.65,
+    0.5,
+    0.28
+   ]
+  },
+  {
+   "w": "tried (try)",
+   "ar": "حاول",
+   "target": "tried",
+   "base": "try",
+   "target_ar": "حاول",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    0.32
+   ]
+  },
+  {
+   "w": "together",
+   "ar": "معًا",
+   "target": "together",
+   "base": "",
+   "target_ar": "معًا",
+   "from": [],
+   "img": "images/s10.jpg",
+   "crop": [
+    0.5,
+    0.45,
+    0.34
+   ]
+  },
+  {
+   "w": "weak",
+   "ar": "ضعيف",
+   "target": "weak",
+   "base": "",
+   "target_ar": "ضعيف",
+   "from": [],
+   "img": "images/s10.jpg",
+   "crop": [
+    0.5,
+    0.22,
+    0.3
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg",
+  "s09": "images/s09.jpg",
+  "s10": "images/s10.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3",
+  "s09": "audio/s09.mp3",
+  "s10": "audio/s10.mp3"
+ },
+ "retired": []
+}
