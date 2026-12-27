@@ -1,0 +1,38 @@
+[
+ {
+  "q": "Many mice lived in a big house.",
+  "a": "T",
+  "why": "عاشت فئران كثيرة في منزل كبير، وكان عندها طعام كل يوم.",
+  "alt": "A family of mice lived together in a house."
+ },
+ {
+  "q": "A cat came to the house.",
+  "a": "T",
+  "why": "جاءت قطة كبيرة سريعة إلى المنزل.",
+  "alt": "A big cat came to live in the house."
+ },
+ {
+  "q": "The cat caught a mouse every night.",
+  "a": "T",
+  "why": "كانت القطة تمسك فأرًا كل ليلة، ولهذا كانت الفئران خائفة.",
+  "alt": "The cat hunted the mice at night."
+ },
+ {
+  "q": "The young mouse put the bell on the cat.",
+  "a": "F",
+  "why": "الخطة كانت أن يضعوا جرسًا على القطة، لكن لا أحد فعلها؛ لم يقل أي فأر كلمة.",
+  "alt": "No mouse put the bell on the cat."
+ },
+ {
+  "q": "An old mouse asked who would put the bell on the cat.",
+  "a": "T",
+  "why": "سأل الفأر العجوز: من سيضع الجرس على القطة؟ فصمت الجميع.",
+  "alt": "The old mouse asked the hard question."
+ },
+ {
+  "q": "The mice were not afraid of the cat.",
+  "a": "F",
+  "why": "كانت الفئران خائفة من القطة، ولهذا فكّرت في وضع جرس عليها.",
+  "alt": "The cat made the mice afraid."
+ }
+]

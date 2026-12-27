@@ -1,0 +1,211 @@
+{
+ "title": "Belling the Cat",
+ "title_ar": "من يضع الجرس على القطة؟",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "Many mice lived in a big house. They had food every day."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "Then a cat came to the house. She was big and fast."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "The cat caught a mouse every night. The mice were afraid."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "The mice met in a corner. They said, What can we do?"
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "A young mouse stood up. He said, I have a plan."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "He said, Put a bell on the cat. Then we hear her come."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "An old mouse asked, Who will put the bell on the cat?"
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "No mouse said a word. They all went home quietly."
+  }
+ ],
+ "words": [
+  {
+   "w": "house",
+   "ar": "منزل",
+   "target": "house",
+   "base": "",
+   "target_ar": "منزل",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.8,
+    0.28,
+    0.35
+   ]
+  },
+  {
+   "w": "night",
+   "ar": "ليل",
+   "target": "night",
+   "base": "",
+   "target_ar": "ليل",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.26,
+    0.12,
+    0.28
+   ]
+  },
+  {
+   "w": "met (meet)",
+   "ar": "اجتمع",
+   "target": "met",
+   "base": "meet",
+   "target_ar": "اجتمع",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "w": "corner",
+   "ar": "زاوية",
+   "target": "corner",
+   "base": "",
+   "target_ar": "زاوية",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.82,
+    0.55,
+    0.35
+   ]
+  },
+  {
+   "w": "young",
+   "ar": "صغير",
+   "target": "young",
+   "base": "",
+   "target_ar": "صغير",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.33,
+    0.42,
+    0.35
+   ]
+  },
+  {
+   "w": "plan",
+   "ar": "خطة",
+   "target": "plan",
+   "base": "",
+   "target_ar": "خطة",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.45,
+    0.52,
+    0.4
+   ]
+  },
+  {
+   "w": "bell",
+   "ar": "جرس",
+   "target": "bell",
+   "base": "",
+   "target_ar": "جرس",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.555,
+    0.3,
+    0.22
+   ]
+  },
+  {
+   "w": "hear",
+   "ar": "يسمع",
+   "target": "hear",
+   "base": "",
+   "target_ar": "يسمع",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.22,
+    0.45,
+    0.28
+   ]
+  },
+  {
+   "w": "old",
+   "ar": "عجوز",
+   "target": "old",
+   "base": "",
+   "target_ar": "عجوز",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.33,
+    0.45,
+    0.35
+   ]
+  },
+  {
+   "w": "quietly",
+   "ar": "بهدوء",
+   "target": "quietly",
+   "base": "",
+   "target_ar": "بهدوء",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.72,
+    0.55,
+    0.35
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3"
+ },
+ "retired": []
+}

@@ -154,6 +154,17 @@
       "scenes": 8,
       "words": 10,
       "version": 1
+    },
+    {
+      "slug": "belling-the-cat",
+      "titleAr": "من يضع الجرس على القطة؟",
+      "titleEn": "Belling the Cat",
+      "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/belling-the-cat/images/s01.jpg",
+      "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/belling-the-cat/",
+      "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/belling-the-cat/manifest.txt",
+      "scenes": 8,
+      "words": 10,
+      "version": 1
     }
   ]
 }
