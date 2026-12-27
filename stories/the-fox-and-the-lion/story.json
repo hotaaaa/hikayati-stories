@@ -1,0 +1,211 @@
+{
+ "title": "The Fox and the Lion",
+ "title_ar": "الثعلب والأسد",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A fox walked in the forest. He saw a lion. He was afraid and ran away."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "The next day the fox came back. He saw the lion again. He stayed far away."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "The lion did not move. He lay on the grass and looked at the fox."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "The day after, the fox came near. He said, Hello, lion."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "The lion said, Hello, fox. I will not hurt you."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "The fox sat near the lion. They talked for a long time."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "The fox was not afraid now. He came every day."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "The lion said, You know me now. Fear goes away when you know someone."
+  }
+ ],
+ "words": [
+  {
+   "w": "stayed (stay)",
+   "ar": "بقي",
+   "target": "stayed",
+   "base": "stay",
+   "target_ar": "بقي",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.3,
+    0.35,
+    0.35
+   ]
+  },
+  {
+   "w": "far",
+   "ar": "بعيد",
+   "target": "far",
+   "base": "",
+   "target_ar": "بعيد",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.8,
+    0.38,
+    0.3
+   ]
+  },
+  {
+   "w": "move",
+   "ar": "تحرك",
+   "target": "move",
+   "base": "",
+   "target_ar": "تحرك",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.3,
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "w": "grass",
+   "ar": "عشب",
+   "target": "grass",
+   "base": "",
+   "target_ar": "عشب",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.5,
+    0.82,
+    0.3
+   ]
+  },
+  {
+   "w": "hello",
+   "ar": "مرحبًا",
+   "target": "hello",
+   "base": "",
+   "target_ar": "مرحبًا",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.42,
+    0.45,
+    0.32
+   ]
+  },
+  {
+   "w": "hurt",
+   "ar": "يؤذي",
+   "target": "hurt",
+   "base": "",
+   "target_ar": "يؤذي",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.28,
+    0.45,
+    0.35
+   ]
+  },
+  {
+   "w": "talked (talk)",
+   "ar": "تحدث",
+   "target": "talked",
+   "base": "talk",
+   "target_ar": "تحدث",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.55,
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "w": "every",
+   "ar": "كل",
+   "target": "every",
+   "base": "",
+   "target_ar": "كل",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.35,
+    0.55,
+    0.35
+   ]
+  },
+  {
+   "w": "day",
+   "ar": "يوم",
+   "target": "day",
+   "base": "",
+   "target_ar": "يوم",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.6,
+    0.3,
+    0.3
+   ]
+  },
+  {
+   "w": "know",
+   "ar": "يعرف",
+   "target": "know",
+   "base": "",
+   "target_ar": "يعرف",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.4,
+    0.4,
+    0.35
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3"
+ },
+ "retired": []
+}

@@ -143,6 +143,17 @@
       "scenes": 6,
       "words": 8,
       "version": 1
+    },
+    {
+      "slug": "the-fox-and-the-lion",
+      "titleAr": "الثعلب والأسد",
+      "titleEn": "The Fox and the Lion",
+      "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-fox-and-the-lion/images/s01.jpg",
+      "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-fox-and-the-lion/",
+      "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-fox-and-the-lion/manifest.txt",
+      "scenes": 8,
+      "words": 10,
+      "version": 1
     }
   ]
 }
