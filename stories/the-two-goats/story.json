@@ -38,10 +38,10 @@
  "words": [
   {
    "w": "goat",
-   "ar": "عنزة",
+   "ar": "عنز",
    "target": "goat",
    "base": "",
-   "target_ar": "عنزة",
+   "target_ar": "عنز",
    "from": [],
    "img": "images/s01.jpg",
    "crop": [
@@ -115,9 +115,9 @@
    "from": [],
    "img": "images/s05.jpg",
    "crop": [
-    0.5,
-    0.5,
-    0.4
+    0.3,
+    0.42,
+    0.32
    ]
   },
   {
@@ -129,17 +129,17 @@
    "from": [],
    "img": "images/s05.jpg",
    "crop": [
-    0.5,
-    0.5,
-    0.4
+    0.72,
+    0.62,
+    0.3
    ]
   },
   {
    "w": "wait",
-   "ar": "انتظر",
+   "ar": "ينتظر",
    "target": "wait",
    "base": "",
-   "target_ar": "انتظر",
+   "target_ar": "ينتظر",
    "from": [],
    "img": "images/s06.jpg",
    "crop": [
