@@ -128,10 +128,10 @@
   },
   {
    "w": "sell",
-   "ar": "باع",
+   "ar": "يبيع",
    "target": "sell",
    "base": "",
-   "target_ar": "باع",
+   "target_ar": "يبيع",
    "from": [],
    "img": "images/s04.jpg",
    "crop": [
@@ -172,10 +172,10 @@
   },
   {
    "w": "chicken",
-   "ar": "فرخ",
+   "ar": "فراخ",
    "target": "chicken",
    "base": "",
-   "target_ar": "فرخ",
+   "target_ar": "فراخ",
    "from": [
     "chickens"
    ],
@@ -223,9 +223,9 @@
    "from": [],
    "img": "images/s09.jpg",
    "crop": [
-    0.68,
+    0.5,
     0.9,
-    0.32
+    0.12
    ]
   }
  ],
