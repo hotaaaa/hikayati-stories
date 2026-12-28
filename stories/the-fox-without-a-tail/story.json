@@ -193,20 +193,6 @@
    ]
   },
   {
-   "w": "heavy",
-   "ar": "ثقيل",
-   "target": "heavy",
-   "base": "",
-   "target_ar": "ثقيل",
-   "from": [],
-   "img": "images/s07.jpg",
-   "crop": [
-    0.6,
-    0.62,
-    0.4
-   ]
-  },
-  {
    "w": "whiskers",
    "ar": "شوارب",
    "target": "whiskers",
@@ -231,20 +217,6 @@
    "crop": [
     0.3,
     0.45,
-    0.45
-   ]
-  },
-  {
-   "w": "old",
-   "ar": "عجوز",
-   "target": "old",
-   "base": "",
-   "target_ar": "عجوز",
-   "from": [],
-   "img": "images/s08.jpg",
-   "crop": [
-    0.68,
-    0.5,
     0.45
    ]
   },
