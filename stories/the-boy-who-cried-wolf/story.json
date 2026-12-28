@@ -162,20 +162,6 @@
    ]
   },
   {
-   "w": "again",
-   "ar": "مجددًا",
-   "target": "again",
-   "base": "",
-   "target_ar": "مجددًا",
-   "from": [],
-   "img": "images/s06.jpg",
-   "crop": [
-    0.55,
-    0.45,
-    0.32
-   ]
-  },
-  {
    "w": "wolf",
    "ar": "ذئب",
    "target": "wolf",
