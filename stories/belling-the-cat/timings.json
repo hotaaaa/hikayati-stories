@@ -68,6 +68,17 @@
    }
   ]
  },
+ "k_met": {
+  "dur": 1.872,
+  "text": "Met.",
+  "words": [
+   {
+    "t": 0.108,
+    "d": 0.654,
+    "w": "Met"
+   }
+  ]
+ },
  "k_corner": {
   "dur": 1.872,
   "text": "Corner.",
@@ -671,17 +682,6 @@
     "t": 3.634,
     "d": 0.785,
     "w": "quietly"
-   }
-  ]
- },
- "k_gathered": {
-  "dur": 1.872,
-  "text": "Gathered.",
-  "words": [
-   {
-    "t": 0.108,
-    "d": 0.712,
-    "w": "Gathered"
    }
   ]
  }

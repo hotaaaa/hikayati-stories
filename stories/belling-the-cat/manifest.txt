@@ -14,9 +14,9 @@ images/s08.jpg
 audio/k_bell.mp3
 audio/k_corner.mp3
 audio/k_end.mp3
-audio/k_gathered.mp3
 audio/k_hear.mp3
 audio/k_house.mp3
+audio/k_met.mp3
 audio/k_night.mp3
 audio/k_old.mp3
 audio/k_plan.mp3
