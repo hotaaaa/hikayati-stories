@@ -113,34 +113,6 @@
    ]
   },
   {
-   "w": "hundred",
-   "ar": "مئة",
-   "target": "hundred",
-   "base": "",
-   "target_ar": "مئة",
-   "from": [],
-   "img": "images/s02.jpg",
-   "crop": [
-    0.55,
-    0.45,
-    0.3
-   ]
-  },
-  {
-   "w": "only",
-   "ar": "فقط",
-   "target": "only",
-   "base": "",
-   "target_ar": "فقط",
-   "from": [],
-   "img": "images/s03.jpg",
-   "crop": [
-    0.58,
-    0.45,
-    0.34
-   ]
-  },
-  {
    "w": "hunter",
    "ar": "صياد",
    "target": "hunter",
@@ -196,20 +168,6 @@
     0.36,
     0.33,
     0.32
-   ]
-  },
-  {
-   "w": "enough",
-   "ar": "يكفي",
-   "target": "enough",
-   "base": "",
-   "target_ar": "يكفي",
-   "from": [],
-   "img": "images/s09.jpg",
-   "crop": [
-    0.45,
-    0.45,
-    0.3
    ]
   },
   {
