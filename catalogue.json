@@ -385,6 +385,28 @@
         "scenes": 12,
         "words": 15,
         "version": 1
+    },
+    {
+        "slug": "the-vain-jackdaw",
+        "titleAr": "الزاغ المغرور",
+        "titleEn": "The Vain Jackdaw",
+        "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-vain-jackdaw/images/s01.jpg",
+        "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-vain-jackdaw/",
+        "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-vain-jackdaw/manifest.txt",
+        "scenes": 12,
+        "words": 15,
+        "version": 1
+    },
+    {
+        "slug": "the-frogs-who-wanted-a-king",
+        "titleAr": "الضفادع التي أرادت ملكاً",
+        "titleEn": "The Frogs Who Wanted a King",
+        "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-frogs-who-wanted-a-king/images/s01.jpg",
+        "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-frogs-who-wanted-a-king/",
+        "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-frogs-who-wanted-a-king/manifest.txt",
+        "scenes": 12,
+        "words": 15,
+        "version": 1
     }
   ]
 }

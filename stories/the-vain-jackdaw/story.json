@@ -1,0 +1,315 @@
+{
+ "title": "The Vain Jackdaw",
+ "title_ar": "الزاغ المغرور",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A jackdaw sat on the low stone wall and watched two peacocks walk by."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "When they had gone, he picked up a long green feather from the grass."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "He tied the feather to his wing with string, and then another and another."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "He looked at his reflection in the fountain pool and felt proud."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "He walked among the peacocks with the borrowed feathers spread wide."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "The peacocks stopped and stared at him."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "They pecked at the feathers until every one of them came loose."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "The jackdaw stood bare beside a heap of green feathers on the grass."
+  },
+  {
+   "id": "s09",
+   "img": "images/s09.jpg",
+   "say": "Two jackdaws on the wall laughed at him."
+  },
+  {
+   "id": "s10",
+   "img": "images/s10.jpg",
+   "say": "Then they chased him away from the garden."
+  },
+  {
+   "id": "s11",
+   "img": "images/s11.jpg",
+   "say": "That evening he sat alone on the wall in the last light."
+  },
+  {
+   "id": "s12",
+   "img": "images/s12.jpg",
+   "say": "He was a plain grey jackdaw, and that was enough."
+  }
+ ],
+ "words": [
+  {
+   "w": "jackdaw",
+   "ar": "زاغ",
+   "target": "jackdaw",
+   "base": "",
+   "target_ar": "زاغ",
+   "from": [
+    "jackdaws"
+   ],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.17,
+    0.35,
+    0.6
+   ]
+  },
+  {
+   "w": "peacock",
+   "ar": "طاووس",
+   "target": "peacock",
+   "base": "",
+   "target_ar": "طاووس",
+   "from": [
+    "peacocks"
+   ],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.78,
+    0.42,
+    0.5
+   ]
+  },
+  {
+   "w": "wall",
+   "ar": "جدار",
+   "target": "wall",
+   "base": "",
+   "target_ar": "جدار",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.42,
+    0.75,
+    0.45
+   ]
+  },
+  {
+   "w": "picked (pick)",
+   "ar": "التقط",
+   "target": "picked",
+   "base": "pick",
+   "target_ar": "التقط",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.6,
+    0.35,
+    0.5
+   ]
+  },
+  {
+   "w": "feather",
+   "ar": "ريشة",
+   "target": "feather",
+   "base": "",
+   "target_ar": "ريشة",
+   "from": [
+    "feathers"
+   ],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.6,
+    0.78,
+    0.3
+   ]
+  },
+  {
+   "w": "tied (tie)",
+   "ar": "ربط",
+   "target": "tied",
+   "base": "tie",
+   "target_ar": "ربط",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.62,
+    0.35,
+    0.6
+   ]
+  },
+  {
+   "w": "fountain",
+   "ar": "نافورة",
+   "target": "fountain",
+   "base": "",
+   "target_ar": "نافورة",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.72,
+    0.3,
+    0.55
+   ]
+  },
+  {
+   "w": "pool",
+   "ar": "بركة",
+   "target": "pool",
+   "base": "",
+   "target_ar": "بركة",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.6,
+    0.55,
+    0.5
+   ]
+  },
+  {
+   "w": "walked (walk)",
+   "ar": "مشى",
+   "target": "walked",
+   "base": "walk",
+   "target_ar": "مشى",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.5,
+    0.52,
+    0.55
+   ]
+  },
+  {
+   "w": "stared (stare)",
+   "ar": "حدّق",
+   "target": "stared",
+   "base": "stare",
+   "target_ar": "حدّق",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.78,
+    0.3,
+    0.55
+   ]
+  },
+  {
+   "w": "pecked (peck)",
+   "ar": "نقر",
+   "target": "pecked",
+   "base": "peck",
+   "target_ar": "نقر",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.35,
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "w": "heap",
+   "ar": "كومة",
+   "target": "heap",
+   "base": "",
+   "target_ar": "كومة",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.6,
+    0.62,
+    0.55
+   ]
+  },
+  {
+   "w": "laughed (laugh)",
+   "ar": "ضحك",
+   "target": "laughed",
+   "base": "laugh",
+   "target_ar": "ضحك",
+   "from": [],
+   "img": "images/s09.jpg",
+   "crop": [
+    0.72,
+    0.35,
+    0.55
+   ]
+  },
+  {
+   "w": "chased (chase)",
+   "ar": "طارد",
+   "target": "chased",
+   "base": "chase",
+   "target_ar": "طارد",
+   "from": [],
+   "img": "images/s10.jpg",
+   "crop": [
+    0.55,
+    0.35,
+    0.65
+   ]
+  },
+  {
+   "w": "alone",
+   "ar": "وحيد",
+   "target": "alone",
+   "base": "",
+   "target_ar": "وحيد",
+   "from": [],
+   "img": "images/s11.jpg",
+   "crop": [
+    0.35,
+    0.4,
+    0.75
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg",
+  "s09": "images/s09.jpg",
+  "s10": "images/s10.jpg",
+  "s11": "images/s11.jpg",
+  "s12": "images/s12.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3",
+  "s09": "audio/s09.mp3",
+  "s10": "audio/s10.mp3",
+  "s11": "audio/s11.mp3",
+  "s12": "audio/s12.mp3"
+ },
+ "retired": []
+}

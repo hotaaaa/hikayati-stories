@@ -1,0 +1,311 @@
+{
+ "title": "The Frogs Who Wanted a King",
+ "title_ar": "الضفادع التي أرادت ملكاً",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "Many frogs lived together in a quiet green pond."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "All day they jumped and splashed and made a great noise."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "The frogs sat on the bank and talked together. \"We have no king,\" they said."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "They called up to the sky. \"Send us a king!\""
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "Something long and heavy fell from the sky and landed in the pond with a big splash."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "The frightened frogs hid among the reeds."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "For a long time nothing moved on the water."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "Then they saw it. It was only a log, floating on the pond."
+  },
+  {
+   "id": "s09",
+   "img": "images/s09.jpg",
+   "say": "One brave frog hopped onto the log."
+  },
+  {
+   "id": "s10",
+   "img": "images/s10.jpg",
+   "say": "The log did not move. It was dull and it said nothing."
+  },
+  {
+   "id": "s11",
+   "img": "images/s11.jpg",
+   "say": "The frogs looked at one another. \"Our own pond is enough for us,\" they said."
+  },
+  {
+   "id": "s12",
+   "img": "images/s12.jpg",
+   "say": "So they sat together on the log and were glad of what they had."
+  }
+ ],
+ "words": [
+  {
+   "w": "frogs",
+   "ar": "ضفادع",
+   "target": "frogs",
+   "base": "",
+   "target_ar": "ضفادع",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.44,
+    0.57,
+    0.42
+   ]
+  },
+  {
+   "w": "pond",
+   "ar": "بركة",
+   "target": "pond",
+   "base": "",
+   "target_ar": "بركة",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.62,
+    0.76,
+    0.28
+   ]
+  },
+  {
+   "w": "jumped (jump)",
+   "ar": "قفز",
+   "target": "jumped",
+   "base": "jump",
+   "target_ar": "قفز",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.35,
+    0.35,
+    0.5
+   ]
+  },
+  {
+   "w": "noise",
+   "ar": "ضجيج",
+   "target": "noise",
+   "base": "",
+   "target_ar": "ضجيج",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.55,
+    0.6,
+    0.4
+   ]
+  },
+  {
+   "w": "talked (talk)",
+   "ar": "تحدّث",
+   "target": "talked",
+   "base": "talk",
+   "target_ar": "تحدّث",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.235,
+    0.55,
+    0.42
+   ]
+  },
+  {
+   "w": "called (call)",
+   "ar": "نادى",
+   "target": "called",
+   "base": "call",
+   "target_ar": "نادى",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.35,
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "w": "sky",
+   "ar": "سماء",
+   "target": "sky",
+   "base": "",
+   "target_ar": "سماء",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.75,
+    0.18,
+    0.35
+   ]
+  },
+  {
+   "w": "fell (fall)",
+   "ar": "سقط",
+   "target": "fell",
+   "base": "fall",
+   "target_ar": "سقط",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.75,
+    0.35,
+    0.6
+   ]
+  },
+  {
+   "w": "splash",
+   "ar": "رشّة",
+   "target": "splash",
+   "base": "",
+   "target_ar": "رشّة",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.65,
+    0.6,
+    0.45
+   ]
+  },
+  {
+   "w": "hid (hide)",
+   "ar": "اختبأ",
+   "target": "hid",
+   "base": "hide",
+   "target_ar": "اختبأ",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.3,
+    0.35,
+    0.45
+   ]
+  },
+  {
+   "w": "reeds",
+   "ar": "قصب",
+   "target": "reeds",
+   "base": "",
+   "target_ar": "قصب",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.72,
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "w": "water",
+   "ar": "ماء",
+   "target": "water",
+   "base": "",
+   "target_ar": "ماء",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.5,
+    0.85,
+    0.26
+   ]
+  },
+  {
+   "w": "log",
+   "ar": "جذع",
+   "target": "log",
+   "base": "",
+   "target_ar": "جذع",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.6,
+    0.6,
+    0.55
+   ]
+  },
+  {
+   "w": "floated (float)",
+   "ar": "طفا",
+   "target": "floated",
+   "base": "float",
+   "target_ar": "طفا",
+   "from": [
+    "floating"
+   ],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.7,
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "w": "sat (sit)",
+   "ar": "جلس",
+   "target": "sat",
+   "base": "sit",
+   "target_ar": "جلس",
+   "from": [],
+   "img": "images/s12.jpg",
+   "crop": [
+    0.45,
+    0.55,
+    0.45
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg",
+  "s09": "images/s09.jpg",
+  "s10": "images/s10.jpg",
+  "s11": "images/s11.jpg",
+  "s12": "images/s12.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3",
+  "s09": "audio/s09.mp3",
+  "s10": "audio/s10.mp3",
+  "s11": "audio/s11.mp3",
+  "s12": "audio/s12.mp3"
+ },
+ "retired": []
+}

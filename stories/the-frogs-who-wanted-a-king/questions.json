@@ -1,0 +1,50 @@
+[
+ {
+  "q": "The frogs lived together in a quiet green pond.",
+  "a": "T",
+  "why": "عاشت الضفادع معاً في بركة خضراء هادئة.",
+  "alt": "Their home was a calm pond."
+ },
+ {
+  "q": "The frogs were happy with their pond and asked for nothing.",
+  "a": "F",
+  "why": "أرادت الضفادع ملكاً يحكمها.",
+  "alt": "They wanted a king."
+ },
+ {
+  "q": "The frogs called up to the sky and asked for a king.",
+  "a": "T",
+  "why": "نادت الضفادع إلى السماء: «أرسل لنا ملكاً!»",
+  "alt": "They asked the sky to send one."
+ },
+ {
+  "q": "What fell into the pond was a big fish.",
+  "a": "F",
+  "why": "الذي سقط في البركة كان جذعاً.",
+  "alt": "A log fell into the pond."
+ },
+ {
+  "q": "The log jumped out of the water and frightened the frogs.",
+  "a": "F",
+  "why": "الجذع لم يتحرك أبداً.",
+  "alt": "The log stayed still the whole time."
+ },
+ {
+  "q": "The frogs hid among the reeds when the log fell.",
+  "a": "T",
+  "why": "اختبأت الضفادع الخائفة بين القصب.",
+  "alt": "The splash frightened them."
+ },
+ {
+  "q": "The log did nothing at all.",
+  "a": "T",
+  "why": "لم يتحرك الجذع ولا قال شيئاً.",
+  "alt": "It just floated there."
+ },
+ {
+  "q": "In the end the frogs were glad of their own pond.",
+  "a": "T",
+  "why": "قالت الضفادع: «بركتنا تكفينا».",
+  "alt": "They decided their pond was enough."
+ }
+]
