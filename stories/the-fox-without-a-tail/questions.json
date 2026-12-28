@@ -1,0 +1,50 @@
+[
+ {
+  "q": "The young fox lost his tail in a rope snare.",
+  "a": "T",
+  "why": "وقعت ساقه في فخ من حبل، وبقي ذيله في الفخ حين انكسر الحبل.",
+  "alt": "The snare took his tail."
+ },
+ {
+  "q": "The other foxes felt sorry for the young fox when they saw him.",
+  "a": "F",
+  "why": "ضحكت الثعالب الأخرى وسألته عن ذيله الجميل.",
+  "alt": "They laughed at him instead."
+ },
+ {
+  "q": "The young fox told the other foxes that a tail is heavy and ugly.",
+  "a": "T",
+  "why": "أشار إلى ذيولها وقال إنها ثقيلة وقبيحة.",
+  "alt": "He said tails are a burden."
+ },
+ {
+  "q": "The young fox wanted the other foxes to keep their tails.",
+  "a": "F",
+  "why": "أراد أن تقطع ذيولها لتكون مثله.",
+  "alt": "He wanted them to lose their tails too."
+ },
+ {
+  "q": "An old vixen asked the young fox whether the snare had taken his tail.",
+  "a": "T",
+  "why": "سألته الثعلبة العجوز: هل أضعت ذيلك أم أخذه منك الفخ؟",
+  "alt": "She asked how he lost it."
+ },
+ {
+  "q": "The other foxes cut off their tails and went home without them.",
+  "a": "F",
+  "why": "استدارت الثعالب ومشت بعيدا وذيولها مرفوعة خلفها.",
+  "alt": "They kept their tails."
+ },
+ {
+  "q": "The young fox was left alone beside the stump at the end.",
+  "a": "T",
+  "why": "جلس الثعلب وحيدا قرب الجذع.",
+  "alt": "Nobody stayed with him."
+ },
+ {
+  "q": "The story says that a loss someone else suffers is good advice.",
+  "a": "F",
+  "why": "الخسارة ليست نصيحة، حتى لو قيلت بلطف.",
+  "alt": "A loss is not advice."
+ }
+]

@@ -341,6 +341,50 @@
         "scenes": 10,
         "words": 12,
         "version": 1
+    },
+    {
+        "slug": "the-ass-in-the-lions-skin",
+        "titleAr": "الحمار في جلد الأسد",
+        "titleEn": "The Ass in the Lion's Skin",
+        "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-ass-in-the-lions-skin/images/s01.jpg",
+        "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-ass-in-the-lions-skin/",
+        "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-ass-in-the-lions-skin/manifest.txt",
+        "scenes": 12,
+        "words": 15,
+        "version": 1
+    },
+    {
+        "slug": "the-fox-without-a-tail",
+        "titleAr": "الثعلب بلا ذيل",
+        "titleEn": "The Fox Without a Tail",
+        "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-fox-without-a-tail/images/s01.jpg",
+        "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-fox-without-a-tail/",
+        "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-fox-without-a-tail/manifest.txt",
+        "scenes": 12,
+        "words": 15,
+        "version": 1
+    },
+    {
+        "slug": "the-stag-at-the-pool",
+        "titleAr": "الأيل في البركة",
+        "titleEn": "The Stag at the Pool",
+        "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-stag-at-the-pool/images/s01.jpg",
+        "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-stag-at-the-pool/",
+        "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-stag-at-the-pool/manifest.txt",
+        "scenes": 12,
+        "words": 15,
+        "version": 1
+    },
+    {
+        "slug": "the-dog-in-the-manger",
+        "titleAr": "الكلب في المعلف",
+        "titleEn": "The Dog in the Manger",
+        "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-dog-in-the-manger/images/s01.jpg",
+        "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-dog-in-the-manger/",
+        "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-dog-in-the-manger/manifest.txt",
+        "scenes": 12,
+        "words": 15,
+        "version": 1
     }
   ]
 }

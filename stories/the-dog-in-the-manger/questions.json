@@ -1,0 +1,50 @@
+[
+ {
+  "q": "The dog lay down in a manger full of hay.",
+  "a": "T",
+  "why": "نام الكلب في المعلف على القش.",
+  "alt": "He made himself a bed in the hay."
+ },
+ {
+  "q": "The ox had already eaten before he came to the manger.",
+  "a": "F",
+  "why": "جاء الثور جائعاً ولم يكن قد أكل.",
+  "alt": "He came in hungry from his work."
+ },
+ {
+  "q": "The dog barked at the ox and showed his teeth.",
+  "a": "T",
+  "why": "نبح الكلب وكشر عن أنيابه.",
+  "alt": "He would not let the ox come near."
+ },
+ {
+  "q": "The dog ate the hay himself.",
+  "a": "F",
+  "why": "لم يأكل الكلب القش.",
+  "alt": "He could not eat hay at all."
+ },
+ {
+  "q": "The ox waited, and then went away hungry.",
+  "a": "T",
+  "why": "انتظر الثور ثم ذهب جائعاً.",
+  "alt": "He left with nothing."
+ },
+ {
+  "q": "The dog shared the hay with the ox.",
+  "a": "F",
+  "why": "لم يشارك الكلب الثور القش.",
+  "alt": "He kept all of it for himself."
+ },
+ {
+  "q": "The ox ate all the hay in the manger.",
+  "a": "F",
+  "why": "بقي القش في المعلف.",
+  "alt": "The hay was still there after he left."
+ },
+ {
+  "q": "The dog kept the hay even though he could not eat it.",
+  "a": "T",
+  "why": "منع الكلب الثور عن قش لا يأكله.",
+  "alt": "He would not use it and would not share it."
+ }
+]

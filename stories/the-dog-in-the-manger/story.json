@@ -1,0 +1,309 @@
+{
+ "title": "The Dog in the Manger",
+ "title_ar": "الكلب في المعلف",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A dog was tired after a long day on the farm."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "He found a manger full of soft hay."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "He climbed in and curled up on the hay to sleep."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "An ox came into the barn, hungry after the morning's work."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "The ox smelled the hay and began to eat."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "The dog woke and barked at the ox."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "He showed his teeth and would not let the ox come near."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "The ox stepped back and waited."
+  },
+  {
+   "id": "s09",
+   "img": "images/s09.jpg",
+   "say": "The dog pushed the ox away from the manger."
+  },
+  {
+   "id": "s10",
+   "img": "images/s10.jpg",
+   "say": "The dog was selfish, and he would not move."
+  },
+  {
+   "id": "s11",
+   "img": "images/s11.jpg",
+   "say": "The ox went away hungry, and the hay stayed in the manger."
+  },
+  {
+   "id": "s12",
+   "img": "images/s12.jpg",
+   "say": "The dog would not eat the hay, and would not let the ox eat it."
+  }
+ ],
+ "words": [
+  {
+   "w": "dog",
+   "ar": "كلب",
+   "target": "dog",
+   "base": "",
+   "target_ar": "كلب",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.3,
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "w": "tired",
+   "ar": "متعب",
+   "target": "tired",
+   "base": "",
+   "target_ar": "متعب",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.32,
+    0.42,
+    0.4
+   ]
+  },
+  {
+   "w": "manger",
+   "ar": "معلف",
+   "target": "manger",
+   "base": "",
+   "target_ar": "معلف",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.8,
+    0.6,
+    0.5
+   ]
+  },
+  {
+   "w": "hay",
+   "ar": "قش",
+   "target": "hay",
+   "base": "",
+   "target_ar": "قش",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.8,
+    0.35,
+    0.35
+   ]
+  },
+  {
+   "w": "sleep",
+   "ar": "نوم",
+   "target": "sleep",
+   "base": "",
+   "target_ar": "نوم",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.665,
+    0.45,
+    0.45
+   ]
+  },
+  {
+   "w": "ox",
+   "ar": "ثور",
+   "target": "ox",
+   "base": "",
+   "target_ar": "ثور",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.42,
+    0.42,
+    0.6
+   ]
+  },
+  {
+   "w": "hungry",
+   "ar": "جائع",
+   "target": "hungry",
+   "base": "",
+   "target_ar": "جائع",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.55,
+    0.3,
+    0.35
+   ]
+  },
+  {
+   "w": "smelled (smell)",
+   "ar": "شمّ",
+   "target": "smelled",
+   "base": "smell",
+   "target_ar": "شمّ",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.6,
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "w": "eat",
+   "ar": "يأكل",
+   "target": "eat",
+   "base": "",
+   "target_ar": "يأكل",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.52,
+    0.62,
+    0.35
+   ]
+  },
+  {
+   "w": "barked (bark)",
+   "ar": "نبح",
+   "target": "barked",
+   "base": "bark",
+   "target_ar": "نبح",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.8,
+    0.42,
+    0.5
+   ]
+  },
+  {
+   "w": "teeth",
+   "ar": "أسنان",
+   "target": "teeth",
+   "base": "",
+   "target_ar": "أسنان",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.28,
+    0.35,
+    0.3
+   ]
+  },
+  {
+   "w": "waited (wait)",
+   "ar": "انتظر",
+   "target": "waited",
+   "base": "wait",
+   "target_ar": "انتظر",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.35,
+    0.35,
+    0.5
+   ]
+  },
+  {
+   "w": "pushed (push)",
+   "ar": "دفع",
+   "target": "pushed",
+   "base": "push",
+   "target_ar": "دفع",
+   "from": [],
+   "img": "images/s09.jpg",
+   "crop": [
+    0.42,
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "w": "selfish",
+   "ar": "أناني",
+   "target": "selfish",
+   "base": "",
+   "target_ar": "أناني",
+   "from": [],
+   "img": "images/s10.jpg",
+   "crop": [
+    0.6,
+    0.7,
+    0.35
+   ]
+  },
+  {
+   "w": "climbed (climb)",
+   "ar": "صعد",
+   "target": "climbed",
+   "base": "climb",
+   "target_ar": "صعد",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.52,
+    0.52,
+    0.55
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg",
+  "s09": "images/s09.jpg",
+  "s10": "images/s10.jpg",
+  "s11": "images/s11.jpg",
+  "s12": "images/s12.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3",
+  "s09": "audio/s09.mp3",
+  "s10": "audio/s10.mp3",
+  "s11": "audio/s11.mp3",
+  "s12": "audio/s12.mp3"
+ },
+ "retired": []
+}

@@ -1,0 +1,323 @@
+{
+ "title": "The Ass in the Lion's Skin",
+ "title_ar": "الحمار في جلد الأسد",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A donkey found a lion's skin in a field near the village."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "He put it on and looked at the water."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "He saw a lion in the water."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "He walked into the village and frightened the people."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "The people ran away from him."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "They shouted, A lion! A lion!"
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "The donkey laughed a loud laugh."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "His long ears came out of the skin."
+  },
+  {
+   "id": "s09",
+   "img": "images/s09.jpg",
+   "say": "The people saw the ears and stopped."
+  },
+  {
+   "id": "s10",
+   "img": "images/s10.jpg",
+   "say": "They knew it was only a donkey."
+  },
+  {
+   "id": "s11",
+   "img": "images/s11.jpg",
+   "say": "They laughed and sent him home."
+  },
+  {
+   "id": "s12",
+   "img": "images/s12.jpg",
+   "say": "Fine clothes cannot hide a fool."
+  }
+ ],
+ "words": [
+  {
+   "w": "donkey",
+   "ar": "حمار",
+   "target": "donkey",
+   "base": "",
+   "target_ar": "حمار",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.22,
+    0.45,
+    0.75
+   ]
+  },
+  {
+   "w": "skin",
+   "ar": "جلد",
+   "target": "skin",
+   "base": "",
+   "target_ar": "جلد",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.55,
+    0.8,
+    0.32
+   ]
+  },
+  {
+   "w": "lion",
+   "ar": "أسد",
+   "target": "lion",
+   "base": "",
+   "target_ar": "أسد",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.47,
+    0.6,
+    0.32
+   ]
+  },
+  {
+   "w": "field",
+   "ar": "حقل",
+   "target": "field",
+   "base": "",
+   "target_ar": "حقل",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.72,
+    0.38,
+    0.32
+   ]
+  },
+  {
+   "w": "water",
+   "ar": "ماء",
+   "target": "water",
+   "base": "",
+   "target_ar": "ماء",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.78,
+    0.55,
+    0.3
+   ]
+  },
+  {
+   "w": "village",
+   "ar": "قرية",
+   "target": "village",
+   "base": "",
+   "target_ar": "قرية",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.85,
+    0.18,
+    0.32
+   ]
+  },
+  {
+   "w": "frightened (frighten)",
+   "ar": "أرعب",
+   "target": "frightened",
+   "base": "frighten",
+   "target_ar": "أرعب",
+   "from": [
+    "frightened"
+   ],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.68,
+    0.28,
+    0.3
+   ]
+  },
+  {
+   "w": "people",
+   "ar": "ناس",
+   "target": "people",
+   "base": "",
+   "target_ar": "ناس",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.68,
+    0.45,
+    0.45
+   ]
+  },
+  {
+   "w": "shouted (shout)",
+   "ar": "صرخ",
+   "target": "shouted",
+   "base": "shout",
+   "target_ar": "صرخ",
+   "from": [
+    "shouted"
+   ],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.8,
+    0.45,
+    0.3
+   ]
+  },
+  {
+   "w": "laughed (laugh)",
+   "ar": "ضحك",
+   "target": "laughed",
+   "base": "laugh",
+   "target_ar": "ضحك",
+   "from": [
+    "laughed"
+   ],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.52,
+    0.28,
+    0.45
+   ]
+  },
+  {
+   "w": "ears",
+   "ar": "أذنان",
+   "target": "ears",
+   "base": "",
+   "target_ar": "أذنان",
+   "from": [
+    "ears"
+   ],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.52,
+    0.24,
+    0.45
+   ]
+  },
+  {
+   "w": "stopped (stop)",
+   "ar": "توقف",
+   "target": "stopped",
+   "base": "stop",
+   "target_ar": "توقف",
+   "from": [
+    "stopped"
+   ],
+   "img": "images/s09.jpg",
+   "crop": [
+    0.75,
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "w": "knew (know)",
+   "ar": "عرف",
+   "target": "knew",
+   "base": "know",
+   "target_ar": "عرف",
+   "from": [
+    "knew"
+   ],
+   "img": "images/s10.jpg",
+   "crop": [
+    0.2,
+    0.25,
+    0.5
+   ]
+  },
+  {
+   "w": "sent (send)",
+   "ar": "أرسل",
+   "target": "sent",
+   "base": "send",
+   "target_ar": "أرسل",
+   "from": [
+    "sent"
+   ],
+   "img": "images/s11.jpg",
+   "crop": [
+    0.45,
+    0.35,
+    0.6
+   ]
+  },
+  {
+   "w": "fool",
+   "ar": "أحمق",
+   "target": "fool",
+   "base": "",
+   "target_ar": "أحمق",
+   "from": [],
+   "img": "images/s12.jpg",
+   "crop": [
+    0.45,
+    0.4,
+    0.35
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg",
+  "s09": "images/s09.jpg",
+  "s10": "images/s10.jpg",
+  "s11": "images/s11.jpg",
+  "s12": "images/s12.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3",
+  "s09": "audio/s09.mp3",
+  "s10": "audio/s10.mp3",
+  "s11": "audio/s11.mp3",
+  "s12": "audio/s12.mp3"
+ },
+ "retired": []
+}

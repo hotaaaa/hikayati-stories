@@ -1,0 +1,309 @@
+{
+ "title": "The Stag at the Pool",
+ "title_ar": "الأيل في البركة",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A young stag came down to a pool in the forest at evening."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "He bent his head and drank the cool water."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "Then he saw his own reflection in the pool."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "His antlers were tall and branching and beautiful."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "He looked down at his legs. They were thin and small."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "He wished his legs were big and strong, not thin and weak."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "A lion roared in the trees, and the stag ran."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "His thin legs carried him fast across the open ground."
+  },
+  {
+   "id": "s09",
+   "img": "images/s09.jpg",
+   "say": "Then the trees closed in, and his antlers caught in the branches."
+  },
+  {
+   "id": "s10",
+   "img": "images/s10.jpg",
+   "say": "He pulled and pulled, but the branches held him."
+  },
+  {
+   "id": "s11",
+   "img": "images/s11.jpg",
+   "say": "He tore himself free and ran on."
+  },
+  {
+   "id": "s12",
+   "img": "images/s12.jpg",
+   "say": "The legs he thought were weak had saved him, and the antlers he loved had held him back."
+  }
+ ],
+ "words": [
+  {
+   "w": "stag",
+   "ar": "أيل",
+   "target": "stag",
+   "base": "",
+   "target_ar": "أيل",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.38,
+    0.42,
+    0.55
+   ]
+  },
+  {
+   "w": "pool",
+   "ar": "بركة",
+   "target": "pool",
+   "base": "",
+   "target_ar": "بركة",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.72,
+    0.77,
+    0.45
+   ]
+  },
+  {
+   "w": "drank (drink)",
+   "ar": "شرب",
+   "target": "drank",
+   "base": "drink",
+   "target_ar": "شرب",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.55,
+    0.55,
+    0.4
+   ]
+  },
+  {
+   "w": "reflection",
+   "ar": "انعكاس",
+   "target": "reflection",
+   "base": "",
+   "target_ar": "انعكاس",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.5,
+    0.82,
+    0.35
+   ]
+  },
+  {
+   "w": "antlers",
+   "ar": "قرون",
+   "target": "antlers",
+   "base": "",
+   "target_ar": "قرون",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.4,
+    0.25,
+    0.45
+   ]
+  },
+  {
+   "w": "beautiful",
+   "ar": "جميل",
+   "target": "beautiful",
+   "base": "",
+   "target_ar": "جميل",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.42,
+    0.42,
+    0.55
+   ]
+  },
+  {
+   "w": "legs",
+   "ar": "ساقان",
+   "target": "legs",
+   "base": "",
+   "target_ar": "ساقان",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.45,
+    0.65,
+    0.4
+   ]
+  },
+  {
+   "w": "thin",
+   "ar": "نحيل",
+   "target": "thin",
+   "base": "",
+   "target_ar": "نحيل",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.545,
+    0.73,
+    0.28
+   ]
+  },
+  {
+   "w": "weak",
+   "ar": "ضعيف",
+   "target": "weak",
+   "base": "",
+   "target_ar": "ضعيف",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.57,
+    0.55,
+    0.55
+   ]
+  },
+  {
+   "w": "roared (roar)",
+   "ar": "زأر",
+   "target": "roared",
+   "base": "roar",
+   "target_ar": "زأر",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.22,
+    0.25,
+    0.35
+   ]
+  },
+  {
+   "w": "ran (run)",
+   "ar": "ركض",
+   "target": "ran",
+   "base": "run",
+   "target_ar": "ركض",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.55,
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "w": "caught (catch)",
+   "ar": "أمسك",
+   "target": "caught",
+   "base": "catch",
+   "target_ar": "أمسك",
+   "from": [],
+   "img": "images/s09.jpg",
+   "crop": [
+    0.32,
+    0.2,
+    0.35
+   ]
+  },
+  {
+   "w": "branches",
+   "ar": "أغصان",
+   "target": "branches",
+   "base": "",
+   "target_ar": "أغصان",
+   "from": [],
+   "img": "images/s09.jpg",
+   "crop": [
+    0.3,
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "w": "free",
+   "ar": "حر",
+   "target": "free",
+   "base": "",
+   "target_ar": "حر",
+   "from": [],
+   "img": "images/s11.jpg",
+   "crop": [
+    0.5,
+    0.45,
+    0.45
+   ]
+  },
+  {
+   "w": "saved (save)",
+   "ar": "أنقذ",
+   "target": "saved",
+   "base": "save",
+   "target_ar": "أنقذ",
+   "from": [],
+   "img": "images/s12.jpg",
+   "crop": [
+    0.45,
+    0.55,
+    0.45
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg",
+  "s09": "images/s09.jpg",
+  "s10": "images/s10.jpg",
+  "s11": "images/s11.jpg",
+  "s12": "images/s12.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3",
+  "s09": "audio/s09.mp3",
+  "s10": "audio/s10.mp3",
+  "s11": "audio/s11.mp3",
+  "s12": "audio/s12.mp3"
+ },
+ "retired": []
+}

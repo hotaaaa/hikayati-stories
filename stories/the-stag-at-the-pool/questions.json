@@ -1,0 +1,50 @@
+[
+ {
+  "q": "The stag came down to a pool in the forest in the evening.",
+  "a": "T",
+  "why": "نزل الأيل إلى البركة عند المساء.",
+  "alt": "He came to the water at sunset."
+ },
+ {
+  "q": "The stag thought his legs were beautiful.",
+  "a": "F",
+  "why": "نظر إلى ساقيه فوجدهما نحيلتين وصغيرتين.",
+  "alt": "He thought his legs were thin and weak."
+ },
+ {
+  "q": "The stag saw his own reflection in the pool.",
+  "a": "T",
+  "why": "رأى انعكاس نفسه في الماء.",
+  "alt": "He saw himself in the water."
+ },
+ {
+  "q": "The stag thought his antlers were beautiful.",
+  "a": "T",
+  "why": "كانت قرونه عالية متشعبة وجميلة في عينيه.",
+  "alt": "He was proud of his antlers."
+ },
+ {
+  "q": "The stag stayed at the pool when the lion roared.",
+  "a": "F",
+  "why": "زأر الأسد فركض الأيل هاربا.",
+  "alt": "He ran when he heard the lion."
+ },
+ {
+  "q": "The stag's antlers caught in the branches.",
+  "a": "T",
+  "why": "علقت قرونه في الأغصان حين ضاقت الأشجار.",
+  "alt": "The branches held his antlers."
+ },
+ {
+  "q": "The lion caught the stag in the end.",
+  "a": "F",
+  "why": "انتزع الأيل نفسه حرا وركض.",
+  "alt": "He tore free and got away."
+ },
+ {
+  "q": "The legs the stag thought were weak are the ones that saved him.",
+  "a": "T",
+  "why": "أنقذته ساقاه الضعيفتان، وأعاقته قرونه.",
+  "alt": "His legs saved him and his antlers held him back."
+ }
+]
