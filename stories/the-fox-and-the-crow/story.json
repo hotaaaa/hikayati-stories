@@ -99,11 +99,11 @@
    "base": "",
    "target_ar": "جميل",
    "from": [],
-   "img": "images/s03.jpg",
+   "img": "images/s01.jpg",
    "crop": [
-    0.45,
-    0.5,
-    0.35
+    0.38,
+    0.3,
+    0.32
    ]
   },
   {
@@ -113,10 +113,10 @@
    "base": "",
    "target_ar": "صوت",
    "from": [],
-   "img": "images/s03.jpg",
+   "img": "images/s04.jpg",
    "crop": [
-    0.35,
-    0.45,
+    0.4,
+    0.28,
     0.3
    ]
   },
