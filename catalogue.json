@@ -407,6 +407,39 @@
         "scenes": 12,
         "words": 15,
         "version": 1
+    },
+    {
+        "slug": "the-monkey-and-the-two-cats",
+        "titleAr": "القرد والقطتان",
+        "titleEn": "The Monkey and the Two Cats",
+        "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-monkey-and-the-two-cats/images/s01.jpg",
+        "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-monkey-and-the-two-cats/",
+        "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-monkey-and-the-two-cats/manifest.txt",
+        "scenes": 12,
+        "words": 18,
+        "version": 1
+    },
+    {
+        "slug": "the-boy-and-the-nuts",
+        "titleAr": "الصبي والمكسرات",
+        "titleEn": "The Boy and the Nuts",
+        "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-boy-and-the-nuts/images/s01.jpg",
+        "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-boy-and-the-nuts/",
+        "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-boy-and-the-nuts/manifest.txt",
+        "scenes": 12,
+        "words": 18,
+        "version": 1
+    },
+    {
+        "slug": "stone-soup",
+        "titleAr": "حساء الحجر",
+        "titleEn": "Stone Soup",
+        "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/stone-soup/images/s01.jpg",
+        "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/stone-soup/",
+        "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/stone-soup/manifest.txt",
+        "scenes": 12,
+        "words": 20,
+        "version": 1
     }
   ]
 }

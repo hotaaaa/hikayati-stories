@@ -1,0 +1,355 @@
+{
+ "title": "The Boy and the Nuts",
+ "title_ar": "الصبي والمكسرات",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A boy found a clay jar full of nuts on the kitchen table, and his eyes went wide."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "He reached into the jar and closed his fist around as many nuts as it would hold."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "He tried to pull his hand out, but the neck of the jar was narrow, so his fist stuck."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "He pulled harder and twisted his arm, while the jar bumped on the table and the nuts rattled."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "He called for his mother, because his hand was caught and he could not get it free."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "His mother came to the table and looked at the jar, and she saw at once what had happened."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "\"Let go of the nuts,\" she said, \"and your hand will slide out easily.\""
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "But the boy shook his head, because he did not want to lose a single nut."
+  },
+  {
+   "id": "s09",
+   "img": "images/s09.jpg",
+   "say": "He pulled again and the jar tipped and wobbled, but his fist stayed full and stuck."
+  },
+  {
+   "id": "s10",
+   "img": "images/s10.jpg",
+   "say": "At last he opened his fingers, and half the nuts fell back into the jar with a rattle."
+  },
+  {
+   "id": "s11",
+   "img": "images/s11.jpg",
+   "say": "His hand slid out at once, and he took the few nuts that were left in his palm."
+  },
+  {
+   "id": "s12",
+   "img": "images/s12.jpg",
+   "say": "He ate them one by one and smiled, because holding less had let him keep more."
+  }
+ ],
+ "words": [
+  {
+   "w": "boy",
+   "ar": "صبي",
+   "target": "boy",
+   "base": "",
+   "target_ar": "صبي",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.48,
+    0.15,
+    0.28
+   ]
+  },
+  {
+   "w": "jar",
+   "ar": "جرة",
+   "target": "jar",
+   "base": "",
+   "target_ar": "جرة",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.44,
+    0.56,
+    0.55
+   ]
+  },
+  {
+   "w": "nuts",
+   "ar": "مكسرات",
+   "target": "nuts",
+   "base": "",
+   "target_ar": "مكسرات",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.45,
+    0.3,
+    0.2
+   ]
+  },
+  {
+   "w": "table",
+   "ar": "طاولة",
+   "target": "table",
+   "base": "",
+   "target_ar": "طاولة",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.52,
+    0.8,
+    0.3
+   ]
+  },
+  {
+   "w": "reached (reach)",
+   "ar": "مدّ",
+   "target": "reached",
+   "base": "reach",
+   "target_ar": "مدّ",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.55,
+    0.48,
+    0.35
+   ]
+  },
+  {
+   "w": "fist",
+   "ar": "قبضة",
+   "target": "fist",
+   "base": "",
+   "target_ar": "قبضة",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.52,
+    0.42,
+    0.25
+   ]
+  },
+  {
+   "w": "pulled (pull)",
+   "ar": "شدّ",
+   "target": "pulled",
+   "base": "pull",
+   "target_ar": "شدّ",
+   "from": [
+    "pull"
+   ],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.385,
+    0.14,
+    0.28
+   ]
+  },
+  {
+   "w": "narrow",
+   "ar": "ضيّق",
+   "target": "narrow",
+   "base": "",
+   "target_ar": "ضيّق",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.37,
+    0.25,
+    0.2
+   ]
+  },
+  {
+   "w": "twisted (twist)",
+   "ar": "لوى",
+   "target": "twisted",
+   "base": "twist",
+   "target_ar": "لوى",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.55,
+    0.35,
+    0.4
+   ]
+  },
+  {
+   "w": "rattle",
+   "ar": "خشخشة",
+   "target": "rattle",
+   "base": "",
+   "target_ar": "خشخشة",
+   "from": [
+    "rattled"
+   ],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.53,
+    0.56,
+    0.3
+   ]
+  },
+  {
+   "w": "mother",
+   "ar": "أم",
+   "target": "mother",
+   "base": "",
+   "target_ar": "أم",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.42,
+    0.18,
+    0.28
+   ]
+  },
+  {
+   "w": "let go",
+   "ar": "أفلت",
+   "target": "let go",
+   "base": "",
+   "target_ar": "أفلت",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.55,
+    0.35,
+    0.35
+   ]
+  },
+  {
+   "w": "shook (shake)",
+   "ar": "هزّ",
+   "target": "shook",
+   "base": "shake",
+   "target_ar": "هزّ",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.52,
+    0.25,
+    0.35
+   ]
+  },
+  {
+   "w": "stuck",
+   "ar": "عالق",
+   "target": "stuck",
+   "base": "",
+   "target_ar": "عالق",
+   "from": [],
+   "img": "images/s09.jpg",
+   "crop": [
+    0.5,
+    0.28,
+    0.3
+   ]
+  },
+  {
+   "w": "tipped (tip)",
+   "ar": "مال",
+   "target": "tipped",
+   "base": "tip",
+   "target_ar": "مال",
+   "from": [],
+   "img": "images/s09.jpg",
+   "crop": [
+    0.6,
+    0.55,
+    0.5
+   ]
+  },
+  {
+   "w": "opened (open)",
+   "ar": "فتح",
+   "target": "opened",
+   "base": "open",
+   "target_ar": "فتح",
+   "from": [],
+   "img": "images/s10.jpg",
+   "crop": [
+    0.52,
+    0.3,
+    0.35
+   ]
+  },
+  {
+   "w": "palm",
+   "ar": "راحة",
+   "target": "palm",
+   "base": "",
+   "target_ar": "راحة",
+   "from": [],
+   "img": "images/s11.jpg",
+   "crop": [
+    0.37,
+    0.52,
+    0.25
+   ]
+  },
+  {
+   "w": "ate (eat)",
+   "ar": "أكل",
+   "target": "ate",
+   "base": "eat",
+   "target_ar": "أكل",
+   "from": [],
+   "img": "images/s12.jpg",
+   "crop": [
+    0.58,
+    0.3,
+    0.3
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg",
+  "s09": "images/s09.jpg",
+  "s10": "images/s10.jpg",
+  "s11": "images/s11.jpg",
+  "s12": "images/s12.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3",
+  "s09": "audio/s09.mp3",
+  "s10": "audio/s10.mp3",
+  "s11": "audio/s11.mp3",
+  "s12": "audio/s12.mp3"
+ },
+ "retired": []
+}

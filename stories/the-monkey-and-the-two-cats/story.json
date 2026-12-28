@@ -1,0 +1,351 @@
+{
+ "title": "The Monkey and the Two Cats",
+ "title_ar": "القرد والقطتان",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "Two cats were the best of friends, until the morning they found the same loaf of bread."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "Each cat grabbed one end and pulled hard, because each was sure the bread belonged to her."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "They hissed and argued in the lane, so the noise brought a monkey down from the fig tree."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "The monkey looked at the bread and smiled, because settling a quarrel was his favourite thing."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "\"Let me divide it fairly,\" he said, \"so that neither of you can complain.\""
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "He broke the bread in two, but one half was bigger, so both cats cried out."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "The monkey took a bite of the bigger half, until the two halves looked the same."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "Then the other half was bigger, so he bit that one too, while the cats watched."
+  },
+  {
+   "id": "s09",
+   "img": "images/s09.jpg",
+   "say": "He bit and he bit, while the bread grew smaller and smaller in his clever hands."
+  },
+  {
+   "id": "s10",
+   "img": "images/s10.jpg",
+   "say": "At last the two pieces were equal, because there was almost nothing left of them."
+  },
+  {
+   "id": "s11",
+   "img": "images/s11.jpg",
+   "say": "The monkey ate the crumbs and swung up into the tree, and the cats had nothing."
+  },
+  {
+   "id": "s12",
+   "img": "images/s12.jpg",
+   "say": "The cats looked at each other and laughed, and next time they shared before anyone could help."
+  }
+ ],
+ "words": [
+  {
+   "w": "cats",
+   "ar": "قطط",
+   "target": "cats",
+   "base": "",
+   "target_ar": "قطط",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.42,
+    0.52,
+    0.75
+   ]
+  },
+  {
+   "w": "bread",
+   "ar": "خبز",
+   "target": "bread",
+   "base": "",
+   "target_ar": "خبز",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.485,
+    0.755,
+    0.3
+   ]
+  },
+  {
+   "w": "grabbed (grab)",
+   "ar": "أمسك",
+   "target": "grabbed",
+   "base": "grab",
+   "target_ar": "أمسك",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.5,
+    0.52,
+    0.3
+   ]
+  },
+  {
+   "w": "pulled (pull)",
+   "ar": "شدّ",
+   "target": "pulled",
+   "base": "pull",
+   "target_ar": "شدّ",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.63,
+    0.55,
+    0.55
+   ]
+  },
+  {
+   "w": "lane",
+   "ar": "زقاق",
+   "target": "lane",
+   "base": "",
+   "target_ar": "زقاق",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.52,
+    0.26,
+    0.35
+   ]
+  },
+  {
+   "w": "argued (argue)",
+   "ar": "تخاصم",
+   "target": "argued",
+   "base": "argue",
+   "target_ar": "تخاصم",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "w": "monkey",
+   "ar": "قرد",
+   "target": "monkey",
+   "base": "",
+   "target_ar": "قرد",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.8,
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "w": "smiled (smile)",
+   "ar": "ابتسم",
+   "target": "smiled",
+   "base": "smile",
+   "target_ar": "ابتسم",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.79,
+    0.43,
+    0.3
+   ]
+  },
+  {
+   "w": "divide",
+   "ar": "قسم",
+   "target": "divide",
+   "base": "",
+   "target_ar": "قسم",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.5,
+    0.3,
+    0.45
+   ]
+  },
+  {
+   "w": "broke (break)",
+   "ar": "كسر",
+   "target": "broke",
+   "base": "break",
+   "target_ar": "كسر",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.5,
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "w": "half",
+   "ar": "نصف",
+   "target": "half",
+   "base": "",
+   "target_ar": "نصف",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.665,
+    0.47,
+    0.22
+   ]
+  },
+  {
+   "w": "cried out (cry)",
+   "ar": "صاح",
+   "target": "cried out",
+   "base": "cry",
+   "target_ar": "صاح",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.85,
+    0.42,
+    0.35
+   ]
+  },
+  {
+   "w": "bite",
+   "ar": "قضمة",
+   "target": "bite",
+   "base": "",
+   "target_ar": "قضمة",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.46,
+    0.4,
+    0.28
+   ]
+  },
+  {
+   "w": "watched (watch)",
+   "ar": "راقب",
+   "target": "watched",
+   "base": "watch",
+   "target_ar": "راقب",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.28,
+    0.38,
+    0.35
+   ]
+  },
+  {
+   "w": "equal",
+   "ar": "متساوي",
+   "target": "equal",
+   "base": "",
+   "target_ar": "متساوي",
+   "from": [],
+   "img": "images/s10.jpg",
+   "crop": [
+    0.6,
+    0.45,
+    0.25
+   ]
+  },
+  {
+   "w": "crumbs",
+   "ar": "فتات",
+   "target": "crumbs",
+   "base": "",
+   "target_ar": "فتات",
+   "from": [],
+   "img": "images/s11.jpg",
+   "crop": [
+    0.42,
+    0.78,
+    0.22
+   ]
+  },
+  {
+   "w": "tree",
+   "ar": "شجرة",
+   "target": "tree",
+   "base": "",
+   "target_ar": "شجرة",
+   "from": [],
+   "img": "images/s11.jpg",
+   "crop": [
+    0.8,
+    0.22,
+    0.4
+   ]
+  },
+  {
+   "w": "shared (share)",
+   "ar": "تقاسم",
+   "target": "shared",
+   "base": "share",
+   "target_ar": "تقاسم",
+   "from": [],
+   "img": "images/s12.jpg",
+   "crop": [
+    0.5,
+    0.62,
+    0.5
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg",
+  "s09": "images/s09.jpg",
+  "s10": "images/s10.jpg",
+  "s11": "images/s11.jpg",
+  "s12": "images/s12.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3",
+  "s09": "audio/s09.mp3",
+  "s10": "audio/s10.mp3",
+  "s11": "audio/s11.mp3",
+  "s12": "audio/s12.mp3"
+ },
+ "retired": []
+}

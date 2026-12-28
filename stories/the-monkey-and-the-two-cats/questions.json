@@ -1,0 +1,50 @@
+[
+ {
+  "q": "The two cats were friends before they found the bread.",
+  "a": "T",
+  "why": "كانت القطتان صديقتين قبل أن تجدا الرغيف.",
+  "alt": "They were friends first, and the bread came later."
+ },
+ {
+  "q": "The cats asked the monkey to divide the bread for them.",
+  "a": "F",
+  "why": "لم تطلب القطتان من القرد أن يقسم الرغيف؛ هو عرض ذلك.",
+  "alt": "The monkey offered; the cats never asked him."
+ },
+ {
+  "q": "The monkey broke the bread into two halves.",
+  "a": "T",
+  "why": "كسر القرد الرغيف نصفين.",
+  "alt": "He broke it in two."
+ },
+ {
+  "q": "In the end each cat got a fair share of the bread.",
+  "a": "F",
+  "why": "في النهاية لم يبقَ للقطتين شيء.",
+  "alt": "The monkey ate almost all of it."
+ },
+ {
+  "q": "Each time the monkey took a bite, the two pieces got smaller.",
+  "a": "T",
+  "why": "كلما عضّ القرد من نصف صغر النصفان.",
+  "alt": "The pieces shrank with every bite."
+ },
+ {
+  "q": "The cats got their bread back at the end.",
+  "a": "F",
+  "why": "استعادت القطتان رغيفهما في النهاية.",
+  "alt": "They got nothing back."
+ },
+ {
+  "q": "The cats laughed together at the end and shared the next piece.",
+  "a": "T",
+  "why": "ضحكت القطتان وتقاسمتا الرغيف في المرة التالية.",
+  "alt": "Next time they shared it themselves."
+ },
+ {
+  "q": "The monkey was clever, and the cats lost their bread because they trusted him.",
+  "a": "T",
+  "why": "كان القرد ماهراً، وخسرت القطتان رغيفهما لأنهما وثقتا به.",
+  "alt": "They trusted the wrong helper."
+ }
+]

@@ -1,0 +1,379 @@
+{
+ "title": "Stone Soup",
+ "title_ar": "حساء الحجر",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A traveller walked into a small village at sunset, and he was tired and very hungry."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "He knocked on the first door and asked for food, but the woman said her cupboard was empty."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "He knocked on two more doors, and each neighbour shook his head and closed the door."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "So he filled a pot with water and set it over a fire, while the village watched from its windows."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "He dropped a smooth stone into the water and said, \"This stone will make the best soup you have ever tasted.\""
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "A girl came closer and asked how a stone could make soup, because she had never seen such a thing."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "\"A carrot would help,\" the traveller said, so the girl ran home and came back with two."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "The woman brought an onion and the farmer brought potatoes, because everyone wanted to taste the famous soup."
+  },
+  {
+   "id": "s09",
+   "img": "images/s09.jpg",
+   "say": "The pot bubbled and the smell filled the lane, while more neighbours came out with beans and cabbage."
+  },
+  {
+   "id": "s10",
+   "img": "images/s10.jpg",
+   "say": "At last the traveller lifted the stone out and served the soup, and everyone ate until the pot was empty."
+  },
+  {
+   "id": "s11",
+   "img": "images/s11.jpg",
+   "say": "\"You kept your promise,\" the girl said, \"and the stone made soup for the whole village.\""
+  },
+  {
+   "id": "s12",
+   "img": "images/s12.jpg",
+   "say": "He put the stone back in his bag and walked on, because a promise kept feeds more than one."
+  }
+ ],
+ "words": [
+  {
+   "w": "traveller",
+   "ar": "مسافر",
+   "target": "traveller",
+   "base": "",
+   "target_ar": "مسافر",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.28,
+    0.45,
+    0.55
+   ]
+  },
+  {
+   "w": "village",
+   "ar": "قرية",
+   "target": "village",
+   "base": "",
+   "target_ar": "قرية",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.65,
+    0.52,
+    0.5
+   ]
+  },
+  {
+   "w": "door",
+   "ar": "باب",
+   "target": "door",
+   "base": "",
+   "target_ar": "باب",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.62,
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "w": "pot",
+   "ar": "قِدر",
+   "target": "pot",
+   "base": "",
+   "target_ar": "قِدر",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.48,
+    0.8,
+    0.26
+   ]
+  },
+  {
+   "w": "fire",
+   "ar": "نار",
+   "target": "fire",
+   "base": "",
+   "target_ar": "نار",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.47,
+    0.87,
+    0.14
+   ]
+  },
+  {
+   "w": "water",
+   "ar": "ماء",
+   "target": "water",
+   "base": "",
+   "target_ar": "ماء",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.47,
+    0.566,
+    0.13
+   ]
+  },
+  {
+   "w": "stone",
+   "ar": "حجر",
+   "target": "stone",
+   "base": "",
+   "target_ar": "حجر",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.45,
+    0.66,
+    0.13
+   ]
+  },
+  {
+   "w": "soup",
+   "ar": "حساء",
+   "target": "soup",
+   "base": "",
+   "target_ar": "حساء",
+   "from": [],
+   "img": "images/s10.jpg",
+   "crop": [
+    0.469,
+    0.678,
+    0.26
+   ]
+  },
+  {
+   "w": "carrot",
+   "ar": "جزرة",
+   "target": "carrot",
+   "base": "",
+   "target_ar": "جزرة",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.6,
+    0.46,
+    0.34
+   ]
+  },
+  {
+   "w": "onion",
+   "ar": "بصلة",
+   "target": "onion",
+   "base": "",
+   "target_ar": "بصلة",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.542,
+    0.504,
+    0.16
+   ]
+  },
+  {
+   "w": "potatoes",
+   "ar": "بطاطس",
+   "target": "potatoes",
+   "base": "",
+   "target_ar": "بطاطس",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.82,
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "w": "cabbage",
+   "ar": "ملفوف",
+   "target": "cabbage",
+   "base": "",
+   "target_ar": "ملفوف",
+   "from": [],
+   "img": "images/s09.jpg",
+   "crop": [
+    0.22,
+    0.6,
+    0.3
+   ]
+  },
+  {
+   "w": "knocked (knock)",
+   "ar": "طرق",
+   "target": "knocked",
+   "base": "knock",
+   "target_ar": "طرق",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.47,
+    0.32,
+    0.28
+   ]
+  },
+  {
+   "w": "filled (fill)",
+   "ar": "ملأ",
+   "target": "filled",
+   "base": "fill",
+   "target_ar": "ملأ",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.48,
+    0.7,
+    0.34
+   ]
+  },
+  {
+   "w": "dropped (drop)",
+   "ar": "ألقى",
+   "target": "dropped",
+   "base": "drop",
+   "target_ar": "ألقى",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.44,
+    0.54,
+    0.35
+   ]
+  },
+  {
+   "w": "brought (bring)",
+   "ar": "أحضر",
+   "target": "brought",
+   "base": "bring",
+   "target_ar": "أحضر",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.56,
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "w": "bubbled (bubble)",
+   "ar": "غلى",
+   "target": "bubbled",
+   "base": "bubble",
+   "target_ar": "غلى",
+   "from": [],
+   "img": "images/s09.jpg",
+   "crop": [
+    0.55,
+    0.62,
+    0.4
+   ]
+  },
+  {
+   "w": "lifted (lift)",
+   "ar": "رفع",
+   "target": "lifted",
+   "base": "lift",
+   "target_ar": "رفع",
+   "from": [],
+   "img": "images/s10.jpg",
+   "crop": [
+    0.42,
+    0.47,
+    0.22
+   ]
+  },
+  {
+   "w": "served (serve)",
+   "ar": "قدّم",
+   "target": "served",
+   "base": "serve",
+   "target_ar": "قدّم",
+   "from": [],
+   "img": "images/s10.jpg",
+   "crop": [
+    0.33,
+    0.56,
+    0.5
+   ]
+  },
+  {
+   "w": "walked (walk)",
+   "ar": "مشى",
+   "target": "walked",
+   "base": "walk",
+   "target_ar": "مشى",
+   "from": [],
+   "img": "images/s12.jpg",
+   "crop": [
+    0.3,
+    0.6,
+    0.55
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg",
+  "s09": "images/s09.jpg",
+  "s10": "images/s10.jpg",
+  "s11": "images/s11.jpg",
+  "s12": "images/s12.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3",
+  "s09": "audio/s09.mp3",
+  "s10": "audio/s10.mp3",
+  "s11": "audio/s11.mp3",
+  "s12": "audio/s12.mp3"
+ },
+ "retired": []
+}
