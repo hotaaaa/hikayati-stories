@@ -238,15 +238,16 @@
   ]
  },
  "k_sat": {
-  "dur": 2.112,
-  "text": "Sat.",
+  "dur": 0.813,
+  "text": "sat",
   "words": [
    {
-    "t": 0.108,
-    "d": 0.988,
-    "w": "Sat."
+    "t": 0.06,
+    "d": 0.552,
+    "w": "sat"
    }
-  ]
+  ],
+  "trimmed": true
  },
  "k_village": {
   "dur": 1.968,
