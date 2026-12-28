@@ -81,9 +81,9 @@
    "from": [],
    "img": "images/s01.jpg",
    "crop": [
-    0.75,
-    0.72,
-    0.34
+    0.5,
+    0.6,
+    0.9
    ]
   },
   {
@@ -116,10 +116,10 @@
   },
   {
    "w": "ran (run)",
-   "ar": "ركض",
+   "ar": "جرى",
    "target": "ran",
    "base": "run",
-   "target_ar": "ركض",
+   "target_ar": "جرى",
    "from": [],
    "img": "images/s03.jpg",
    "crop": [
