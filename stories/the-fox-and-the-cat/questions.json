@@ -1,0 +1,38 @@
+[
+ {
+  "q": "A fox met a cat in the forest.",
+  "a": "T",
+  "why": "التقى ثعلب بقطة في الغابة.",
+  "alt": "The two animals met in the forest."
+ },
+ {
+  "q": "The fox said he knew a hundred tricks.",
+  "a": "T",
+  "why": "قال الثعلب متباهيًا: أعرف مئة حيلة.",
+  "alt": "The fox boasted about his many tricks."
+ },
+ {
+  "q": "The cat knew more tricks than the fox.",
+  "a": "F",
+  "why": "قالت القطة إنها تعرف حيلة واحدة فقط.",
+  "alt": "The cat knew one trick only."
+ },
+ {
+  "q": "The hunters came with their dogs.",
+  "a": "T",
+  "why": "جاء الصيادون مع كلابهم.",
+  "alt": "Hunters and dogs entered the forest."
+ },
+ {
+  "q": "The cat climbed the tree and was safe.",
+  "a": "T",
+  "why": "صعدت القطة الشجرة في الحال، فكانت في أمان.",
+  "alt": "The tree kept the cat safe."
+ },
+ {
+  "q": "The fox escaped because his many tricks worked.",
+  "a": "F",
+  "why": "لم تنجح أي من حيله، فهرب واختبأ.",
+  "alt": "His tricks did not save him."
+ }
+]

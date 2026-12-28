@@ -1,0 +1,255 @@
+{
+ "title": "The Golden Axe",
+ "title_ar": "الفأس الذهبية",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A poor woodcutter cut wood beside a deep river."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "His axe slipped and fell into the deep water."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "He sat on a stone and cried."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "A shining spirit rose from the river."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "She showed him a silver axe."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "He said, No, that is not mine."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "She showed him a golden axe."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "He said, No, that is not mine either."
+  },
+  {
+   "id": "s09",
+   "img": "images/s09.jpg",
+   "say": "She brought his iron axe. He said, That one is mine."
+  },
+  {
+   "id": "s10",
+   "img": "images/s10.jpg",
+   "say": "She gave him all three axes, because he was honest."
+  }
+ ],
+ "words": [
+  {
+   "w": "woodcutter",
+   "ar": "حطّاب",
+   "target": "woodcutter",
+   "base": "",
+   "target_ar": "حطّاب",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.3,
+    0.28,
+    0.3
+   ]
+  },
+  {
+   "w": "axe",
+   "ar": "فأس",
+   "target": "axe",
+   "base": "",
+   "target_ar": "فأس",
+   "from": [
+    "axes"
+   ],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.65,
+    0.45,
+    0.26
+   ]
+  },
+  {
+   "w": "river",
+   "ar": "نهر",
+   "target": "river",
+   "base": "",
+   "target_ar": "نهر",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.55,
+    0.6,
+    0.34
+   ]
+  },
+  {
+   "w": "deep",
+   "ar": "عميق",
+   "target": "deep",
+   "base": "",
+   "target_ar": "عميق",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.35,
+    0.72,
+    0.34
+   ]
+  },
+  {
+   "w": "slipped (slip)",
+   "ar": "انزلق",
+   "target": "slipped",
+   "base": "slip",
+   "target_ar": "انزلق",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.45,
+    0.4,
+    0.3
+   ]
+  },
+  {
+   "w": "cried (cry)",
+   "ar": "بكى",
+   "target": "cried",
+   "base": "cry",
+   "target_ar": "بكى",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.3,
+    0.35,
+    0.3
+   ]
+  },
+  {
+   "w": "stone",
+   "ar": "حجر",
+   "target": "stone",
+   "base": "",
+   "target_ar": "حجر",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.14,
+    0.72,
+    0.3
+   ]
+  },
+  {
+   "w": "spirit",
+   "ar": "روح",
+   "target": "spirit",
+   "base": "",
+   "target_ar": "روح",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.68,
+    0.28,
+    0.32
+   ]
+  },
+  {
+   "w": "silver",
+   "ar": "فضي",
+   "target": "silver",
+   "base": "",
+   "target_ar": "فضي",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.62,
+    0.4,
+    0.26
+   ]
+  },
+  {
+   "w": "mine",
+   "ar": "لي",
+   "target": "mine",
+   "base": "",
+   "target_ar": "لي",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.3,
+    0.4,
+    0.3
+   ]
+  },
+  {
+   "w": "iron",
+   "ar": "حديد",
+   "target": "iron",
+   "base": "",
+   "target_ar": "حديد",
+   "from": [],
+   "img": "images/s09.jpg",
+   "crop": [
+    0.62,
+    0.45,
+    0.26
+   ]
+  },
+  {
+   "w": "honest",
+   "ar": "صادق",
+   "target": "honest",
+   "base": "",
+   "target_ar": "صادق",
+   "from": [],
+   "img": "images/s10.jpg",
+   "crop": [
+    0.3,
+    0.45,
+    0.3
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg",
+  "s09": "images/s09.jpg",
+  "s10": "images/s10.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3",
+  "s09": "audio/s09.mp3",
+  "s10": "audio/s10.mp3"
+ },
+ "retired": []
+}

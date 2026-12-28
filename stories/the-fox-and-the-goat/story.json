@@ -1,0 +1,257 @@
+{
+ "title": "The Fox and the Goat",
+ "title_ar": "الثعلب والعنزة",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A fox fell into a deep well."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "He tried to climb out, but the walls were too high."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "A thirsty goat came to the well."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "She asked, Is the water good?"
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "The fox said, Yes, come down and drink."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "The goat jumped down into the well."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "The fox climbed on her horns and jumped out."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "The goat was left inside the well."
+  },
+  {
+   "id": "s09",
+   "img": "images/s09.jpg",
+   "say": "She called for help, but the fox was gone."
+  },
+  {
+   "id": "s10",
+   "img": "images/s10.jpg",
+   "say": "Look before you jump."
+  }
+ ],
+ "words": [
+  {
+   "w": "fox",
+   "ar": "ثعلب",
+   "target": "fox",
+   "base": "",
+   "target_ar": "ثعلب",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.3,
+    0.62,
+    0.62
+   ]
+  },
+  {
+   "w": "well",
+   "ar": "بئر",
+   "target": "well",
+   "base": "",
+   "target_ar": "بئر",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.72,
+    0.22,
+    0.45
+   ]
+  },
+  {
+   "w": "deep",
+   "ar": "عميق",
+   "target": "deep",
+   "base": "",
+   "target_ar": "عميق",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.5,
+    0.35,
+    0.95
+   ]
+  },
+  {
+   "w": "climb",
+   "ar": "صعد",
+   "target": "climb",
+   "base": "",
+   "target_ar": "صعد",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.72,
+    0.42,
+    0.58
+   ]
+  },
+  {
+   "w": "walls",
+   "ar": "جدران",
+   "target": "walls",
+   "base": "",
+   "target_ar": "جدران",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.2,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "w": "goat",
+   "ar": "عنزة",
+   "target": "goat",
+   "base": "",
+   "target_ar": "عنزة",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.35,
+    0.45,
+    0.58
+   ]
+  },
+  {
+   "w": "thirsty",
+   "ar": "عطشان",
+   "target": "thirsty",
+   "base": "",
+   "target_ar": "عطشان",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.42,
+    0.28,
+    0.4
+   ]
+  },
+  {
+   "w": "asked (ask)",
+   "ar": "سأل",
+   "target": "asked",
+   "base": "ask",
+   "target_ar": "سأل",
+   "from": [
+    "asked"
+   ],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.48,
+    0.25,
+    0.38
+   ]
+  },
+  {
+   "w": "drink",
+   "ar": "شرب",
+   "target": "drink",
+   "base": "",
+   "target_ar": "شرب",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.55,
+    0.75,
+    0.3
+   ]
+  },
+  {
+   "w": "jumped (jump)",
+   "ar": "قفز",
+   "target": "jumped",
+   "base": "jump",
+   "target_ar": "قفز",
+   "from": [
+    "jumped"
+   ],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.42,
+    0.28,
+    0.45
+   ]
+  },
+  {
+   "w": "horns",
+   "ar": "قرون",
+   "target": "horns",
+   "base": "",
+   "target_ar": "قرون",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.4,
+    0.68,
+    0.3
+   ]
+  },
+  {
+   "w": "help",
+   "ar": "مساعدة",
+   "target": "help",
+   "base": "",
+   "target_ar": "مساعدة",
+   "from": [],
+   "img": "images/s09.jpg",
+   "crop": [
+    0.3,
+    0.4,
+    0.4
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg",
+  "s09": "images/s09.jpg",
+  "s10": "images/s10.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3",
+  "s09": "audio/s09.mp3",
+  "s10": "audio/s10.mp3"
+ },
+ "retired": []
+}

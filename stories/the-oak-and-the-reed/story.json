@@ -1,0 +1,257 @@
+{
+ "title": "The Oak and the Reed",
+ "title_ar": "البلوطة والقصبة",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A big oak tree grew beside a small reed."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "The oak said, I am strong, and you are weak."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "The reed said, I bend, so I do not break."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "A great storm came over the field."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "The wind blew hard on the reed."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "The reed bent low to the ground and did not break."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "The wind pushed the tall oak."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "The oak held on with all its strength."
+  },
+  {
+   "id": "s09",
+   "img": "images/s09.jpg",
+   "say": "The oak broke apart and fell down."
+  },
+  {
+   "id": "s10",
+   "img": "images/s10.jpg",
+   "say": "The reed stood up again. It is better to bend than to break."
+  }
+ ],
+ "words": [
+  {
+   "w": "oak",
+   "ar": "بلوطة",
+   "target": "oak",
+   "base": "",
+   "target_ar": "بلوطة",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.35,
+    0.35,
+    0.34
+   ]
+  },
+  {
+   "w": "reed",
+   "ar": "قصبة",
+   "target": "reed",
+   "base": "",
+   "target_ar": "قصبة",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.7,
+    0.6,
+    0.3
+   ]
+  },
+  {
+   "w": "strong",
+   "ar": "قوي",
+   "target": "strong",
+   "base": "",
+   "target_ar": "قوي",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.45,
+    0.25,
+    0.34
+   ]
+  },
+  {
+   "w": "weak",
+   "ar": "ضعيف",
+   "target": "weak",
+   "base": "",
+   "target_ar": "ضعيف",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.7,
+    0.6,
+    0.3
+   ]
+  },
+  {
+   "w": "bend",
+   "ar": "ينحني",
+   "target": "bend",
+   "base": "",
+   "target_ar": "ينحني",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.65,
+    0.55,
+    0.32
+   ]
+  },
+  {
+   "w": "storm",
+   "ar": "عاصفة",
+   "target": "storm",
+   "base": "",
+   "target_ar": "عاصفة",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.5,
+    0.3,
+    0.34
+   ]
+  },
+  {
+   "w": "wind",
+   "ar": "ريح",
+   "target": "wind",
+   "base": "",
+   "target_ar": "ريح",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.68,
+    0.55,
+    0.34
+   ]
+  },
+  {
+   "w": "ground",
+   "ar": "أرض",
+   "target": "ground",
+   "base": "",
+   "target_ar": "أرض",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.3,
+    0.85,
+    0.28
+   ]
+  },
+  {
+   "w": "tall",
+   "ar": "طويل",
+   "target": "tall",
+   "base": "",
+   "target_ar": "طويل",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.3,
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "w": "strength",
+   "ar": "قوة",
+   "target": "strength",
+   "base": "",
+   "target_ar": "قوة",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.4,
+    0.5,
+    0.34
+   ]
+  },
+  {
+   "w": "broke apart (break apart)",
+   "ar": "انكسر",
+   "target": "broke apart",
+   "base": "break apart",
+   "target_ar": "انكسر",
+   "from": [
+    "broke apart"
+   ],
+   "img": "images/s09.jpg",
+   "crop": [
+    0.45,
+    0.6,
+    0.34
+   ]
+  },
+  {
+   "w": "stood up (stand up)",
+   "ar": "استقام",
+   "target": "stood up",
+   "base": "stand up",
+   "target_ar": "استقام",
+   "from": [
+    "stood up"
+   ],
+   "img": "images/s10.jpg",
+   "crop": [
+    0.3,
+    0.3,
+    0.32
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg",
+  "s09": "images/s09.jpg",
+  "s10": "images/s10.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3",
+  "s09": "audio/s09.mp3",
+  "s10": "audio/s10.mp3"
+ },
+ "retired": []
+}

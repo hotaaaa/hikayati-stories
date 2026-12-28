@@ -1,0 +1,38 @@
+[
+ {
+  "q": "A poor woodcutter worked beside a deep river.",
+  "a": "T",
+  "why": "عمل حطّاب فقير بجانب نهر عميق.",
+  "alt": "He worked by a river."
+ },
+ {
+  "q": "His axe fell into the water.",
+  "a": "T",
+  "why": "انزلقت الفأس من يده وسقطت في الماء.",
+  "alt": "The axe was lost in the river."
+ },
+ {
+  "q": "The spirit showed him his own axe first.",
+  "a": "F",
+  "why": "أرته أولًا فأسًا من فضة، ثم فأسًا من ذهب، ثم فأسه الحديدية.",
+  "alt": "The silver and the golden axes came first."
+ },
+ {
+  "q": "The woodcutter said the silver axe was not his.",
+  "a": "T",
+  "why": "قال: لا، ليست هذه فأسى.",
+  "alt": "He refused the silver axe."
+ },
+ {
+  "q": "The spirit gave him all three axes.",
+  "a": "T",
+  "why": "أعطته الفؤوس الثلاثة لأنه كان صادقًا.",
+  "alt": "He went home with three axes."
+ },
+ {
+  "q": "The woodcutter kept the golden axe because it was worth more.",
+  "a": "F",
+  "why": "رفض الفأس الذهبية وقال إنها ليست له، فأعطته الروح الفؤوس الثلاثة بعد ذلك.",
+  "alt": "He said the golden axe was not his."
+ }
+]

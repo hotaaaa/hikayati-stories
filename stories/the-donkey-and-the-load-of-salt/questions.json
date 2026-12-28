@@ -1,0 +1,38 @@
+[
+ {
+  "q": "A merchant walked to the market with his donkey.",
+  "a": "T",
+  "why": "سار تاجر إلى السوق مع حماره.",
+  "alt": "The merchant and the donkey were going to the market."
+ },
+ {
+  "q": "The donkey carried heavy bags of salt.",
+  "a": "T",
+  "why": "كان الحمار يحمل أكياسًا ثقيلة من الملح.",
+  "alt": "The load was salt."
+ },
+ {
+  "q": "The salt melted in the river and the load became light.",
+  "a": "T",
+  "why": "سقط الحمار في الماء فذاب الملح وصار الحمل خفيفًا.",
+  "alt": "The water carried the salt away."
+ },
+ {
+  "q": "The donkey carried salt again the next day.",
+  "a": "F",
+  "why": "في اليوم التالي حمل أكياسًا من القطن.",
+  "alt": "The next load was cotton, not salt."
+ },
+ {
+  "q": "The donkey fell into the river on purpose the second time.",
+  "a": "T",
+  "why": "سقط في النهر مرة أخرى عن قصد، لأنه أراد أن يخف الحمل.",
+  "alt": "He chose to fall the second time."
+ },
+ {
+  "q": "The cotton became light in the water.",
+  "a": "F",
+  "why": "تشرب القطن الماء وصار أثقل مما كان.",
+  "alt": "The cotton grew heavy, not light."
+ }
+]

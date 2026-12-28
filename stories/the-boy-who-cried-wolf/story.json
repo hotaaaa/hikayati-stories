@@ -1,0 +1,260 @@
+{
+ "title": "The Boy Who Cried Wolf",
+ "title_ar": "الراعي الكذاب",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A shepherd boy kept his sheep on a hill."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "The boy was bored, alone on the hill."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "He shouted, Wolf! Wolf!"
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "The people of the village ran up the hill to help."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "There was no wolf. The boy laughed."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "Next day he shouted again, and they came again."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "Then a real wolf came to the sheep."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "The boy shouted for help, but nobody came."
+  },
+  {
+   "id": "s09",
+   "img": "images/s09.jpg",
+   "say": "The villagers thought it was another trick."
+  },
+  {
+   "id": "s10",
+   "img": "images/s10.jpg",
+   "say": "The wolf took a sheep, and the boy learned his lesson."
+  }
+ ],
+ "words": [
+  {
+   "w": "shepherd",
+   "ar": "راعي",
+   "target": "shepherd",
+   "base": "",
+   "target_ar": "راعي",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.32,
+    0.2,
+    0.26
+   ]
+  },
+  {
+   "w": "hill",
+   "ar": "تل",
+   "target": "hill",
+   "base": "",
+   "target_ar": "تل",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.9,
+    0.45,
+    0.34
+   ]
+  },
+  {
+   "w": "sheep",
+   "ar": "غنم",
+   "target": "sheep",
+   "base": "",
+   "target_ar": "غنم",
+   "from": [
+    "sheep"
+   ],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.15,
+    0.58,
+    0.34
+   ]
+  },
+  {
+   "w": "alone",
+   "ar": "وحده",
+   "target": "alone",
+   "base": "",
+   "target_ar": "وحده",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.28,
+    0.28,
+    0.36
+   ]
+  },
+  {
+   "w": "shouted (shout)",
+   "ar": "صرخ",
+   "target": "shouted",
+   "base": "shout",
+   "target_ar": "صرخ",
+   "from": [
+    "shouted",
+    "shouts"
+   ],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.38,
+    0.22,
+    0.28
+   ]
+  },
+  {
+   "w": "village",
+   "ar": "قرية",
+   "target": "village",
+   "base": "",
+   "target_ar": "قرية",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.22,
+    0.26,
+    0.28
+   ]
+  },
+  {
+   "w": "laughed (laugh)",
+   "ar": "ضحك",
+   "target": "laughed",
+   "base": "laugh",
+   "target_ar": "ضحك",
+   "from": [
+    "laughed"
+   ],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.24,
+    0.42,
+    0.34
+   ]
+  },
+  {
+   "w": "again",
+   "ar": "مجددًا",
+   "target": "again",
+   "base": "",
+   "target_ar": "مجددًا",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.55,
+    0.45,
+    0.32
+   ]
+  },
+  {
+   "w": "wolf",
+   "ar": "ذئب",
+   "target": "wolf",
+   "base": "",
+   "target_ar": "ذئب",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.22,
+    0.2,
+    0.26
+   ]
+  },
+  {
+   "w": "help",
+   "ar": "مساعدة",
+   "target": "help",
+   "base": "",
+   "target_ar": "مساعدة",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.6,
+    0.25,
+    0.3
+   ]
+  },
+  {
+   "w": "trick",
+   "ar": "حيلة",
+   "target": "trick",
+   "base": "",
+   "target_ar": "حيلة",
+   "from": [],
+   "img": "images/s09.jpg",
+   "crop": [
+    0.28,
+    0.35,
+    0.34
+   ]
+  },
+  {
+   "w": "lesson",
+   "ar": "درس",
+   "target": "lesson",
+   "base": "",
+   "target_ar": "درس",
+   "from": [],
+   "img": "images/s10.jpg",
+   "crop": [
+    0.3,
+    0.38,
+    0.32
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg",
+  "s09": "images/s09.jpg",
+  "s10": "images/s10.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3",
+  "s09": "audio/s09.mp3",
+  "s10": "audio/s10.mp3"
+ },
+ "retired": []
+}

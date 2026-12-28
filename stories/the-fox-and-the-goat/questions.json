@@ -1,0 +1,38 @@
+[
+ {
+  "q": "A fox fell into a deep well.",
+  "a": "T",
+  "why": "سقط الثعلب في بئر عميقة.",
+  "alt": "The fox was trapped at the bottom of a well."
+ },
+ {
+  "q": "The fox could climb out by himself.",
+  "a": "F",
+  "why": "لم يستطع الثعلب أن يخرج وحده.",
+  "alt": "The walls were too high for him."
+ },
+ {
+  "q": "A thirsty goat came to the well.",
+  "a": "T",
+  "why": "جاءت عنزة عطشى إلى البئر.",
+  "alt": "The goat wanted a drink."
+ },
+ {
+  "q": "The goat jumped in before the fox spoke to her.",
+  "a": "F",
+  "why": "نزلت العنزة بعد أن سمعت كلام الثعلب.",
+  "alt": "The fox called her down first."
+ },
+ {
+  "q": "The fox climbed on the goat's horns and got out.",
+  "a": "T",
+  "why": "صعد الثعلب على قرني العنزة وخرج.",
+  "alt": "He used her horns as steps."
+ },
+ {
+  "q": "The goat should have looked before she jumped.",
+  "a": "T",
+  "why": "كان على العنزة أن تنظر قبل أن تقفز.",
+  "alt": "She went in without a plan to get out."
+ }
+]

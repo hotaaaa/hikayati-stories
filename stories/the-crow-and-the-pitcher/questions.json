@@ -1,0 +1,38 @@
+[
+ {
+  "q": "A thirsty crow found a pitcher in the dry grass.",
+  "a": "T",
+  "why": "وجد الغراب العطشان إبريقًا في العشب اليابس.",
+  "alt": "The crow was thirsty and found a jar of water."
+ },
+ {
+  "q": "There was a little water at the bottom of the pitcher.",
+  "a": "T",
+  "why": "كان في قاع الإبريق ماء قليل.",
+  "alt": "The water was far down inside the jar."
+ },
+ {
+  "q": "The crow could reach the water with his beak.",
+  "a": "F",
+  "why": "لم يصل منقار الغراب إلى الماء.",
+  "alt": "His beak was too short to reach the water."
+ },
+ {
+  "q": "The crow dropped stones into the pitcher.",
+  "a": "T",
+  "why": "ألقى الغراب الحجارة في الإبريق.",
+  "alt": "He put stone after stone into the jar."
+ },
+ {
+  "q": "The stones made the water go down.",
+  "a": "F",
+  "why": "صعد الماء حين ألقى الغراب الحجارة.",
+  "alt": "The stones pushed the water up, not down."
+ },
+ {
+  "q": "Small steps can do a big thing.",
+  "a": "T",
+  "why": "الخطوات الصغيرة تصنع أشياء كبيرة.",
+  "alt": "Little by little, the crow got his drink."
+ }
+]

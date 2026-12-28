@@ -264,6 +264,83 @@
       "scenes": 10,
       "words": 12,
       "version": 1
+    },
+    {
+        "slug": "the-golden-axe",
+        "titleAr": "الفأس الذهبية",
+        "titleEn": "The Golden Axe",
+        "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-golden-axe/images/s01.jpg",
+        "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-golden-axe/",
+        "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-golden-axe/manifest.txt",
+        "scenes": 10,
+        "words": 12,
+        "version": 1
+    },
+    {
+        "slug": "the-donkey-and-the-load-of-salt",
+        "titleAr": "الحمار وحمل الملح",
+        "titleEn": "The Donkey and the Load of Salt",
+        "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-donkey-and-the-load-of-salt/images/s01.jpg",
+        "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-donkey-and-the-load-of-salt/",
+        "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-donkey-and-the-load-of-salt/manifest.txt",
+        "scenes": 10,
+        "words": 12,
+        "version": 1
+    },
+    {
+        "slug": "the-fox-and-the-cat",
+        "titleAr": "الثعلب والقطة",
+        "titleEn": "The Fox and the Cat",
+        "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-fox-and-the-cat/images/s01.jpg",
+        "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-fox-and-the-cat/",
+        "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-fox-and-the-cat/manifest.txt",
+        "scenes": 10,
+        "words": 12,
+        "version": 1
+    },
+    {
+        "slug": "the-boy-who-cried-wolf",
+        "titleAr": "الراعي الكذاب",
+        "titleEn": "The Boy Who Cried Wolf",
+        "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-boy-who-cried-wolf/images/s01.jpg",
+        "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-boy-who-cried-wolf/",
+        "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-boy-who-cried-wolf/manifest.txt",
+        "scenes": 10,
+        "words": 12,
+        "version": 1
+    },
+    {
+        "slug": "the-oak-and-the-reed",
+        "titleAr": "البلوطة والقصبة",
+        "titleEn": "The Oak and the Reed",
+        "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-oak-and-the-reed/images/s01.jpg",
+        "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-oak-and-the-reed/",
+        "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-oak-and-the-reed/manifest.txt",
+        "scenes": 10,
+        "words": 12,
+        "version": 1
+    },
+    {
+        "slug": "the-crow-and-the-pitcher",
+        "titleAr": "الغراب والإبريق",
+        "titleEn": "The Crow and the Pitcher",
+        "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-crow-and-the-pitcher/images/s01.jpg",
+        "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-crow-and-the-pitcher/",
+        "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-crow-and-the-pitcher/manifest.txt",
+        "scenes": 10,
+        "words": 12,
+        "version": 1
+    },
+    {
+        "slug": "the-fox-and-the-goat",
+        "titleAr": "الثعلب والعنزة",
+        "titleEn": "The Fox and the Goat",
+        "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-fox-and-the-goat/images/s01.jpg",
+        "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-fox-and-the-goat/",
+        "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-fox-and-the-goat/manifest.txt",
+        "scenes": 10,
+        "words": 12,
+        "version": 1
     }
   ]
 }

@@ -1,0 +1,259 @@
+{
+ "title": "The Crow and the Pitcher",
+ "title_ar": "الغراب والإبريق",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A thirsty crow found a pitcher standing in the dry grass."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "He looked inside. There was a little water at the bottom."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "His beak could not reach the water."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "He did not stop. He thought of a plan."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "He picked up a small stone."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "He dropped the stone into the pitcher."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "He dropped stone after stone."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "The water rose up to the top."
+  },
+  {
+   "id": "s09",
+   "img": "images/s09.jpg",
+   "say": "He drank the cool water."
+  },
+  {
+   "id": "s10",
+   "img": "images/s10.jpg",
+   "say": "The crow was happy. Small steps can do big things."
+  }
+ ],
+ "words": [
+  {
+   "w": "crow",
+   "ar": "غراب",
+   "target": "crow",
+   "base": "",
+   "target_ar": "غراب",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.44,
+    0.46,
+    0.64
+   ]
+  },
+  {
+   "w": "thirsty",
+   "ar": "عطشان",
+   "target": "thirsty",
+   "base": "",
+   "target_ar": "عطشان",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.53,
+    0.24,
+    0.3
+   ]
+  },
+  {
+   "w": "pitcher",
+   "ar": "إبريق",
+   "target": "pitcher",
+   "base": "",
+   "target_ar": "إبريق",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.71,
+    0.55,
+    0.72
+   ]
+  },
+  {
+   "w": "grass",
+   "ar": "عشب",
+   "target": "grass",
+   "base": "",
+   "target_ar": "عشب",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.85,
+    0.8,
+    0.35
+   ]
+  },
+  {
+   "w": "water",
+   "ar": "ماء",
+   "target": "water",
+   "base": "",
+   "target_ar": "ماء",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.56,
+    0.66,
+    0.26
+   ]
+  },
+  {
+   "w": "beak",
+   "ar": "منقار",
+   "target": "beak",
+   "base": "",
+   "target_ar": "منقار",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.55,
+    0.27,
+    0.36
+   ]
+  },
+  {
+   "w": "plan",
+   "ar": "خطة",
+   "target": "plan",
+   "base": "",
+   "target_ar": "خطة",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.36,
+    0.33,
+    0.26
+   ]
+  },
+  {
+   "w": "stone",
+   "ar": "حجر",
+   "target": "stone",
+   "base": "",
+   "target_ar": "حجر",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.46,
+    0.58,
+    0.4
+   ]
+  },
+  {
+   "w": "dropped (drop)",
+   "ar": "أسقط",
+   "target": "dropped",
+   "base": "drop",
+   "target_ar": "أسقط",
+   "from": [
+    "dropped"
+   ],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.33,
+    0.25,
+    0.22
+   ]
+  },
+  {
+   "w": "rose (rise)",
+   "ar": "صعد",
+   "target": "rose",
+   "base": "rise",
+   "target_ar": "صعد",
+   "from": [
+    "rose"
+   ],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.6,
+    0.3,
+    0.3
+   ]
+  },
+  {
+   "w": "drank (drink)",
+   "ar": "شرب",
+   "target": "drank",
+   "base": "drink",
+   "target_ar": "شرب",
+   "from": [
+    "drank"
+   ],
+   "img": "images/s09.jpg",
+   "crop": [
+    0.52,
+    0.33,
+    0.34
+   ]
+  },
+  {
+   "w": "happy",
+   "ar": "سعيد",
+   "target": "happy",
+   "base": "",
+   "target_ar": "سعيد",
+   "from": [],
+   "img": "images/s10.jpg",
+   "crop": [
+    0.46,
+    0.22,
+    0.3
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg",
+  "s09": "images/s09.jpg",
+  "s10": "images/s10.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3",
+  "s09": "audio/s09.mp3",
+  "s10": "audio/s10.mp3"
+ },
+ "retired": []
+}

@@ -1,0 +1,253 @@
+{
+ "title": "The Donkey and the Load of Salt",
+ "title_ar": "الحمار وحمل الملح",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A merchant walked to the market with his donkey."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "The donkey carried heavy bags of salt."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "They came to a river."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "The donkey slipped and fell in the water."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "The salt melted away."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "The load became light."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "The donkey was happy."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "Next day he carried bags of cotton."
+  },
+  {
+   "id": "s09",
+   "img": "images/s09.jpg",
+   "say": "He fell in the river again on purpose."
+  },
+  {
+   "id": "s10",
+   "img": "images/s10.jpg",
+   "say": "The cotton soaked up water and grew heavy. His trick did not work."
+  }
+ ],
+ "words": [
+  {
+   "w": "merchant",
+   "ar": "تاجر",
+   "target": "merchant",
+   "base": "",
+   "target_ar": "تاجر",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.68,
+    0.22,
+    0.28
+   ]
+  },
+  {
+   "w": "donkey",
+   "ar": "حمار",
+   "target": "donkey",
+   "base": "",
+   "target_ar": "حمار",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.36,
+    0.38,
+    0.3
+   ]
+  },
+  {
+   "w": "heavy",
+   "ar": "ثقيل",
+   "target": "heavy",
+   "base": "",
+   "target_ar": "ثقيل",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.5,
+    0.45,
+    0.34
+   ]
+  },
+  {
+   "w": "salt",
+   "ar": "ملح",
+   "target": "salt",
+   "base": "",
+   "target_ar": "ملح",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.48,
+    0.33,
+    0.34
+   ]
+  },
+  {
+   "w": "river",
+   "ar": "نهر",
+   "target": "river",
+   "base": "",
+   "target_ar": "نهر",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.5,
+    0.7,
+    0.34
+   ]
+  },
+  {
+   "w": "slipped (slip)",
+   "ar": "انزلق",
+   "target": "slipped",
+   "base": "slip",
+   "target_ar": "انزلق",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.45,
+    0.5,
+    0.32
+   ]
+  },
+  {
+   "w": "melted (melt)",
+   "ar": "ذاب",
+   "target": "melted",
+   "base": "melt",
+   "target_ar": "ذاب",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.55,
+    0.45,
+    0.3
+   ]
+  },
+  {
+   "w": "light",
+   "ar": "خفيف",
+   "target": "light",
+   "base": "",
+   "target_ar": "خفيف",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    0.34
+   ]
+  },
+  {
+   "w": "cotton",
+   "ar": "قطن",
+   "target": "cotton",
+   "base": "",
+   "target_ar": "قطن",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.22,
+    0.32,
+    0.28
+   ]
+  },
+  {
+   "w": "soaked (soak)",
+   "ar": "تشرب",
+   "target": "soaked",
+   "base": "soak",
+   "target_ar": "تشرب",
+   "from": [],
+   "img": "images/s10.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    0.34
+   ]
+  },
+  {
+   "w": "trick",
+   "ar": "حيلة",
+   "target": "trick",
+   "base": "",
+   "target_ar": "حيلة",
+   "from": [],
+   "img": "images/s10.jpg",
+   "crop": [
+    0.3,
+    0.45,
+    0.3
+   ]
+  },
+  {
+   "w": "purpose",
+   "ar": "قصد",
+   "target": "purpose",
+   "base": "",
+   "target_ar": "قصد",
+   "from": [],
+   "img": "images/s09.jpg",
+   "crop": [
+    0.72,
+    0.52,
+    0.34
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg",
+  "s09": "images/s09.jpg",
+  "s10": "images/s10.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3",
+  "s09": "audio/s09.mp3",
+  "s10": "audio/s10.mp3"
+ },
+ "retired": []
+}

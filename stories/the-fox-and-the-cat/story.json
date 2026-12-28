@@ -1,0 +1,255 @@
+{
+ "title": "The Fox and the Cat",
+ "title_ar": "الثعلب والقطة",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A fox met a cat in the forest."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "The fox boasted, I know a hundred tricks."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "The cat said, I know only one."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "The hunters came with their dogs."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "The cat climbed the tree at once."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "The fox tried trick after trick."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "None of them worked."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "The cat watched from the branch."
+  },
+  {
+   "id": "s09",
+   "img": "images/s09.jpg",
+   "say": "She said, One good trick is enough."
+  },
+  {
+   "id": "s10",
+   "img": "images/s10.jpg",
+   "say": "The fox ran away and hid."
+  }
+ ],
+ "words": [
+  {
+   "w": "cat",
+   "ar": "قطة",
+   "target": "cat",
+   "base": "",
+   "target_ar": "قطة",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.62,
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "w": "forest",
+   "ar": "غابة",
+   "target": "forest",
+   "base": "",
+   "target_ar": "غابة",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.5,
+    0.3,
+    0.34
+   ]
+  },
+  {
+   "w": "met (meet)",
+   "ar": "التقى",
+   "target": "met",
+   "base": "meet",
+   "target_ar": "التقى",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.48,
+    0.32,
+    0.38
+   ]
+  },
+  {
+   "w": "boasted (boast)",
+   "ar": "تباهى",
+   "target": "boasted",
+   "base": "boast",
+   "target_ar": "تباهى",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.48,
+    0.3,
+    0.32
+   ]
+  },
+  {
+   "w": "hundred",
+   "ar": "مئة",
+   "target": "hundred",
+   "base": "",
+   "target_ar": "مئة",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.55,
+    0.45,
+    0.3
+   ]
+  },
+  {
+   "w": "only",
+   "ar": "فقط",
+   "target": "only",
+   "base": "",
+   "target_ar": "فقط",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.58,
+    0.45,
+    0.34
+   ]
+  },
+  {
+   "w": "hunter",
+   "ar": "صياد",
+   "target": "hunter",
+   "base": "",
+   "target_ar": "صياد",
+   "from": [
+    "hunters"
+   ],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.66,
+    0.32,
+    0.3
+   ]
+  },
+  {
+   "w": "climbed (climb)",
+   "ar": "صعد",
+   "target": "climbed",
+   "base": "climb",
+   "target_ar": "صعد",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.5,
+    0.45,
+    0.34
+   ]
+  },
+  {
+   "w": "branch",
+   "ar": "غصن",
+   "target": "branch",
+   "base": "",
+   "target_ar": "غصن",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    0.34
+   ]
+  },
+  {
+   "w": "watched (watch)",
+   "ar": "راقب",
+   "target": "watched",
+   "base": "watch",
+   "target_ar": "راقب",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.36,
+    0.33,
+    0.32
+   ]
+  },
+  {
+   "w": "enough",
+   "ar": "يكفي",
+   "target": "enough",
+   "base": "",
+   "target_ar": "يكفي",
+   "from": [],
+   "img": "images/s09.jpg",
+   "crop": [
+    0.45,
+    0.45,
+    0.3
+   ]
+  },
+  {
+   "w": "hid (hide)",
+   "ar": "اختبأ",
+   "target": "hid",
+   "base": "hide",
+   "target_ar": "اختبأ",
+   "from": [],
+   "img": "images/s10.jpg",
+   "crop": [
+    0.55,
+    0.5,
+    0.34
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg",
+  "s09": "images/s09.jpg",
+  "s10": "images/s10.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3",
+  "s09": "audio/s09.mp3",
+  "s10": "audio/s10.mp3"
+ },
+ "retired": []
+}
