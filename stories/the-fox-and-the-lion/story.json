@@ -81,11 +81,11 @@
    "base": "",
    "target_ar": "تحرك",
    "from": [],
-   "img": "images/s03.jpg",
+   "img": "images/s01.jpg",
    "crop": [
+    0.19,
     0.3,
-    0.5,
-    0.4
+    0.26
    ]
   },
   {
@@ -142,20 +142,6 @@
     0.55,
     0.45,
     0.4
-   ]
-  },
-  {
-   "w": "every",
-   "ar": "كل",
-   "target": "every",
-   "base": "",
-   "target_ar": "كل",
-   "from": [],
-   "img": "images/s07.jpg",
-   "crop": [
-    0.35,
-    0.55,
-    0.35
    ]
   },
   {
