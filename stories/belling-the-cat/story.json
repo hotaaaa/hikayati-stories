@@ -75,10 +75,10 @@
    ]
   },
   {
-   "w": "met (meet)",
+   "w": "gathered (gather)",
    "ar": "اجتمع",
-   "target": "met",
-   "base": "meet",
+   "target": "gathered",
+   "base": "gather",
    "target_ar": "اجتمع",
    "from": [],
    "img": "images/s04.jpg",

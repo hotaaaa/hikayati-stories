@@ -62,10 +62,10 @@
   },
   {
    "w": "sheep",
-   "ar": "خروف",
+   "ar": "غنم",
    "target": "sheep",
    "base": "",
-   "target_ar": "خروف",
+   "target_ar": "غنم",
    "from": [],
    "img": "images/s04.jpg",
    "crop": [
@@ -176,10 +176,10 @@
   },
   {
    "w": "hide",
-   "ar": "يخفي",
+   "ar": "اختبأ",
    "target": "hide",
    "base": "",
-   "target_ar": "يخفي",
+   "target_ar": "اختبأ",
    "from": [],
    "img": "images/s08.jpg",
    "crop": [

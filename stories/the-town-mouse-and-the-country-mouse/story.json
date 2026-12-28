@@ -108,10 +108,10 @@
   },
   {
    "w": "cat",
-   "ar": "قط",
+   "ar": "قطة",
    "target": "cat",
    "base": "",
-   "target_ar": "قط",
+   "target_ar": "قطة",
    "from": [],
    "img": "images/s05.jpg",
    "crop": [

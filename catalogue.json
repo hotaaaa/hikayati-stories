@@ -10,7 +10,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/ugly-duckling/manifest.txt",
       "scenes": 12,
       "words": 25,
-      "version": 4
+      "version": 5
     },
     {
       "slug": "the-lion-and-the-mouse",
@@ -21,7 +21,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-lion-and-the-mouse/manifest.txt",
       "scenes": 12,
       "words": 25,
-      "version": 3
+      "version": 4
     },
     {
       "slug": "the-tortoise-and-the-hare",
@@ -54,7 +54,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-thirsty-crow/manifest.txt",
       "scenes": 6,
       "words": 8,
-      "version": 1
+      "version": 2
     },
     {
       "slug": "the-dog-and-his-shadow",
@@ -76,7 +76,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-two-goats/manifest.txt",
       "scenes": 6,
       "words": 8,
-      "version": 1
+      "version": 2
     },
     {
       "slug": "the-fox-and-the-crow",
@@ -131,7 +131,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-town-mouse-and-the-country-mouse/manifest.txt",
       "scenes": 6,
       "words": 8,
-      "version": 1
+      "version": 2
     },
     {
       "slug": "the-ant-and-the-grasshopper",
@@ -164,7 +164,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/belling-the-cat/manifest.txt",
       "scenes": 8,
       "words": 10,
-      "version": 1
+      "version": 2
     },
     {
       "slug": "the-peacock-and-the-crane",
@@ -219,7 +219,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-goose-that-laid-the-golden-eggs/manifest.txt",
       "scenes": 8,
       "words": 10,
-      "version": 1
+      "version": 2
     },
     {
       "slug": "the-wolf-in-sheeps-clothing",
@@ -230,7 +230,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-wolf-in-sheeps-clothing/manifest.txt",
       "scenes": 8,
       "words": 10,
-      "version": 1
+      "version": 2
     },
     {
       "slug": "the-bundle-of-sticks",
@@ -252,7 +252,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-milkmaid-and-her-pail/manifest.txt",
       "scenes": 10,
       "words": 12,
-      "version": 1
+      "version": 2
     },
     {
       "slug": "the-hares-and-the-frogs",
@@ -263,7 +263,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-hares-and-the-frogs/manifest.txt",
       "scenes": 10,
       "words": 12,
-      "version": 1
+      "version": 2
     },
     {
         "slug": "the-golden-axe",

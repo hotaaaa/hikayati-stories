@@ -132,10 +132,10 @@
   },
   {
    "w": "see",
-   "ar": "يرى",
+   "ar": "رأى",
    "target": "see",
    "base": "",
-   "target_ar": "يرى",
+   "target_ar": "رأى",
    "from": [
     "did not see"
    ],
@@ -339,19 +339,19 @@
    ]
   },
   {
-   "w": "roar",
-   "ar": "زئير",
-   "target": "roar",
+   "w": "friend",
+   "ar": "صديق",
+   "target": "friend",
    "base": "",
-   "target_ar": "زئير",
+   "target_ar": "صديق",
    "from": [
-    "heard the roar"
+    "friend"
    ],
-   "img": "images/s09.jpg",
+   "img": "images/s11.jpg",
    "crop": [
-    0.45,
-    0.62,
-    0.25
+    0.6,
+    0.55,
+    0.45
    ]
   },
   {
@@ -403,19 +403,19 @@
    ]
   },
   {
-   "w": "help",
-   "ar": "عون",
-   "target": "help",
+   "w": "teeth",
+   "ar": "أسنان",
+   "target": "teeth",
    "base": "",
-   "target_ar": "عون",
+   "target_ar": "أسنان",
    "from": [
-    "a big help"
+    "teeth"
    ],
-   "img": "images/s12.jpg",
+   "img": "images/s10.jpg",
    "crop": [
+    0.35,
     0.6,
-    0.5,
-    0.45
+    0.34
    ]
   },
   {

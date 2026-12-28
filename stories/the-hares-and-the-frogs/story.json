@@ -116,10 +116,10 @@
   },
   {
    "w": "ran (run)",
-   "ar": "جرى",
+   "ar": "ركض",
    "target": "ran",
    "base": "run",
-   "target_ar": "جرى",
+   "target_ar": "ركض",
    "from": [],
    "img": "images/s03.jpg",
    "crop": [

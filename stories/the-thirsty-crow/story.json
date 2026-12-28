@@ -80,10 +80,10 @@
   },
   {
    "w": "jar",
-   "ar": "جرّة",
+   "ar": "جرة",
    "target": "jar",
    "base": "",
-   "target_ar": "جرّة",
+   "target_ar": "جرة",
    "from": [],
    "img": "images/s02.jpg",
    "crop": [

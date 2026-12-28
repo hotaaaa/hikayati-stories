@@ -38,10 +38,10 @@
  "words": [
   {
    "w": "goat",
-   "ar": "عنز",
+   "ar": "عنزة",
    "target": "goat",
    "base": "",
-   "target_ar": "عنز",
+   "target_ar": "عنزة",
    "from": [],
    "img": "images/s01.jpg",
    "crop": [
@@ -136,10 +136,10 @@
   },
   {
    "w": "wait",
-   "ar": "ينتظر",
+   "ar": "انتظر",
    "target": "wait",
    "base": "",
-   "target_ar": "ينتظر",
+   "target_ar": "انتظر",
    "from": [],
    "img": "images/s06.jpg",
    "crop": [

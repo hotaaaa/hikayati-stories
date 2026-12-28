@@ -128,10 +128,10 @@
   },
   {
    "w": "sell",
-   "ar": "يبيع",
+   "ar": "باع",
    "target": "sell",
    "base": "",
-   "target_ar": "يبيع",
+   "target_ar": "باع",
    "from": [],
    "img": "images/s04.jpg",
    "crop": [

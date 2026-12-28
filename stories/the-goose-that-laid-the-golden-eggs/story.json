@@ -174,10 +174,10 @@
   },
   {
    "w": "shouted (shout)",
-   "ar": "صاح",
+   "ar": "صرخ",
    "target": "shouted",
    "base": "shout",
-   "target_ar": "صاح",
+   "target_ar": "صرخ",
    "from": [],
    "img": "images/s06.jpg",
    "crop": [

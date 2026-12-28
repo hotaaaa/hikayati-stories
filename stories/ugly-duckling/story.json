@@ -165,10 +165,10 @@
   },
   {
    "w": "open",
-   "ar": "ينفتح",
+   "ar": "فتح",
    "target": "open",
    "base": "",
-   "target_ar": "ينفتح",
+   "target_ar": "فتح",
    "from": [
     "did not open"
    ],
@@ -405,10 +405,10 @@
   },
   {
    "w": "fly",
-   "ar": "يطير",
+   "ar": "طار",
    "target": "fly",
    "base": "",
-   "target_ar": "يطير",
+   "target_ar": "طار",
    "from": [
     "fly with us"
    ],
