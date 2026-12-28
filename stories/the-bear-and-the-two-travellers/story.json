@@ -1,0 +1,351 @@
+{
+ "title": "The Bear and the Two Travellers",
+ "title_ar": "الصديقان والدبّ",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "Two friends walked along a narrow road through the forest, because they had a long way to go."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "One friend said, \"If an animal comes near us, I will stand beside you, so do not be afraid.\""
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "The other friend promised the same, but he kept looking up at the tall trees while they walked."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "Suddenly a big brown bear stepped out of the bushes, so both friends stood very still."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "One friend ran to a tree and climbed it quickly, because he wanted to be high above the bear."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "The other friend could not climb, so he dropped to the ground and lay still, holding his breath."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "The bear came close and pushed its nose against his ear, but the man did not move at all."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "The bear sniffed his neck and his hands, because it was sure that he was dead."
+  },
+  {
+   "id": "s09",
+   "img": "images/s09.jpg",
+   "say": "At last the bear turned away and walked into the trees, so the road was quiet again."
+  },
+  {
+   "id": "s10",
+   "img": "images/s10.jpg",
+   "say": "The friend climbed down and asked what the bear had whispered, while he brushed leaves off his coat."
+  },
+  {
+   "id": "s11",
+   "img": "images/s11.jpg",
+   "say": "The man sat up and said, \"It told me to choose a friend who stays, not one who runs.\""
+  },
+  {
+   "id": "s12",
+   "img": "images/s12.jpg",
+   "say": "They walked on toward the village in silence, because the long road had taught them something that day."
+  }
+ ],
+ "words": [
+  {
+   "w": "road",
+   "ar": "طريق",
+   "target": "road",
+   "base": "",
+   "target_ar": "طريق",
+   "from": [],
+   "img": "images/s09.jpg",
+   "crop": [
+    0.68,
+    0.78,
+    0.24
+   ]
+  },
+  {
+   "w": "forest",
+   "ar": "غابة",
+   "target": "forest",
+   "base": "",
+   "target_ar": "غابة",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.12,
+    0.45,
+    0.3
+   ]
+  },
+  {
+   "w": "walked (walk)",
+   "ar": "مشى",
+   "target": "walked",
+   "base": "walk",
+   "target_ar": "مشى",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.5,
+    0.8,
+    0.3
+   ]
+  },
+  {
+   "w": "looked (look)",
+   "ar": "نظر",
+   "target": "looked",
+   "base": "look",
+   "target_ar": "نظر",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.68,
+    0.3,
+    0.3
+   ]
+  },
+  {
+   "w": "bear",
+   "ar": "دبّ",
+   "target": "bear",
+   "base": "",
+   "target_ar": "دبّ",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.76,
+    0.42,
+    0.45
+   ]
+  },
+  {
+   "w": "bush",
+   "ar": "شجيرة",
+   "target": "bush",
+   "base": "",
+   "target_ar": "شجيرة",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.91,
+    0.3,
+    0.18
+   ]
+  },
+  {
+   "w": "stepped (step)",
+   "ar": "خطا",
+   "target": "stepped",
+   "base": "step",
+   "target_ar": "خطا",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.65,
+    0.62,
+    0.24
+   ]
+  },
+  {
+   "w": "tree",
+   "ar": "شجرة",
+   "target": "tree",
+   "base": "",
+   "target_ar": "شجرة",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.11,
+    0.35,
+    0.22
+   ]
+  },
+  {
+   "w": "climbed (climb)",
+   "ar": "صعد",
+   "target": "climbed",
+   "base": "climb",
+   "target_ar": "صعد",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.26,
+    0.28,
+    0.32
+   ]
+  },
+  {
+   "w": "lay (lie)",
+   "ar": "استلقى",
+   "target": "lay",
+   "base": "lie",
+   "target_ar": "استلقى",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.3,
+    0.72,
+    0.45
+   ]
+  },
+  {
+   "w": "ground",
+   "ar": "أرض",
+   "target": "ground",
+   "base": "",
+   "target_ar": "أرض",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.74,
+    0.84,
+    0.18
+   ]
+  },
+  {
+   "w": "ear",
+   "ar": "أذن",
+   "target": "ear",
+   "base": "",
+   "target_ar": "أذن",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.44,
+    0.6,
+    0.22
+   ]
+  },
+  {
+   "w": "sniffed (sniff)",
+   "ar": "شمّ",
+   "target": "sniffed",
+   "base": "sniff",
+   "target_ar": "شمّ",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.44,
+    0.45,
+    0.26
+   ]
+  },
+  {
+   "w": "hand",
+   "ar": "يد",
+   "target": "hand",
+   "base": "",
+   "target_ar": "يد",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.31,
+    0.78,
+    0.22
+   ]
+  },
+  {
+   "w": "whispered (whisper)",
+   "ar": "همس",
+   "target": "whispered",
+   "base": "whisper",
+   "target_ar": "همس",
+   "from": [],
+   "img": "images/s10.jpg",
+   "crop": [
+    0.52,
+    0.33,
+    0.22
+   ]
+  },
+  {
+   "w": "coat",
+   "ar": "معطف",
+   "target": "coat",
+   "base": "",
+   "target_ar": "معطف",
+   "from": [],
+   "img": "images/s10.jpg",
+   "crop": [
+    0.3,
+    0.55,
+    0.3
+   ]
+  },
+  {
+   "w": "sat (sit)",
+   "ar": "جلس",
+   "target": "sat",
+   "base": "sit",
+   "target_ar": "جلس",
+   "from": [],
+   "img": "images/s11.jpg",
+   "crop": [
+    0.62,
+    0.6,
+    0.4
+   ]
+  },
+  {
+   "w": "village",
+   "ar": "قرية",
+   "target": "village",
+   "base": "",
+   "target_ar": "قرية",
+   "from": [],
+   "img": "images/s12.jpg",
+   "crop": [
+    0.66,
+    0.35,
+    0.24
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg",
+  "s09": "images/s09.jpg",
+  "s10": "images/s10.jpg",
+  "s11": "images/s11.jpg",
+  "s12": "images/s12.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3",
+  "s09": "audio/s09.mp3",
+  "s10": "audio/s10.mp3",
+  "s11": "audio/s11.mp3",
+  "s12": "audio/s12.mp3"
+ },
+ "retired": []
+}

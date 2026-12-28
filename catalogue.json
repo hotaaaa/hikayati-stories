@@ -440,6 +440,17 @@
         "scenes": 12,
         "words": 20,
         "version": 1
+    },
+    {
+        "slug": "the-bear-and-the-two-travellers",
+        "titleAr": "الصديقان والدبّ",
+        "titleEn": "The Bear and the Two Travellers",
+        "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-bear-and-the-two-travellers/images/s01.jpg",
+        "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-bear-and-the-two-travellers/",
+        "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-bear-and-the-two-travellers/manifest.txt",
+        "scenes": 12,
+        "words": 18,
+        "version": 1
     }
   ]
 }
