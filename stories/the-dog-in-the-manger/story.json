@@ -151,20 +151,6 @@
    ]
   },
   {
-   "w": "hungry",
-   "ar": "جائع",
-   "target": "hungry",
-   "base": "",
-   "target_ar": "جائع",
-   "from": [],
-   "img": "images/s04.jpg",
-   "crop": [
-    0.55,
-    0.3,
-    0.35
-   ]
-  },
-  {
    "w": "smelled (smell)",
    "ar": "شمّ",
    "target": "smelled",
