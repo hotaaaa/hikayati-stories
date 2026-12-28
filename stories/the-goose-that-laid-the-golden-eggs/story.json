@@ -168,16 +168,16 @@
    "img": "images/s05.jpg",
    "crop": [
     0.33,
-    0.33,
-    0.26
+    0.42,
+    0.22
    ]
   },
   {
    "w": "shouted (shout)",
-   "ar": "صرخ",
+   "ar": "صاح",
    "target": "shouted",
    "base": "shout",
-   "target_ar": "صرخ",
+   "target_ar": "صاح",
    "from": [],
    "img": "images/s06.jpg",
    "crop": [
