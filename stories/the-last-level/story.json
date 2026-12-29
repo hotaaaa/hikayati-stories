@@ -1,0 +1,345 @@
+{
+ "title": "The Last Level",
+ "title_ar": "المرحلة الأخيرة",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "Sam sat on the rug in front of the screen with his hands on the buttons, because his team had one bridge left to build.\nMOTHER: The dinner is on the table, so come and eat it before it gets cold."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "SAM: I cannot pause this game, because my friend is waiting for me on the other side.\nMOTHER: I know it matters to you, but the clock says it is already past eight."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "MOTHER: I will sit beside you for a moment, so show me what you are building there.\nSAM: We are building a bridge across a river, because the whole team has to cross it."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "Sam moved his fingers over the buttons, and a long bridge grew across the screen.\nMOTHER: That is clever, but how long does one bridge take?"
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "SAM: Ten minutes if nobody makes a mistake, because we have practised this part all week.\nMOTHER: Ten minutes is fair, so I will watch and keep your dinner warm for you."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "Sam promised his friend that he would finish the bridge, and the mother watched every button he pressed.\nMOTHER: I see how carefully you plan it, so I understand why you do not want to stop."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "MOTHER: But tomorrow you have school, so we need a rule that suits us both.\nSAM: Then let me stay until the bridge is finished, and I will come without being called."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "The lamp beside the mother was the only light, and she waited for the bridge to reach the far bank.\nSAM: It is almost there, because the last piece is the longest one."
+  },
+  {
+   "id": "s09",
+   "img": "images/s09.jpg",
+   "say": "The bridge closed with a soft click, and the whole team ran across it cheering.\nSAM: We finished it, because nobody made a mistake this time."
+  },
+  {
+   "id": "s10",
+   "img": "images/s10.jpg",
+   "say": "Sam put the buttons down and tried to explain the longest piece, while his mother watched from the stool.\nMOTHER: You tried three times, so of course the bridge held."
+  },
+  {
+   "id": "s11",
+   "img": "images/s11.jpg",
+   "say": "At the table Sam ate quickly, and he put his cup down beside his plate to explain how the team crossed.\nMOTHER: I listened to all of it, so now I want to try that game myself."
+  },
+  {
+   "id": "s12",
+   "img": "images/s12.jpg",
+   "say": "Sam pulled a chair beside his mother, and he laughed when she held the buttons the wrong way round.\nSAM: Same time tomorrow, and I will teach you the bridge, because you will need it."
+  }
+ ],
+ "words": [
+  {
+   "w": "screen",
+   "ar": "شاشة",
+   "target": "screen",
+   "base": "",
+   "target_ar": "شاشة",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.7,
+    0.36,
+    0.36
+   ]
+  },
+  {
+   "w": "rug",
+   "ar": "سجادة",
+   "target": "rug",
+   "base": "",
+   "target_ar": "سجادة",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.52,
+    0.866,
+    0.15
+   ]
+  },
+  {
+   "w": "clock",
+   "ar": "ساعة",
+   "target": "clock",
+   "base": "",
+   "target_ar": "ساعة",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.7,
+    0.2,
+    0.22
+   ]
+  },
+  {
+   "w": "bridge",
+   "ar": "جسر",
+   "target": "bridge",
+   "base": "",
+   "target_ar": "جسر",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.8,
+    0.3,
+    0.24
+   ]
+  },
+  {
+   "w": "buttons",
+   "ar": "أزرار",
+   "target": "buttons",
+   "base": "button",
+   "target_ar": "أزرار",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.35,
+    0.72,
+    0.3
+   ]
+  },
+  {
+   "w": "lamp",
+   "ar": "مصباح",
+   "target": "lamp",
+   "base": "",
+   "target_ar": "مصباح",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.18,
+    0.4,
+    0.35
+   ]
+  },
+  {
+   "w": "sat (sit)",
+   "ar": "جلس",
+   "target": "sat",
+   "base": "sit",
+   "target_ar": "جلس",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.38,
+    0.68,
+    0.26
+   ]
+  },
+  {
+   "w": "watched (watch)",
+   "ar": "شاهد",
+   "target": "watched",
+   "base": "watch",
+   "target_ar": "شاهد",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.3,
+    0.22,
+    0.22
+   ]
+  },
+  {
+   "w": "finished (finish)",
+   "ar": "أنهى",
+   "target": "finished",
+   "base": "finish",
+   "target_ar": "أنهى",
+   "from": [],
+   "img": "images/s09.jpg",
+   "crop": [
+    0.62,
+    0.36,
+    0.35
+   ]
+  },
+  {
+   "w": "table",
+   "ar": "طاولة",
+   "target": "table",
+   "base": "",
+   "target_ar": "طاولة",
+   "from": [],
+   "img": "images/s11.jpg",
+   "crop": [
+    0.45,
+    0.64,
+    0.4
+   ]
+  },
+  {
+   "w": "cup",
+   "ar": "كوب",
+   "target": "cup",
+   "base": "",
+   "target_ar": "كوب",
+   "from": [],
+   "img": "images/s11.jpg",
+   "crop": [
+    0.9,
+    0.8,
+    0.16
+   ]
+  },
+  {
+   "w": "explain",
+   "ar": "يشرح",
+   "target": "explain",
+   "base": "",
+   "target_ar": "يشرح",
+   "from": [],
+   "img": "images/s10.jpg",
+   "crop": [
+    0.3,
+    0.48,
+    0.26
+   ]
+  },
+  {
+   "w": "chair",
+   "ar": "كرسي",
+   "target": "chair",
+   "base": "",
+   "target_ar": "كرسي",
+   "from": [],
+   "img": "images/s12.jpg",
+   "crop": [
+    0.25,
+    0.65,
+    0.3
+   ]
+  },
+  {
+   "w": "laughed (laugh)",
+   "ar": "ضحك",
+   "target": "laughed",
+   "base": "laugh",
+   "target_ar": "ضحك",
+   "from": [],
+   "img": "images/s12.jpg",
+   "crop": [
+    0.45,
+    0.35,
+    0.3
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg",
+  "s09": "images/s09.jpg",
+  "s10": "images/s10.jpg",
+  "s11": "images/s11.jpg",
+  "s12": "images/s12.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3",
+  "s09": "audio/s09.mp3",
+  "s10": "audio/s10.mp3",
+  "s11": "audio/s11.mp3",
+  "s12": "audio/s12.mp3"
+ },
+ "retired": [],
+ "questions": [
+  {
+   "q": "Sam was building a bridge in his game.",
+   "a": "T",
+   "why": "كان سام يبني جسرًا في لعبته.",
+   "alt": "He and his team were building it."
+  },
+  {
+   "q": "Sam could pause the game whenever he wanted.",
+   "a": "F",
+   "why": "قال إنه لا يستطيع أن يوقفها لأن صديقه ينتظره.",
+   "alt": "He could not pause it."
+  },
+  {
+   "q": "Mother kept Sam's dinner warm while she watched him play.",
+   "a": "T",
+   "why": "قالت إنها ستحفظ له الطبق ساخنًا، ثم انتظرت معه.",
+   "alt": "She kept the plate warm."
+  },
+  {
+   "q": "Sam promised his friend that he would finish the bridge.",
+   "a": "T",
+   "why": "وعد سام صديقه بأنه سينهي الجسر.",
+   "alt": "He gave his friend his word."
+  },
+  {
+   "q": "Sam finished the bridge on his first try.",
+   "a": "F",
+   "why": "قالت له أمه إنه حاول ثلاث مرات قبل أن يصمد الجسر.",
+   "alt": "He tried three times."
+  },
+  {
+   "q": "Mother was angry about the game.",
+   "a": "F",
+   "why": "جلست وشاهدت وقالت إنها تفهم، ثم أرادت أن تجرّب اللعبة.",
+   "alt": "She watched and understood."
+  },
+  {
+   "q": "At dinner Sam told his mother about the bridge.",
+   "a": "T",
+   "why": "شرح لها كيف عبر الفريق النهر.",
+   "alt": "He explained it at the table."
+  },
+  {
+   "q": "Mother held the buttons the right way when she tried the game.",
+   "a": "F",
+   "why": "أمسكتها بالمقلوب فضحك سام.",
+   "alt": "She held them the wrong way round."
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+[
+ {
+  "q": "Sam was building a bridge in his game.",
+  "a": "T",
+  "why": "كان سام يبني جسرًا في لعبته.",
+  "alt": "He and his team were building it."
+ },
+ {
+  "q": "Sam could pause the game whenever he wanted.",
+  "a": "F",
+  "why": "قال إنه لا يستطيع أن يوقفها لأن صديقه ينتظره.",
+  "alt": "He could not pause it."
+ },
+ {
+  "q": "Mother kept Sam's dinner warm while she watched him play.",
+  "a": "T",
+  "why": "قالت إنها ستحفظ له الطبق ساخنًا، ثم انتظرت معه.",
+  "alt": "She kept the plate warm."
+ },
+ {
+  "q": "Sam promised his friend that he would finish the bridge.",
+  "a": "T",
+  "why": "وعد سام صديقه بأنه سينهي الجسر.",
+  "alt": "He gave his friend his word."
+ },
+ {
+  "q": "Sam finished the bridge on his first try.",
+  "a": "F",
+  "why": "قالت له أمه إنه حاول ثلاث مرات قبل أن يصمد الجسر.",
+  "alt": "He tried three times."
+ },
+ {
+  "q": "Mother was angry about the game.",
+  "a": "F",
+  "why": "جلست وشاهدت وقالت إنها تفهم، ثم أرادت أن تجرّب اللعبة.",
+  "alt": "She watched and understood."
+ },
+ {
+  "q": "At dinner Sam told his mother about the bridge.",
+  "a": "T",
+  "why": "شرح لها كيف عبر الفريق النهر.",
+  "alt": "He explained it at the table."
+ },
+ {
+  "q": "Mother held the buttons the right way when she tried the game.",
+  "a": "F",
+  "why": "أمسكتها بالمقلوب فضحك سام.",
+  "alt": "She held them the wrong way round."
+ }
+]
