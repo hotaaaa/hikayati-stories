@@ -484,6 +484,17 @@
       "scenes": 12,
       "words": 18,
       "version": 1
+    },
+    {
+      "slug": "five-more-minutes",
+      "titleAr": "خمس دقائق أخرى",
+      "titleEn": "Five More Minutes",
+      "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/five-more-minutes/images/s01.jpg",
+      "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/five-more-minutes/",
+      "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/five-more-minutes/manifest.txt",
+      "scenes": 12,
+      "words": 18,
+      "version": 1
     }
   ]
 }

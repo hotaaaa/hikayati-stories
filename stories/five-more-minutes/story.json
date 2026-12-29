@@ -1,0 +1,401 @@
+{
+ "title": "Five More Minutes",
+ "title_ar": "خمس دقائق أخرى",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "Sam kicked his ball against the wall beside the door.\nSAM: I can hit the same crack every time, because I practise every day.\nMOTHER: You have been out since noon, so come inside and eat something."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "SAM: Five more minutes, because the other boys are still playing.\nMOTHER: The food is on the table, and it will get cold while you argue."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "The ball rolled into the street, so Sam ran after it.\nMOTHER: Stop right there, because a car can come round that corner.\nSAM: I saw nothing coming, so I was quick."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "MOTHER: You frightened me, so give me the ball for a moment.\nSAM: But I am the best player in the street, and the others wait for me."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "Mother sat down on the step with the ball in her hands.\nMOTHER: When I was your age I played here too, so I know how it feels.\nSAM: Then why do you always call me in, while everyone else stays out?"
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "Sam leaned on the wall with his arms folded.\nMOTHER: Your dinner is on the table, and it will get cold while you argue.\nSAM: I hear you, but I pretend that I do not, so I can finish the game."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "Mother laughed and bounced the ball once on the step.\nMOTHER: Let us make a deal, so nobody has to shout.\nSAM: What kind of deal, because I do not want to stop playing?"
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "Mother pointed at the sun above the roof.\nMOTHER: Play until the sun touches the roof, then come in without being called.\nSAM: And if I come the first time, will you play with me after dinner?"
+  },
+  {
+   "id": "s09",
+   "img": "images/s09.jpg",
+   "say": "MOTHER: I will, because I still remember how to kick a ball.\nSAM: Then I will be quick, so we have time before it gets dark."
+  },
+  {
+   "id": "s10",
+   "img": "images/s10.jpg",
+   "say": "Sam played until the sun touched the roof, then he picked up his ball.\nSAM: I am coming in now, because I gave my word.\nMOTHER: And I have kept mine, so the plates are already out."
+  },
+  {
+   "id": "s11",
+   "img": "images/s11.jpg",
+   "say": "After dinner they stood in the street together, and Mother kicked the ball.\nMOTHER: It is harder than I remembered, but my aim is still good.\nSAM: You are better than the boys, so I want you on my team."
+  },
+  {
+   "id": "s12",
+   "img": "images/s12.jpg",
+   "say": "The street was quiet, and the light above them came on.\nMOTHER: Same time tomorrow, but you come when the sun touches the roof.\nSAM: Deal, because a promise is cheaper than a shout."
+  }
+ ],
+ "words": [
+  {
+   "w": "ball",
+   "ar": "كرة",
+   "target": "ball",
+   "base": "",
+   "target_ar": "كرة",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.7,
+    0.27,
+    0.22
+   ]
+  },
+  {
+   "w": "wall",
+   "ar": "حائط",
+   "target": "wall",
+   "base": "",
+   "target_ar": "حائط",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.85,
+    0.6,
+    0.3
+   ]
+  },
+  {
+   "w": "door",
+   "ar": "باب",
+   "target": "door",
+   "base": "",
+   "target_ar": "باب",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.5,
+    0.3,
+    0.26
+   ]
+  },
+  {
+   "w": "street",
+   "ar": "شارع",
+   "target": "street",
+   "base": "",
+   "target_ar": "شارع",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.5,
+    0.58,
+    0.45
+   ]
+  },
+  {
+   "w": "rolled (roll)",
+   "ar": "تدحرج",
+   "target": "rolled",
+   "base": "roll",
+   "target_ar": "تدحرج",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.78,
+    0.72,
+    0.22
+   ]
+  },
+  {
+   "w": "ran (run)",
+   "ar": "ركض",
+   "target": "ran",
+   "base": "run",
+   "target_ar": "ركض",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.55,
+    0.45,
+    0.35
+   ]
+  },
+  {
+   "w": "light",
+   "ar": "ضوء",
+   "target": "light",
+   "base": "",
+   "target_ar": "ضوء",
+   "from": [],
+   "img": "images/s12.jpg",
+   "crop": [
+    0.64,
+    0.2,
+    0.22
+   ]
+  },
+  {
+   "w": "frightened (frighten)",
+   "ar": "أخاف",
+   "target": "frightened",
+   "base": "frighten",
+   "target_ar": "أخاف",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.25,
+    0.35,
+    0.32
+   ]
+  },
+  {
+   "w": "step",
+   "ar": "درجة",
+   "target": "step",
+   "base": "",
+   "target_ar": "درجة",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.73,
+    0.73,
+    0.3
+   ]
+  },
+  {
+   "w": "sat (sit)",
+   "ar": "جلس",
+   "target": "sat",
+   "base": "sit",
+   "target_ar": "جلس",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.62,
+    0.45,
+    0.35
+   ]
+  },
+  {
+   "w": "dinner",
+   "ar": "عشاء",
+   "target": "dinner",
+   "base": "",
+   "target_ar": "عشاء",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.3,
+    0.4,
+    0.3
+   ]
+  },
+  {
+   "w": "arms",
+   "ar": "ذراعان",
+   "target": "arms",
+   "base": "",
+   "target_ar": "ذراعان",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.84,
+    0.5,
+    0.26
+   ]
+  },
+  {
+   "w": "laughed (laugh)",
+   "ar": "ضحك",
+   "target": "laughed",
+   "base": "laugh",
+   "target_ar": "ضحك",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.62,
+    0.3,
+    0.3
+   ]
+  },
+  {
+   "w": "bounced (bounce)",
+   "ar": "ارتدّ",
+   "target": "bounced",
+   "base": "bounce",
+   "target_ar": "ارتدّ",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.665,
+    0.5,
+    0.22
+   ]
+  },
+  {
+   "w": "sun",
+   "ar": "شمس",
+   "target": "sun",
+   "base": "",
+   "target_ar": "شمس",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.72,
+    0.18,
+    0.2
+   ]
+  },
+  {
+   "w": "pointed (point)",
+   "ar": "أشار",
+   "target": "pointed",
+   "base": "point",
+   "target_ar": "أشار",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.45,
+    0.3,
+    0.3
+   ]
+  },
+  {
+   "w": "touched (touch)",
+   "ar": "لمس",
+   "target": "touched",
+   "base": "touch",
+   "target_ar": "لمس",
+   "from": [],
+   "img": "images/s10.jpg",
+   "crop": [
+    0.45,
+    0.72,
+    0.28
+   ]
+  },
+  {
+   "w": "kicked (kick)",
+   "ar": "ركل",
+   "target": "kicked",
+   "base": "kick",
+   "target_ar": "ركل",
+   "from": [],
+   "img": "images/s11.jpg",
+   "crop": [
+    0.42,
+    0.55,
+    0.35
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg",
+  "s09": "images/s09.jpg",
+  "s10": "images/s10.jpg",
+  "s11": "images/s11.jpg",
+  "s12": "images/s12.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3",
+  "s09": "audio/s09.mp3",
+  "s10": "audio/s10.mp3",
+  "s11": "audio/s11.mp3",
+  "s12": "audio/s12.mp3"
+ },
+ "retired": [],
+ "questions": [
+  {
+   "q": "Sam was playing inside the house.",
+   "a": "F",
+   "why": "كان يلعب في الشارع أمام البيت.",
+   "alt": "He was playing in the street."
+  },
+  {
+   "q": "Mother said a car could come round the corner.",
+   "a": "T",
+   "why": "قالت: سيارة قد تأتي من ذلك المنعطف.",
+   "alt": "She warned him about the corner."
+  },
+  {
+   "q": "Sam told his mother that he pretended not to hear her.",
+   "a": "T",
+   "why": "قال إنه يسمعها لكنه يتظاهر بأنه لا يسمع.",
+   "alt": "He admitted it."
+  },
+  {
+   "q": "Mother took the ball and kept it for ever.",
+   "a": "F",
+   "why": "أخذتها لحظة ثم أعادتها بعد الاتفاق.",
+   "alt": "She gave it back."
+  },
+  {
+   "q": "They agreed that Sam would come in when the sun touched the roof.",
+   "a": "T",
+   "why": "هذا كان الاتفاق، وقد دخل في ذلك الوقت.",
+   "alt": "That was the deal."
+  },
+  {
+   "q": "Sam came in only after his mother shouted at him.",
+   "a": "F",
+   "why": "دخل من أول مرة، قبل أن تنادي عليه.",
+   "alt": "He came the first time."
+  },
+  {
+   "q": "After dinner Mother played with Sam in the street.",
+   "a": "T",
+   "why": "وقفت معه وضربت الكرة.",
+   "alt": "She played with him."
+  },
+  {
+   "q": "Sam said his mother was better than the boys.",
+   "a": "T",
+   "why": "قال: أنت أفضل من الأولاد.",
+   "alt": "He said she was better."
+  }
+ ]
+}
