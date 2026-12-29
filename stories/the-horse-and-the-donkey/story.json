@@ -1,0 +1,401 @@
+{
+ "title": "The Horse and the Donkey",
+ "title_ar": "الحصان والحمار",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A farmer loaded heavy sacks of grain on his donkey, because he was going to the market that day."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "He rode his tall horse beside it, since the horse carried only the light saddle and the man."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "The donkey walked on the stony road until it stumbled, so it asked the horse to take one sack for a while."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "The horse refused and said the sacks were not his work, because he was a riding horse."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "The donkey walked on until its legs shook, then it fell down in the dust of the road."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "The farmer was afraid for his grain, so he moved every sack onto the horse's back."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "The horse felt the weight on its back and understood at once, because the donkey's work was heavy."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "It looked at the donkey standing up again with nothing to carry, and it felt ashamed."
+  },
+  {
+   "id": "s09",
+   "img": "images/s09.jpg",
+   "say": "At the market the farmer sold the grain, then he bought a light load for the donkey."
+  },
+  {
+   "id": "s10",
+   "img": "images/s10.jpg",
+   "say": "On the way home the horse walked beside the donkey and offered to share the load."
+  },
+  {
+   "id": "s11",
+   "img": "images/s11.jpg",
+   "say": "The donkey said it would carry its own, but it was glad to have a friend beside it."
+  },
+  {
+   "id": "s12",
+   "img": "images/s12.jpg",
+   "say": "From that day the two walked together, because a load is lighter when a friend shares the road."
+  }
+ ],
+ "words": [
+  {
+   "w": "farmer",
+   "ar": "فلّاح",
+   "target": "farmer",
+   "base": "",
+   "target_ar": "فلّاح",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.24,
+    0.38,
+    0.34
+   ]
+  },
+  {
+   "w": "donkey",
+   "ar": "حمار",
+   "target": "donkey",
+   "base": "",
+   "target_ar": "حمار",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.6,
+    0.55,
+    0.34
+   ]
+  },
+  {
+   "w": "sacks",
+   "ar": "أكياس",
+   "target": "sack",
+   "base": "",
+   "target_ar": "أكياس",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.5,
+    0.24,
+    0.26
+   ]
+  },
+  {
+   "w": "walked (walk)",
+   "ar": "مشى",
+   "target": "walked",
+   "base": "walk",
+   "target_ar": "مشى",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.35,
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "w": "loaded (load)",
+   "ar": "حمّل",
+   "target": "loaded",
+   "base": "load",
+   "target_ar": "حمّل",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.55,
+    0.42,
+    0.4
+   ]
+  },
+  {
+   "w": "horse",
+   "ar": "حصان",
+   "target": "horse",
+   "base": "",
+   "target_ar": "حصان",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.62,
+    0.45,
+    0.34
+   ]
+  },
+  {
+   "w": "saddle",
+   "ar": "سرج",
+   "target": "saddle",
+   "base": "",
+   "target_ar": "سرج",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.6,
+    0.42,
+    0.2
+   ]
+  },
+  {
+   "w": "rode (ride)",
+   "ar": "ركب",
+   "target": "rode",
+   "base": "ride",
+   "target_ar": "ركب",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.55,
+    0.45,
+    0.45
+   ]
+  },
+  {
+   "w": "road",
+   "ar": "طريق",
+   "target": "road",
+   "base": "",
+   "target_ar": "طريق",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.78,
+    0.78,
+    0.24
+   ]
+  },
+  {
+   "w": "stumbled (stumble)",
+   "ar": "تعثّر",
+   "target": "stumbled",
+   "base": "stumble",
+   "target_ar": "تعثّر",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.3,
+    0.68,
+    0.3
+   ]
+  },
+  {
+   "w": "refused (refuse)",
+   "ar": "رفض",
+   "target": "refused",
+   "base": "refuse",
+   "target_ar": "رفض",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.55,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "w": "dust",
+   "ar": "تراب",
+   "target": "dust",
+   "base": "",
+   "target_ar": "تراب",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.72,
+    0.73,
+    0.26
+   ]
+  },
+  {
+   "w": "fell (fall)",
+   "ar": "سقط",
+   "target": "fell",
+   "base": "fall",
+   "target_ar": "سقط",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.45,
+    0.55,
+    0.42
+   ]
+  },
+  {
+   "w": "moved (move)",
+   "ar": "نقل",
+   "target": "moved",
+   "base": "move",
+   "target_ar": "نقل",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.62,
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "w": "weight",
+   "ar": "ثقل",
+   "target": "weight",
+   "base": "",
+   "target_ar": "ثقل",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.42,
+    0.4,
+    0.4
+   ]
+  },
+  {
+   "w": "market",
+   "ar": "سوق",
+   "target": "market",
+   "base": "",
+   "target_ar": "سوق",
+   "from": [],
+   "img": "images/s09.jpg",
+   "crop": [
+    0.55,
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "w": "sold (sell)",
+   "ar": "باع",
+   "target": "sold",
+   "base": "sell",
+   "target_ar": "باع",
+   "from": [],
+   "img": "images/s09.jpg",
+   "crop": [
+    0.52,
+    0.42,
+    0.34
+   ]
+  },
+  {
+   "w": "share",
+   "ar": "تشارك",
+   "target": "share",
+   "base": "",
+   "target_ar": "تشارك",
+   "from": [],
+   "img": "images/s10.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    0.55
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg",
+  "s09": "images/s09.jpg",
+  "s10": "images/s10.jpg",
+  "s11": "images/s11.jpg",
+  "s12": "images/s12.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3",
+  "s09": "audio/s09.mp3",
+  "s10": "audio/s10.mp3",
+  "s11": "audio/s11.mp3",
+  "s12": "audio/s12.mp3"
+ },
+ "retired": [],
+ "questions": [
+  {
+   "q": "The farmer loaded the heavy sacks onto his horse.",
+   "a": "F",
+   "why": "حمّلها على الحمار، لا على الحصان.",
+   "alt": "They went on the donkey."
+  },
+  {
+   "q": "At first the horse carried only the light saddle and the farmer.",
+   "a": "T",
+   "why": "لم يحمل الحصان إلا السرج الخفيف والرجل.",
+   "alt": "That was all the horse carried at first."
+  },
+  {
+   "q": "The horse agreed at once to carry one of the sacks.",
+   "a": "F",
+   "why": "رفض، وقال إنّ الأكياس ليست عمله.",
+   "alt": "The horse refused."
+  },
+  {
+   "q": "The donkey fell down in the dust after its legs shook.",
+   "a": "T",
+   "why": "سقط في التراب بعد أن ارتجفت ساقاه.",
+   "alt": "It walked until it could not stand."
+  },
+  {
+   "q": "After the donkey fell, the farmer moved every sack onto the horse.",
+   "a": "T",
+   "why": "نقل كل كيس إلى ظهر الحصان حين سقط الحمار.",
+   "alt": "That is what the farmer did."
+  },
+  {
+   "q": "The horse felt nothing when the sacks were put on its back.",
+   "a": "F",
+   "why": "شعر بالثقل وفهم في الحال، ثم خجل.",
+   "alt": "It felt the weight at once."
+  },
+  {
+   "q": "At the market the farmer sold the grain and bought a light load for the donkey.",
+   "a": "T",
+   "why": "باع الحبّ واشترى حِملاً خفيفاً للحمار.",
+   "alt": "That is what he did at the market."
+  },
+  {
+   "q": "On the way home the horse offered to share the load with the donkey.",
+   "a": "T",
+   "why": "عرض أن يتشاركا الحمل في طريق العودة.",
+   "alt": "The horse offered to help."
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+[
+ {
+  "q": "The farmer loaded the heavy sacks onto his horse.",
+  "a": "F",
+  "why": "حمّلها على الحمار، لا على الحصان.",
+  "alt": "They went on the donkey."
+ },
+ {
+  "q": "At first the horse carried only the light saddle and the farmer.",
+  "a": "T",
+  "why": "لم يحمل الحصان إلا السرج الخفيف والرجل.",
+  "alt": "That was all the horse carried at first."
+ },
+ {
+  "q": "The horse agreed at once to carry one of the sacks.",
+  "a": "F",
+  "why": "رفض، وقال إنّ الأكياس ليست عمله.",
+  "alt": "The horse refused."
+ },
+ {
+  "q": "The donkey fell down in the dust after its legs shook.",
+  "a": "T",
+  "why": "سقط في التراب بعد أن ارتجفت ساقاه.",
+  "alt": "It walked until it could not stand."
+ },
+ {
+  "q": "After the donkey fell, the farmer moved every sack onto the horse.",
+  "a": "T",
+  "why": "نقل كل كيس إلى ظهر الحصان حين سقط الحمار.",
+  "alt": "That is what the farmer did."
+ },
+ {
+  "q": "The horse felt nothing when the sacks were put on its back.",
+  "a": "F",
+  "why": "شعر بالثقل وفهم في الحال، ثم خجل.",
+  "alt": "It felt the weight at once."
+ },
+ {
+  "q": "At the market the farmer sold the grain and bought a light load for the donkey.",
+  "a": "T",
+  "why": "باع الحبّ واشترى حِملاً خفيفاً للحمار.",
+  "alt": "That is what he did at the market."
+ },
+ {
+  "q": "On the way home the horse offered to share the load with the donkey.",
+  "a": "T",
+  "why": "عرض أن يتشاركا الحمل في طريق العودة.",
+  "alt": "The horse offered to help."
+ }
+]

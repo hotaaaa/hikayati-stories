@@ -473,6 +473,17 @@
       "scenes": 12,
       "words": 18,
       "version": 1
+    },
+    {
+      "slug": "the-horse-and-the-donkey",
+      "titleAr": "الحصان والحمار",
+      "titleEn": "The Horse and the Donkey",
+      "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-horse-and-the-donkey/images/s01.jpg",
+      "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-horse-and-the-donkey/",
+      "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-horse-and-the-donkey/manifest.txt",
+      "scenes": 12,
+      "words": 18,
+      "version": 1
     }
   ]
 }
