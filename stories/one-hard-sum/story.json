@@ -1,0 +1,331 @@
+{
+ "title": "One Hard Sum",
+ "title_ar": "مسألة صعبة واحدة",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "Sam sat at the kitchen table with the pencil in his hand, because one sum in his notebook would not come out right.\nMOTHER: You have been on that page since school ended, so tell me where you are stuck."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "SAM: I have tried it five times, and every time I get a different answer.\nMOTHER: Then show me the page, because I want to see how you are working it."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "Sam rubbed his eye with the back of his hand, and he yawned so widely that the pencil slipped.\nMOTHER: You are tired, and tired eyes make the same mistake twice."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "MOTHER: Stand up and walk to the window with me, because the air will wake your head.\nSAM: But if I leave the table now, I will lose the answer completely."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "They stood at the window and looked at the street, and the mother poured water into a cup for him.\nMOTHER: Drink this slowly, and then we will go back to the same page."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "Sam drank the water and put the cup down beside the plate of apples, and he took a deep breath.\nSAM: My head feels lighter now, because I stopped staring at the same line."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "Sam pulled his chair back to the table and wrote the sum again, and this time he counted on his fingers.\nMOTHER: Take it slowly, because the answer will not run away from you."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "The pencil moved quickly, and Sam smiled before he had even finished the last line.\nSAM: It works, because I was adding the same number twice."
+  },
+  {
+   "id": "s09",
+   "img": "images/s09.jpg",
+   "say": "MOTHER: You found it yourself, so you will remember it tomorrow.\nSAM: Then I want to do the next one before dinner, because it looks easy now."
+  },
+  {
+   "id": "s10",
+   "img": "images/s10.jpg",
+   "say": "Sam finished the whole page and closed the notebook, and he laughed at how small the sum looked.\nMOTHER: I did not solve it for you, so the credit is yours alone."
+  },
+  {
+   "id": "s11",
+   "img": "images/s11.jpg",
+   "say": "At dinner Sam explained the trick to his mother with his fork in the air, and she listened carefully.\nMOTHER: Teach it to me again tomorrow, because I never learned that one."
+  },
+  {
+   "id": "s12",
+   "img": "images/s12.jpg",
+   "say": "The clock above the door showed eight, and Sam put the pencil away in its box.\nSAM: Same time tomorrow, and I will be quicker, because now I know how to start."
+  }
+ ],
+ "words": [
+  {
+   "w": "notebook",
+   "ar": "دفتر",
+   "target": "notebook",
+   "base": "",
+   "target_ar": "دفتر",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.35,
+    0.7,
+    0.24
+   ]
+  },
+  {
+   "w": "clock",
+   "ar": "ساعة",
+   "target": "clock",
+   "base": "",
+   "target_ar": "ساعة",
+   "from": [],
+   "img": "images/s12.jpg",
+   "crop": [
+    0.78,
+    0.22,
+    0.16
+   ]
+  },
+  {
+   "w": "window",
+   "ar": "نافذة",
+   "target": "window",
+   "base": "",
+   "target_ar": "نافذة",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.75,
+    0.45,
+    0.24
+   ]
+  },
+  {
+   "w": "door",
+   "ar": "باب",
+   "target": "door",
+   "base": "",
+   "target_ar": "باب",
+   "from": [],
+   "img": "images/s12.jpg",
+   "crop": [
+    0.79,
+    0.4,
+    0.16
+   ]
+  },
+  {
+   "w": "chair",
+   "ar": "كرسي",
+   "target": "chair",
+   "base": "",
+   "target_ar": "كرسي",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.13,
+    0.62,
+    0.2
+   ]
+  },
+  {
+   "w": "cup",
+   "ar": "كوب",
+   "target": "cup",
+   "base": "",
+   "target_ar": "كوب",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.44,
+    0.68,
+    0.13
+   ]
+  },
+  {
+   "w": "apples",
+   "ar": "تفاح",
+   "target": "apples",
+   "base": "apple",
+   "target_ar": "تفاح",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.62,
+    0.62,
+    0.22
+   ]
+  },
+  {
+   "w": "yawned (yawn)",
+   "ar": "تثاءب",
+   "target": "yawned",
+   "base": "yawn",
+   "target_ar": "تثاءب",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.55,
+    0.28,
+    0.22
+   ]
+  },
+  {
+   "w": "stood (stand)",
+   "ar": "وقف",
+   "target": "stood",
+   "base": "stand",
+   "target_ar": "وقف",
+   "from": [],
+   "img": "images/s05.jpg",
+   "crop": [
+    0.5,
+    0.36,
+    0.28
+   ]
+  },
+  {
+   "w": "drank (drink)",
+   "ar": "شرب",
+   "target": "drank",
+   "base": "drink",
+   "target_ar": "شرب",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.35,
+    0.4,
+    0.26
+   ]
+  },
+  {
+   "w": "counted (count)",
+   "ar": "عدّ",
+   "target": "counted",
+   "base": "count",
+   "target_ar": "عدّ",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.43,
+    0.48,
+    0.16
+   ]
+  },
+  {
+   "w": "smiled (smile)",
+   "ar": "ابتسم",
+   "target": "smiled",
+   "base": "smile",
+   "target_ar": "ابتسم",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.35,
+    0.38,
+    0.28
+   ]
+  },
+  {
+   "w": "explained (explain)",
+   "ar": "شرح",
+   "target": "explained",
+   "base": "explain",
+   "target_ar": "شرح",
+   "from": [],
+   "img": "images/s11.jpg",
+   "crop": [
+    0.42,
+    0.45,
+    0.24
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg",
+  "s09": "images/s09.jpg",
+  "s10": "images/s10.jpg",
+  "s11": "images/s11.jpg",
+  "s12": "images/s12.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3",
+  "s09": "audio/s09.mp3",
+  "s10": "audio/s10.mp3",
+  "s11": "audio/s11.mp3",
+  "s12": "audio/s12.mp3"
+ },
+ "retired": [],
+ "questions": [
+  {
+   "q": "Sam was stuck on one sum in his notebook.",
+   "a": "T",
+   "why": "كانت مسألة واحدة في دفتره لا تخرج صحيحة.",
+   "alt": "One sum would not come out right."
+  },
+  {
+   "q": "Sam's mother solved the sum for him.",
+   "a": "F",
+   "why": "قالت إنها لم تحلّها عنه، فالفضل له وحده.",
+   "alt": "She did not solve it for him."
+  },
+  {
+   "q": "Mother told Sam to keep sitting at the table until the sum was done.",
+   "a": "F",
+   "why": "طلبت منه أن يقوم ويمشي إلى النافذة ليأخذ نفسًا من الهواء.",
+   "alt": "She sent him to the window first."
+  },
+  {
+   "q": "Sam drank a cup of water before he tried the sum again.",
+   "a": "T",
+   "why": "سكبت له أمه كوب ماء وشرب قبل أن يعود إلى الصفحة.",
+   "alt": "He drank water first."
+  },
+  {
+   "q": "Sam got the right answer on his first try.",
+   "a": "F",
+   "why": "قال إنه حاول خمس مرات قبل أن تنجح.",
+   "alt": "He tried five times."
+  },
+  {
+   "q": "Sam worked out the answer himself.",
+   "a": "T",
+   "why": "وجدها بنفسه، وقالت له أمه إنه سيتذكرها غدًا.",
+   "alt": "He found it himself."
+  },
+  {
+   "q": "At dinner Sam explained the trick to his mother.",
+   "a": "T",
+   "why": "شرح لها الحيلة وشوكته في الهواء.",
+   "alt": "He explained it at dinner."
+  },
+  {
+   "q": "Mother said she already knew that trick.",
+   "a": "F",
+   "why": "طلبت منه أن يعلّمها إياها غدًا لأنها لم تتعلمها قط.",
+   "alt": "She had never learned it."
+  }
+ ]
+}
