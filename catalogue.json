@@ -451,6 +451,28 @@
       "scenes": 12,
       "words": 18,
       "version": 2
+    },
+    {
+      "slug": "the-miller-his-son-and-the-donkey",
+      "titleAr": "الطحّان وابنه والحمار",
+      "titleEn": "The Miller, His Son and the Donkey",
+      "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-miller-his-son-and-the-donkey/images/s01.jpg",
+      "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-miller-his-son-and-the-donkey/",
+      "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-miller-his-son-and-the-donkey/manifest.txt",
+      "scenes": 12,
+      "words": 18,
+      "version": 1
+    },
+    {
+      "slug": "the-ass-and-his-shadow",
+      "titleAr": "الحمار وظلّه",
+      "titleEn": "The Ass and His Shadow",
+      "coverUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-ass-and-his-shadow/images/s01.jpg",
+      "baseUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-ass-and-his-shadow/",
+      "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-ass-and-his-shadow/manifest.txt",
+      "scenes": 12,
+      "words": 18,
+      "version": 1
     }
   ]
 }

@@ -1,0 +1,401 @@
+{
+ "title": "The Miller, His Son and the Donkey",
+ "title_ar": "الطحّان وابنه والحمار",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A miller and his son walked to market with their donkey, because they wanted to sell it that day."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "A woman at the well laughed at them and said, \"Why does nobody ride? Put the boy on.\""
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "So the son rode the donkey, but a farmer scolded them because the old man was walking."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "Then the miller rode and the boy walked, while two women said the father was lazy and unkind."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "So both of them rode the donkey, but a merchant shouted that they would break its back."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "They tied the donkey's legs to a pole and carried it, while everyone on the road laughed."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "On the bridge the donkey kicked itself free and fell into the river, so it swam away."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "The miller and his son stood on the bridge with empty hands, because the donkey was gone."
+  },
+  {
+   "id": "s09",
+   "img": "images/s09.jpg",
+   "say": "The miller sat on a stone and said, \"We tried to please everybody, so we pleased nobody.\""
+  },
+  {
+   "id": "s10",
+   "img": "images/s10.jpg",
+   "say": "The boy took his father's hand and said they still had each other, so they walked home together."
+  },
+  {
+   "id": "s11",
+   "img": "images/s11.jpg",
+   "say": "At the mill the grey donkey was waiting, because it had swum home faster than they walked."
+  },
+  {
+   "id": "s12",
+   "img": "images/s12.jpg",
+   "say": "The miller laughed and fed the donkey well, because he had decided to keep it and stop asking everyone."
+  }
+ ],
+ "words": [
+  {
+   "w": "miller",
+   "ar": "طحّان",
+   "target": "miller",
+   "base": "",
+   "target_ar": "طحّان",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.36,
+    0.3,
+    0.3
+   ]
+  },
+  {
+   "w": "son",
+   "ar": "ابن",
+   "target": "son",
+   "base": "",
+   "target_ar": "ابن",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.58,
+    0.4,
+    0.3
+   ]
+  },
+  {
+   "w": "donkey",
+   "ar": "حمار",
+   "target": "donkey",
+   "base": "",
+   "target_ar": "حمار",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.22,
+    0.55,
+    0.4
+   ]
+  },
+  {
+   "w": "market",
+   "ar": "سوق",
+   "target": "market",
+   "base": "",
+   "target_ar": "سوق",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.78,
+    0.32,
+    0.3
+   ]
+  },
+  {
+   "w": "walked (walk)",
+   "ar": "مشى",
+   "target": "walked",
+   "base": "walk",
+   "target_ar": "مشى",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.5,
+    0.73,
+    0.3
+   ]
+  },
+  {
+   "w": "laughed (laugh)",
+   "ar": "ضحك",
+   "target": "laughed",
+   "base": "laugh",
+   "target_ar": "ضحك",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.82,
+    0.3,
+    0.4
+   ]
+  },
+  {
+   "w": "well",
+   "ar": "بئر",
+   "target": "well",
+   "base": "",
+   "target_ar": "بئر",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.17,
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "w": "rode (ride)",
+   "ar": "ركب",
+   "target": "rode",
+   "base": "ride",
+   "target_ar": "ركب",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.48,
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "w": "tied (tie)",
+   "ar": "ربط",
+   "target": "tied",
+   "base": "tie",
+   "target_ar": "ربط",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.5,
+    0.3,
+    0.4
+   ]
+  },
+  {
+   "w": "carried (carry)",
+   "ar": "حمل",
+   "target": "carried",
+   "base": "carry",
+   "target_ar": "حمل",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.47,
+    0.48,
+    0.6
+   ]
+  },
+  {
+   "w": "road",
+   "ar": "طريق",
+   "target": "road",
+   "base": "",
+   "target_ar": "طريق",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.5,
+    0.733,
+    0.3
+   ]
+  },
+  {
+   "w": "bridge",
+   "ar": "جسر",
+   "target": "bridge",
+   "base": "",
+   "target_ar": "جسر",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.26,
+    0.25,
+    0.4
+   ]
+  },
+  {
+   "w": "kicked (kick)",
+   "ar": "رفس",
+   "target": "kicked",
+   "base": "kick",
+   "target_ar": "رفس",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.53,
+    0.47,
+    0.3
+   ]
+  },
+  {
+   "w": "fell (fall)",
+   "ar": "سقط",
+   "target": "fell",
+   "base": "fall",
+   "target_ar": "سقط",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.57,
+    0.52,
+    0.45
+   ]
+  },
+  {
+   "w": "swam (swim)",
+   "ar": "سبح",
+   "target": "swam",
+   "base": "swim",
+   "target_ar": "سبح",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.72,
+    0.72,
+    0.35
+   ]
+  },
+  {
+   "w": "river",
+   "ar": "نهر",
+   "target": "river",
+   "base": "",
+   "target_ar": "نهر",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.35,
+    0.8,
+    0.32
+   ]
+  },
+  {
+   "w": "stone",
+   "ar": "حجر",
+   "target": "stone",
+   "base": "",
+   "target_ar": "حجر",
+   "from": [],
+   "img": "images/s09.jpg",
+   "crop": [
+    0.1,
+    0.72,
+    0.24
+   ]
+  },
+  {
+   "w": "mill",
+   "ar": "طاحونة",
+   "target": "mill",
+   "base": "",
+   "target_ar": "طاحونة",
+   "from": [],
+   "img": "images/s11.jpg",
+   "crop": [
+    0.09,
+    0.16,
+    0.3
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg",
+  "s09": "images/s09.jpg",
+  "s10": "images/s10.jpg",
+  "s11": "images/s11.jpg",
+  "s12": "images/s12.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3",
+  "s09": "audio/s09.mp3",
+  "s10": "audio/s10.mp3",
+  "s11": "audio/s11.mp3",
+  "s12": "audio/s12.mp3"
+ },
+ "retired": [],
+ "questions": [
+  {
+   "q": "The miller and his son took their donkey to the market to give it away.",
+   "a": "F",
+   "why": "كانا يريدان بيعه في السوق، لا إعطاءه.",
+   "alt": "They wanted to sell it."
+  },
+  {
+   "q": "The woman at the well said the boy should ride the donkey.",
+   "a": "T",
+   "why": "قالت: «لماذا لا يركب أحد؟ ليَركب الصبيّ».",
+   "alt": "That is what she said."
+  },
+  {
+   "q": "First the son rode the donkey, then the miller rode it, and in the end both of them rode.",
+   "a": "T",
+   "why": "ركب الابن، ثم ركب الأب، ثم ركبا معاً.",
+   "alt": "That is the order of the story."
+  },
+  {
+   "q": "The donkey fell into the river and was lost forever.",
+   "a": "F",
+   "why": "لم يُفقد؛ سبح إلى الطاحونة وكان ينتظرهما هناك.",
+   "alt": "It swam home and waited for them."
+  },
+  {
+   "q": "The donkey was waiting at the mill when the miller and his son came back.",
+   "a": "T",
+   "why": "كان الحمار الرمادي ينتظرهما عند الطاحونة.",
+   "alt": "It had swum home before them."
+  },
+  {
+   "q": "The miller said that they had pleased everybody.",
+   "a": "F",
+   "why": "قال إنهما حاولا إرضاء الجميع فلم يرضيا أحداً.",
+   "alt": "They pleased nobody."
+  },
+  {
+   "q": "The people on the road laughed when the miller and his son carried the donkey.",
+   "a": "T",
+   "why": "ضحك كل من في الطريق وهما يحملان الحمار.",
+   "alt": "Everyone laughed at them."
+  },
+  {
+   "q": "In the end the miller decided to keep the donkey and to stop asking everyone.",
+   "a": "T",
+   "why": "قرّر أن يحتفظ به وأن يكفّ عن سؤال الناس.",
+   "alt": "He kept the donkey and made his own choice."
+  }
+ ]
+}

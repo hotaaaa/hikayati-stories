@@ -1,0 +1,401 @@
+{
+ "title": "The Ass and His Shadow",
+ "title_ar": "الحمار وظلّه",
+ "voice": "en-US-AriaNeural",
+ "rate": "-14%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "A traveller hired a donkey and its owner led it along a hot road, because the journey was long."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "At noon the sun burned and the traveller stopped, because he needed rest before going on."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "There was no shade anywhere except the donkey's small shadow, so the traveller sat down in it."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "The owner shouted that the shadow was his, because he had only rented the donkey itself."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "The traveller shouted back that the shadow came with the donkey, while the sun grew hotter."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "They argued and pushed each other, so neither of them noticed the sun moving across the sky."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "The donkey got tired of the noise and walked away to a field, because nobody was holding its rope."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "The two men turned round and found the road empty, so they stopped shouting at once."
+  },
+  {
+   "id": "s09",
+   "img": "images/s09.jpg",
+   "say": "They looked under the wall and behind the trees, but the donkey was nowhere near them."
+  },
+  {
+   "id": "s10",
+   "img": "images/s10.jpg",
+   "say": "At last they found it eating grass in the field, while the shadow was gone from the road."
+  },
+  {
+   "id": "s11",
+   "img": "images/s11.jpg",
+   "say": "The traveller laughed and said the shadow was not worth a donkey, so they walked on together."
+  },
+  {
+   "id": "s12",
+   "img": "images/s12.jpg",
+   "say": "The owner held the rope and the traveller walked beside them, because they had learned to share the road."
+  }
+ ],
+ "words": [
+  {
+   "w": "traveller",
+   "ar": "مسافر",
+   "target": "traveller",
+   "base": "",
+   "target_ar": "مسافر",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.28,
+    0.3,
+    0.3
+   ]
+  },
+  {
+   "w": "owner",
+   "ar": "صاحب",
+   "target": "owner",
+   "base": "",
+   "target_ar": "صاحب",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.7,
+    0.3,
+    0.3
+   ]
+  },
+  {
+   "w": "donkey",
+   "ar": "حمار",
+   "target": "donkey",
+   "base": "",
+   "target_ar": "حمار",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.49,
+    0.45,
+    0.32
+   ]
+  },
+  {
+   "w": "road",
+   "ar": "طريق",
+   "target": "road",
+   "base": "",
+   "target_ar": "طريق",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.42,
+    0.7157,
+    0.32
+   ]
+  },
+  {
+   "w": "hired (hire)",
+   "ar": "استأجر",
+   "target": "hired",
+   "base": "hire",
+   "target_ar": "استأجر",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.62,
+    0.55,
+    0.3
+   ]
+  },
+  {
+   "w": "noon",
+   "ar": "ظهر",
+   "target": "noon",
+   "base": "",
+   "target_ar": "ظهر",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.56,
+    0.5,
+    0.85
+   ]
+  },
+  {
+   "w": "sun",
+   "ar": "شمس",
+   "target": "sun",
+   "base": "",
+   "target_ar": "شمس",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.776,
+    0.13,
+    0.14
+   ]
+  },
+  {
+   "w": "stopped (stop)",
+   "ar": "توقّف",
+   "target": "stopped",
+   "base": "stop",
+   "target_ar": "توقّف",
+   "from": [],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.45,
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "w": "shade",
+   "ar": "ظلّ",
+   "target": "shade",
+   "base": "",
+   "target_ar": "ظلّ",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.42,
+    0.62,
+    0.4
+   ]
+  },
+  {
+   "w": "grass",
+   "ar": "عشب",
+   "target": "grass",
+   "base": "",
+   "target_ar": "عشب",
+   "from": [],
+   "img": "images/s10.jpg",
+   "crop": [
+    0.3,
+    0.8046,
+    0.22
+   ]
+  },
+  {
+   "w": "sat (sit)",
+   "ar": "جلس",
+   "target": "sat",
+   "base": "sit",
+   "target_ar": "جلس",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.4,
+    0.62,
+    0.34
+   ]
+  },
+  {
+   "w": "shouted (shout)",
+   "ar": "صاح",
+   "target": "shouted",
+   "base": "shout",
+   "target_ar": "صاح",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.7,
+    0.35,
+    0.32
+   ]
+  },
+  {
+   "w": "argued (argue)",
+   "ar": "تخاصم",
+   "target": "argued",
+   "base": "argue",
+   "target_ar": "تخاصم",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.5,
+    0.3021,
+    0.34
+   ]
+  },
+  {
+   "w": "pushed (push)",
+   "ar": "دفع",
+   "target": "pushed",
+   "base": "push",
+   "target_ar": "دفع",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.52,
+    0.48,
+    0.3
+   ]
+  },
+  {
+   "w": "field",
+   "ar": "حقل",
+   "target": "field",
+   "base": "",
+   "target_ar": "حقل",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.24,
+    0.5,
+    0.36
+   ]
+  },
+  {
+   "w": "rope",
+   "ar": "حبل",
+   "target": "rope",
+   "base": "",
+   "target_ar": "حبل",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.34,
+    0.72,
+    0.24
+   ]
+  },
+  {
+   "w": "walked (walk)",
+   "ar": "مشى",
+   "target": "walked",
+   "base": "walk",
+   "target_ar": "مشى",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.6,
+    0.5,
+    0.34
+   ]
+  },
+  {
+   "w": "found (find)",
+   "ar": "وجد",
+   "target": "found",
+   "base": "find",
+   "target_ar": "وجد",
+   "from": [],
+   "img": "images/s10.jpg",
+   "crop": [
+    0.55,
+    0.55,
+    0.45
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg",
+  "s09": "images/s09.jpg",
+  "s10": "images/s10.jpg",
+  "s11": "images/s11.jpg",
+  "s12": "images/s12.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3",
+  "s09": "audio/s09.mp3",
+  "s10": "audio/s10.mp3",
+  "s11": "audio/s11.mp3",
+  "s12": "audio/s12.mp3"
+ },
+ "retired": [],
+ "questions": [
+  {
+   "q": "The traveller bought the donkey from its owner.",
+   "a": "F",
+   "why": "استأجر الحمار ولم يشتره.",
+   "alt": "He hired it."
+  },
+  {
+   "q": "The traveller sat down in the donkey's shadow because there was no other shade on the road.",
+   "a": "T",
+   "why": "لم يكن في الطريق ظلّ غيره، فجلس فيه.",
+   "alt": "That is why he sat there."
+  },
+  {
+   "q": "The owner said the shadow belonged to the traveller.",
+   "a": "F",
+   "why": "قال إنّ الظلّ له هو، لأنه لم يؤجّر إلا الحمار.",
+   "alt": "He said the shadow was his own."
+  },
+  {
+   "q": "While the two men argued, the donkey walked away to a field.",
+   "a": "T",
+   "why": "تعب الحمار من الضجيج فمشى إلى الحقل وهما يتخاصمان.",
+   "alt": "It slipped away during the argument."
+  },
+  {
+   "q": "The donkey was lost and never found again.",
+   "a": "F",
+   "why": "وجداه بعد قليل يأكل العشب في الحقل.",
+   "alt": "They found it in the field."
+  },
+  {
+   "q": "The shadow was gone from the road by the time they found the donkey.",
+   "a": "T",
+   "why": "كان الظلّ قد ذهب من الطريق حين وجداه.",
+   "alt": "The sun had moved."
+  },
+  {
+   "q": "The traveller said the shadow was not worth a donkey.",
+   "a": "T",
+   "why": "قال إن الظلّ لا يستحق حماراً.",
+   "alt": "That is what he said."
+  },
+  {
+   "q": "In the end the owner held the rope and the traveller walked beside him.",
+   "a": "T",
+   "why": "أمسك صاحب الحمار بالحبل وسار المسافر إلى جانبه.",
+   "alt": "They walked on together."
+  }
+ ]
+}
