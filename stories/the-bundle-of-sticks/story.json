@@ -1,8 +1,8 @@
 {
  "title": "The Bundle of Sticks",
  "title_ar": "حزمة العصي",
- "voice": "en-US-AriaNeural",
- "rate": "-14%",
+ "voice": "en-NZ-MollyNeural",
+ "rate": "-8%",
  "scenes": [
   {
    "id": "s01",
@@ -151,10 +151,10 @@
    "base": "",
    "target_ar": "يكسر",
    "from": [],
-   "img": "images/s09.jpg",
+   "img": "images/s05.jpg",
    "crop": [
-    0.45,
-    0.45,
+    0.55,
+    0.5,
     0.3
    ]
   },
@@ -170,6 +170,20 @@
     0.55,
     0.58,
     0.4
+   ]
+  },
+  {
+   "w": "each",
+   "ar": "كل",
+   "target": "each",
+   "base": "",
+   "target_ar": "كل",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.65,
+    0.5,
+    0.28
    ]
   },
   {
@@ -198,6 +212,20 @@
     0.5,
     0.45,
     0.34
+   ]
+  },
+  {
+   "w": "weak",
+   "ar": "ضعيف",
+   "target": "weak",
+   "base": "",
+   "target_ar": "ضعيف",
+   "from": [],
+   "img": "images/s10.jpg",
+   "crop": [
+    0.5,
+    0.22,
+    0.3
    ]
   }
  ],

@@ -1,8 +1,8 @@
 {
  "title": "The Dog and His Shadow",
  "title_ar": "الكلب وظلّه",
- "voice": "en-US-AriaNeural",
- "rate": "-14%",
+ "voice": "en-NZ-MollyNeural",
+ "rate": "-8%",
  "scenes": [
   {
    "id": "s01",

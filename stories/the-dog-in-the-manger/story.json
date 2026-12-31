@@ -1,8 +1,8 @@
 {
  "title": "The Dog in the Manger",
  "title_ar": "الكلب في المعلف",
- "voice": "en-US-AriaNeural",
- "rate": "-14%",
+ "voice": "en-NZ-MollyNeural",
+ "rate": "-8%",
  "scenes": [
   {
    "id": "s01",
@@ -148,6 +148,20 @@
     0.42,
     0.42,
     0.6
+   ]
+  },
+  {
+   "w": "hungry",
+   "ar": "جائع",
+   "target": "hungry",
+   "base": "",
+   "target_ar": "جائع",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.55,
+    0.3,
+    0.35
    ]
   },
   {
