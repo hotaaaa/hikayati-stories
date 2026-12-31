@@ -1,8 +1,8 @@
 {
  "title": "The Fox and the Goat",
  "title_ar": "الثعلب والعنزة",
- "voice": "en-US-AriaNeural",
- "rate": "-14%",
+ "voice": "en-NZ-MollyNeural",
+ "rate": "-8%",
  "scenes": [
   {
    "id": "s01",

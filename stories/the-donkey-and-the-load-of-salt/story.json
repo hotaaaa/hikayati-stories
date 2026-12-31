@@ -1,8 +1,8 @@
 {
  "title": "The Donkey and the Load of Salt",
  "title_ar": "الحمار وحمل الملح",
- "voice": "en-US-AriaNeural",
- "rate": "-14%",
+ "voice": "en-NZ-MollyNeural",
+ "rate": "-8%",
  "scenes": [
   {
    "id": "s01",
@@ -150,7 +150,7 @@
    "img": "images/s05.jpg",
    "crop": [
     0.55,
-    0.75,
+    0.45,
     0.3
    ]
   },

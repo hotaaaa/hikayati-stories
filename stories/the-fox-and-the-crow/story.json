@@ -1,8 +1,8 @@
 {
  "title": "The Fox and the Crow",
  "title_ar": "الثعلب والغراب",
- "voice": "en-US-AriaNeural",
- "rate": "-14%",
+ "voice": "en-NZ-MollyNeural",
+ "rate": "-8%",
  "scenes": [
   {
    "id": "s01",
@@ -99,11 +99,11 @@
    "base": "",
    "target_ar": "جميل",
    "from": [],
-   "img": "images/s01.jpg",
+   "img": "images/s03.jpg",
    "crop": [
-    0.38,
-    0.3,
-    0.32
+    0.45,
+    0.5,
+    0.35
    ]
   },
   {
@@ -113,10 +113,10 @@
    "base": "",
    "target_ar": "صوت",
    "from": [],
-   "img": "images/s04.jpg",
+   "img": "images/s03.jpg",
    "crop": [
-    0.4,
-    0.28,
+    0.35,
+    0.45,
     0.3
    ]
   },
