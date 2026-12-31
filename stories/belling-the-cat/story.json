@@ -1,8 +1,8 @@
 {
  "title": "Belling the Cat",
  "title_ar": "من يضع الجرس على القطة؟",
- "voice": "en-US-AriaNeural",
- "rate": "-14%",
+ "voice": "en-NZ-MollyNeural",
+ "rate": "-8%",
  "scenes": [
   {
    "id": "s01",
@@ -76,10 +76,10 @@
   },
   {
    "w": "met (meet)",
-   "ar": "اجتمع",
+   "ar": "التقى",
    "target": "met",
    "base": "meet",
-   "target_ar": "اجتمع",
+   "target_ar": "التقى",
    "from": [],
    "img": "images/s04.jpg",
    "crop": [
@@ -156,6 +156,20 @@
     0.22,
     0.45,
     0.28
+   ]
+  },
+  {
+   "w": "old",
+   "ar": "عجوز",
+   "target": "old",
+   "base": "",
+   "target_ar": "عجوز",
+   "from": [],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.33,
+    0.45,
+    0.35
    ]
   },
   {

@@ -1,8 +1,8 @@
 {
  "title": "Stone Soup",
  "title_ar": "حساء الحجر",
- "voice": "en-US-AriaNeural",
- "rate": "-14%",
+ "voice": "en-NZ-MollyNeural",
+ "rate": "-8%",
  "scenes": [
   {
    "id": "s01",
