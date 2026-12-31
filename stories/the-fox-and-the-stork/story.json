@@ -1,8 +1,8 @@
 {
  "title": "The Fox and the Stork",
  "title_ar": "الثعلب واللقلق",
- "voice": "en-US-AriaNeural",
- "rate": "-14%",
+ "voice": "en-NZ-MollyNeural",
+ "rate": "-8%",
  "scenes": [
   {
    "id": "s01",

@@ -1,8 +1,8 @@
 {
  "title": "The Fox and the Grapes",
  "title_ar": "الثعلب والعنب",
- "voice": "en-US-AriaNeural",
- "rate": "-14%",
+ "voice": "en-NZ-MollyNeural",
+ "rate": "-8%",
  "scenes": [
   {
    "id": "s01",
@@ -129,9 +129,23 @@
    "from": [],
    "img": "images/s05.jpg",
    "crop": [
-    0.75,
-    0.15,
-    0.3
+    0.45,
+    0.45,
+    0.35
+   ]
+  },
+  {
+   "w": "sweet",
+   "ar": "حلو",
+   "target": "sweet",
+   "base": "",
+   "target_ar": "حلو",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.55,
+    0.4,
+    0.45
    ]
   }
  ],
