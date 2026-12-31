@@ -1,8 +1,8 @@
 {
  "title": "The Milkmaid and Her Pail",
  "title_ar": "بائعة الحليب والدلو",
- "voice": "en-US-AriaNeural",
- "rate": "-14%",
+ "voice": "en-NZ-MollyNeural",
+ "rate": "-8%",
  "scenes": [
   {
    "id": "s01",
@@ -128,10 +128,10 @@
   },
   {
    "w": "sell",
-   "ar": "يبيع",
+   "ar": "باع",
    "target": "sell",
    "base": "",
-   "target_ar": "يبيع",
+   "target_ar": "باع",
    "from": [],
    "img": "images/s04.jpg",
    "crop": [
@@ -172,10 +172,10 @@
   },
   {
    "w": "chicken",
-   "ar": "فراخ",
+   "ar": "فرخ",
    "target": "chicken",
    "base": "",
-   "target_ar": "فراخ",
+   "target_ar": "فرخ",
    "from": [
     "chickens"
    ],
@@ -223,9 +223,9 @@
    "from": [],
    "img": "images/s09.jpg",
    "crop": [
-    0.5,
+    0.68,
     0.9,
-    0.12
+    0.32
    ]
   }
  ],

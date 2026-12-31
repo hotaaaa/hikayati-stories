@@ -1,8 +1,8 @@
 {
  "title": "The Monkey and the Two Cats",
  "title_ar": "القرد والقطتان",
- "voice": "en-US-AriaNeural",
- "rate": "-14%",
+ "voice": "en-NZ-MollyNeural",
+ "rate": "-8%",
  "scenes": [
   {
    "id": "s01",
