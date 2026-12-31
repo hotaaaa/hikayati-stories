@@ -1,8 +1,8 @@
 {
  "title": "The Frogs Who Wanted a King",
  "title_ar": "الضفادع التي أرادت ملكاً",
- "voice": "en-US-AriaNeural",
- "rate": "-14%",
+ "voice": "en-NZ-MollyNeural",
+ "rate": "-8%",
  "scenes": [
   {
    "id": "s01",
@@ -42,7 +42,7 @@
   {
    "id": "s08",
    "img": "images/s08.jpg",
-   "say": "Then they saw it. It was only a log, floating on the pond."
+   "say": "The frogs looked again. It was only a log, floating on the pond."
   },
   {
    "id": "s09",

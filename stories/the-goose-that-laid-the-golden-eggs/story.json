@@ -1,8 +1,8 @@
 {
  "title": "The Goose That Laid the Golden Eggs",
  "title_ar": "الإوزة التي تبيض ذهبًا",
- "voice": "en-US-AriaNeural",
- "rate": "-14%",
+ "voice": "en-NZ-MollyNeural",
+ "rate": "-8%",
  "scenes": [
   {
    "id": "s01",
@@ -168,16 +168,16 @@
    "img": "images/s05.jpg",
    "crop": [
     0.33,
-    0.42,
-    0.22
+    0.33,
+    0.26
    ]
   },
   {
    "w": "shouted (shout)",
-   "ar": "صاح",
+   "ar": "صرخ",
    "target": "shouted",
    "base": "shout",
-   "target_ar": "صاح",
+   "target_ar": "صرخ",
    "from": [],
    "img": "images/s06.jpg",
    "crop": [
