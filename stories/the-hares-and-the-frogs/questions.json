@@ -1,38 +1,62 @@
 [
- {
-  "q": "The hares lived in a meadow.",
-  "a": "T",
-  "why": "عاشت الأرانب في المرج.",
-  "alt": "The meadow was their home."
- },
- {
-  "q": "Every little sound frightened the hares.",
-  "a": "T",
-  "why": "كان كل صوت صغير يخيفها.",
-  "alt": "They were afraid of small noises."
- },
- {
-  "q": "The hares ran to the pond one day.",
-  "a": "T",
-  "why": "جرت الأرانب إلى البركة.",
-  "alt": "They ran until they reached the water."
- },
- {
-  "q": "The frogs jumped into the water when the hares came.",
-  "a": "T",
-  "why": "قفزت الضفادع إلى الماء من الخوف عندما وصلت الأرانب.",
-  "alt": "The frogs were startled by the hares."
- },
- {
-  "q": "The frogs were braver than the hares.",
-  "a": "F",
-  "why": "كانت الضفادع هي الخائفة، فقفزت إلى الماء هربًا من الأرانب.",
-  "alt": "The frogs were the more frightened ones."
- },
- {
-  "q": "The hares stayed afraid after they saw the frogs.",
-  "a": "F",
-  "why": "لم تعد الأرانب خائفة بعد ذلك.",
-  "alt": "Seeing the frogs made the hares feel better."
- }
+{
+   "q": "The hares lived in a meadow.",
+   "a": "T",
+   "why": "عاشت الأرانب في المرج.",
+   "alt": "The meadow was their home."
+  },
+{
+   "q": "Every little sound frightened the hares.",
+   "a": "T",
+   "why": "كان كل صوت صغير يخيفها.",
+   "alt": "They were afraid of small noises."
+  },
+{
+   "q": "The hares ran to the pond one day.",
+   "a": "T",
+   "why": "جرت الأرانب إلى البركة.",
+   "alt": "They ran until they reached the water."
+  },
+{
+   "q": "The frogs jumped into the water when the hares came.",
+   "a": "T",
+   "why": "قفزت الضفادع إلى الماء من الخوف عندما وصلت الأرانب.",
+   "alt": "The frogs were startled by the hares."
+  },
+{
+   "q": "The frogs were braver than the hares.",
+   "a": "F",
+   "why": "كانت الضفادع هي الخائفة، فقفزت إلى الماء هربًا من الأرانب.",
+   "alt": "The frogs were the more frightened ones."
+  },
+{
+   "q": "The hares stayed afraid after they saw the frogs.",
+   "a": "F",
+   "why": "لم تعد الأرانب خائفة بعد ذلك.",
+   "alt": "Seeing the frogs made the hares feel better."
+  },
+{
+   "q": "The meadow was green with tall grass.",
+   "a": "N",
+   "why": "القصة لا تصف المرج.",
+   "alt": ""
+  },
+{
+   "q": "A fox hunted the hares.",
+   "a": "N",
+   "why": "القصة تقول إن الأرانب كانت تخاف من كل صوت، ولا تذكر ثعلبًا.",
+   "alt": ""
+  },
+{
+   "q": "The frogs lived in the pond all year.",
+   "a": "N",
+   "why": "القصة لا تقول إن الضفادع تعيش هناك دائمًا.",
+   "alt": ""
+  },
+{
+   "q": "The hares were the most frightened animals in the meadow.",
+   "a": "F",
+   "why": "رأت الأرانب الضفادع تقفز هربًا، فعرفت أن غيرها أخاف منها.",
+   "alt": "Someone was more afraid than they were."
+  }
 ]

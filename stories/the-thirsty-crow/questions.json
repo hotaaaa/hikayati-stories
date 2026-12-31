@@ -1,32 +1,62 @@
 [
- {
-  "q": "The crow was very thirsty.",
-  "a": "T",
-  "why": "كان الغراب عطشان جدًّا، فطار فوق الحقل يبحث عن ماء.",
-  "alt": "The crow wanted water."
- },
- {
-  "q": "The crow saw a jar of water.",
-  "a": "T",
-  "why": "رأى الغراب جرّة ماء عالية.",
-  "alt": "The crow found a jar with water in it."
- },
- {
-  "q": "The crow drank the water at once, because the water was high.",
-  "a": "F",
-  "why": "كان الماء قليلًا في أول الأمر، فلم يستطع الغراب أن يشرب.",
-  "alt": "The crow could drink straight away."
- },
- {
-  "q": "The crow put small stones in the jar.",
-  "a": "T",
-  "why": "وضع الغراب الحجارة الصغيرة في الجرّة.",
-  "alt": "The crow dropped stones into the jar."
- },
- {
-  "q": "The crow could not drink, so he flew away.",
-  "a": "F",
-  "why": "لم يطر الغراب بعيدًا؛ صعد الماء بالحجارة، فشرب وكان سعيدًا.",
-  "alt": "The crow gave up and flew away."
- }
+{
+   "q": "The crow was very thirsty.",
+   "a": "T",
+   "why": "كان الغراب عطشان جدًّا، فطار فوق الحقل يبحث عن ماء.",
+   "alt": "The crow wanted water."
+  },
+{
+   "q": "The crow saw a jar of water.",
+   "a": "T",
+   "why": "رأى الغراب جرّة ماء عالية.",
+   "alt": "The crow found a jar with water in it."
+  },
+{
+   "q": "The crow drank the water at once, because the water was high.",
+   "a": "F",
+   "why": "كان الماء قليلًا في أول الأمر، فلم يستطع الغراب أن يشرب.",
+   "alt": "The crow could drink straight away."
+  },
+{
+   "q": "The crow put small stones in the jar.",
+   "a": "T",
+   "why": "وضع الغراب الحجارة الصغيرة في الجرّة.",
+   "alt": "The crow dropped stones into the jar."
+  },
+{
+   "q": "The crow could not drink, so he flew away.",
+   "a": "F",
+   "why": "لم يطر الغراب بعيدًا؛ صعد الماء بالحجارة، فشرب وكان سعيدًا.",
+   "alt": "The crow gave up and flew away."
+  },
+{
+   "q": "Another bird came to the jar.",
+   "a": "N",
+   "why": "القصة لا تذكر أي طائر آخر.",
+   "alt": ""
+  },
+{
+   "q": "The water in the jar was low at first.",
+   "a": "T",
+   "why": "كان الماء قليلًا، فلم يستطع الغراب أن يشرب.",
+   "alt": "The jar was almost empty."
+  },
+{
+   "q": "The crow saw a river behind the trees.",
+   "a": "N",
+   "why": "القصة تذكر جرّة ماء فقط، ولا تذكر نهرًا.",
+   "alt": ""
+  },
+{
+   "q": "The crow drank without doing anything.",
+   "a": "F",
+   "why": "وضع الغراب الحجارة في الجرّة حتى صعد الماء، ثم شرب.",
+   "alt": "The crow worked for his drink."
+  },
+{
+   "q": "The stones were white and smooth.",
+   "a": "N",
+   "why": "القصة لا تصف شكل الحجارة.",
+   "alt": ""
+  }
 ]

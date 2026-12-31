@@ -1,38 +1,62 @@
 [
- {
-  "q": "A fox saw a lion in the forest.",
-  "a": "T",
-  "why": "كان الثعلب يسير في الغابة فرأى أسدًا.",
-  "alt": "The fox met a lion in the forest."
- },
- {
-  "q": "The first time, the fox ran away.",
-  "a": "T",
-  "why": "خاف الثعلب في المرة الأولى وهرب.",
-  "alt": "The fox was afraid and ran."
- },
- {
-  "q": "The lion hurt the fox.",
-  "a": "F",
-  "why": "الأسد لم يتحرك ولم يؤذِ الثعلب، وقال له: لن أؤذيك.",
-  "alt": "The lion was kind to the fox."
- },
- {
-  "q": "The fox came near the lion and said hello.",
-  "a": "T",
-  "why": "في اليوم الثالث اقترب الثعلب وقال: مرحبًا أيها الأسد.",
-  "alt": "In the end the fox greeted the lion."
- },
- {
-  "q": "The lion was afraid of the fox.",
-  "a": "F",
-  "why": "الثعلب هو الذي كان خائفًا، أما الأسد فكان هادئًا.",
-  "alt": "The fox was the one who was afraid."
- },
- {
-  "q": "The fox came to see the lion every day.",
-  "a": "T",
-  "why": "لم يعد الثعلب خائفًا، وكان يأتي كل يوم.",
-  "alt": "The two became friends."
- }
+{
+   "q": "A fox saw a lion in the forest.",
+   "a": "T",
+   "why": "كان الثعلب يسير في الغابة فرأى أسدًا.",
+   "alt": "The fox met a lion in the forest."
+  },
+{
+   "q": "The first time, the fox ran away.",
+   "a": "T",
+   "why": "خاف الثعلب في المرة الأولى وهرب.",
+   "alt": "The fox was afraid and ran."
+  },
+{
+   "q": "The lion hurt the fox.",
+   "a": "F",
+   "why": "الأسد لم يتحرك ولم يؤذِ الثعلب، وقال له: لن أؤذيك.",
+   "alt": "The lion was kind to the fox."
+  },
+{
+   "q": "The fox came near the lion and said hello.",
+   "a": "T",
+   "why": "في اليوم الثالث اقترب الثعلب وقال: مرحبًا أيها الأسد.",
+   "alt": "In the end the fox greeted the lion."
+  },
+{
+   "q": "The lion was afraid of the fox.",
+   "a": "F",
+   "why": "الثعلب هو الذي كان خائفًا، أما الأسد فكان هادئًا.",
+   "alt": "The fox was the one who was afraid."
+  },
+{
+   "q": "The fox came to see the lion every day.",
+   "a": "T",
+   "why": "لم يعد الثعلب خائفًا، وكان يأتي كل يوم.",
+   "alt": "The two became friends."
+  },
+{
+   "q": "The fox brought the lion some food.",
+   "a": "N",
+   "why": "القصة لا تذكر أن الثعلب أحضر طعامًا.",
+   "alt": ""
+  },
+{
+   "q": "The lion lived in a cave.",
+   "a": "N",
+   "why": "القصة تقول إن الأسد كان مستلقيًا على العشب، ولا تذكر كهفًا.",
+   "alt": ""
+  },
+{
+   "q": "Other animals watched them from the trees.",
+   "a": "N",
+   "why": "القصة لا تذكر حيوانات أخرى.",
+   "alt": ""
+  },
+{
+   "q": "The fox was afraid of the lion every day.",
+   "a": "F",
+   "why": "خاف الثعلب في البداية، ثم لم يعد خائفًا وكان يأتي كل يوم.",
+   "alt": "The fox stopped being afraid."
+  }
 ]

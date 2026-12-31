@@ -1,32 +1,62 @@
 [
- {
-  "q": "The crow had a piece of cheese.",
-  "a": "T",
-  "why": "كان مع الغراب قطعة جبن، وكان جالسًا في الشجرة.",
-  "alt": "The crow was holding some cheese."
- },
- {
-  "q": "The fox took the cheese from the crow.",
-  "a": "T",
-  "why": "سقط الجبن من فم الغراب، فأخذه الثعلب.",
-  "alt": "The fox got the cheese in the end."
- },
- {
-  "q": "The fox said the crow was ugly.",
-  "a": "F",
-  "why": "قال الثعلب للغراب إنه جميل، وإن صوته جميل أيضًا.",
-  "alt": "The fox told the crow it was not beautiful."
- },
- {
-  "q": "The crow opened his mouth to sing.",
-  "a": "T",
-  "why": "فرح الغراب بكلام الثعلب، وفتح فمه ليغني.",
-  "alt": "The crow wanted to sing for the fox."
- },
- {
-  "q": "The cheese stayed in the tree.",
-  "a": "F",
-  "why": "سقط الجبن إلى الأرض، وأخذه الثعلب.",
-  "alt": "The crow kept the cheese."
- }
+{
+   "q": "The crow had a piece of cheese.",
+   "a": "T",
+   "why": "كان مع الغراب قطعة جبن، وكان جالسًا في الشجرة.",
+   "alt": "The crow was holding some cheese."
+  },
+{
+   "q": "The fox took the cheese from the crow.",
+   "a": "T",
+   "why": "سقط الجبن من فم الغراب، فأخذه الثعلب.",
+   "alt": "The fox got the cheese in the end."
+  },
+{
+   "q": "The fox said the crow was ugly.",
+   "a": "F",
+   "why": "قال الثعلب للغراب إنه جميل، وإن صوته جميل أيضًا.",
+   "alt": "The fox told the crow it was not beautiful."
+  },
+{
+   "q": "The crow opened his mouth to sing.",
+   "a": "T",
+   "why": "فرح الغراب بكلام الثعلب، وفتح فمه ليغني.",
+   "alt": "The crow wanted to sing for the fox."
+  },
+{
+   "q": "The cheese stayed in the tree.",
+   "a": "F",
+   "why": "سقط الجبن إلى الأرض، وأخذه الثعلب.",
+   "alt": "The crow kept the cheese."
+  },
+{
+   "q": "The crow had a nest in the tree.",
+   "a": "N",
+   "why": "القصة تقول إن الغراب جلس في الشجرة، ولا تذكر عشًّا.",
+   "alt": ""
+  },
+{
+   "q": "The fox told the crow that his voice was beautiful.",
+   "a": "T",
+   "why": "قال الثعلب للغراب إن صوته جميل أيضًا.",
+   "alt": "The fox praised the crow's voice."
+  },
+{
+   "q": "The fox waited under the tree for a long time.",
+   "a": "N",
+   "why": "القصة لا تقول إن الثعلب انتظر؛ جاء ورأى الجبن.",
+   "alt": ""
+  },
+{
+   "q": "The crow ate the cheese.",
+   "a": "F",
+   "why": "سقط الجبن عندما فتح الغراب فمه، فأخذه الثعلب، ولم يأكل الغراب شيئًا.",
+   "alt": "The fox ate the cheese."
+  },
+{
+   "q": "The fox shared the cheese with his family.",
+   "a": "N",
+   "why": "القصة تنتهي بأن الثعلب أخذ الجبن كله، ولا تذكر عائلته.",
+   "alt": ""
+  }
 ]

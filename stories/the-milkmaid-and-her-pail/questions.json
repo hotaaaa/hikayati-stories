@@ -1,38 +1,62 @@
 [
- {
-  "q": "A milkmaid carried a pail of milk to the market.",
-  "a": "T",
-  "why": "حملت لبّانة دلوًا من الحليب إلى السوق.",
-  "alt": "She was taking milk to the market."
- },
- {
-  "q": "She carried the pail in her hands all the way.",
-  "a": "F",
-  "why": "سارت على الطريق والدلو على رأسها.",
-  "alt": "The pail was on her head."
- },
- {
-  "q": "She planned to sell the milk and buy eggs.",
-  "a": "T",
-  "why": "قالت في حلمها: سأبيع الحليب وأشتري بيضًا.",
-  "alt": "Her plan started with milk and eggs."
- },
- {
-  "q": "She dreamed of chickens and a new dress.",
-  "a": "T",
-  "why": "تخيّلت أن البيض سيفقس فراخًا، وأنها ستبيعها وتشتري فستانًا.",
-  "alt": "Her dream went from eggs to chickens to a dress."
- },
- {
-  "q": "The milk spilled on the road.",
-  "a": "T",
-  "why": "هزّت رأسها من الفرح فسقط الدلو وانسكب الحليب على الطريق.",
-  "alt": "The pail fell and the milk was lost."
- },
- {
-  "q": "She bought the dress at the market that day.",
-  "a": "F",
-  "why": "لم يبق لها حليب ولا بيض ولا فستان، لأن الحليب انسكب.",
-  "alt": "She never reached the market with the milk."
- }
+{
+   "q": "A milkmaid carried a pail of milk to the market.",
+   "a": "T",
+   "why": "حملت لبّانة دلوًا من الحليب إلى السوق.",
+   "alt": "She was taking milk to the market."
+  },
+{
+   "q": "She carried the pail in her hands all the way.",
+   "a": "F",
+   "why": "سارت على الطريق والدلو على رأسها.",
+   "alt": "The pail was on her head."
+  },
+{
+   "q": "She planned to sell the milk and buy eggs.",
+   "a": "T",
+   "why": "قالت في حلمها: سأبيع الحليب وأشتري بيضًا.",
+   "alt": "Her plan started with milk and eggs."
+  },
+{
+   "q": "She dreamed of chickens and a new dress.",
+   "a": "T",
+   "why": "تخيّلت أن البيض سيفقس فراخًا، وأنها ستبيعها وتشتري فستانًا.",
+   "alt": "Her dream went from eggs to chickens to a dress."
+  },
+{
+   "q": "The milk spilled on the road.",
+   "a": "T",
+   "why": "هزّت رأسها من الفرح فسقط الدلو وانسكب الحليب على الطريق.",
+   "alt": "The pail fell and the milk was lost."
+  },
+{
+   "q": "She bought the dress at the market that day.",
+   "a": "F",
+   "why": "لم يبق لها حليب ولا بيض ولا فستان، لأن الحليب انسكب.",
+   "alt": "She never reached the market with the milk."
+  },
+{
+   "q": "The milkmaid worked for a farmer.",
+   "a": "N",
+   "why": "القصة لا تقول عند من تعمل.",
+   "alt": ""
+  },
+{
+   "q": "The market was a long way down the road.",
+   "a": "N",
+   "why": "القصة لا تقول كم يبعد السوق.",
+   "alt": ""
+  },
+{
+   "q": "A neighbour saw the milk on the road.",
+   "a": "N",
+   "why": "القصة لا تذكر أي جار.",
+   "alt": ""
+  },
+{
+   "q": "She planned to buy a dress with the money from the chickens.",
+   "a": "T",
+   "why": "خطّطت أن تبيع الفراخ وتشتري فستانًا.",
+   "alt": "The dress came from the chickens."
+  }
 ]

@@ -1,38 +1,62 @@
 [
- {
-  "q": "An old man lived with his three sons.",
-  "a": "T",
-  "why": "عاش رجل عجوز مع أبنائه الثلاثة.",
-  "alt": "The father had three sons."
- },
- {
-  "q": "The sons quarrelled every day.",
-  "a": "T",
-  "why": "كان الأبناء يتخاصمون كل يوم.",
-  "alt": "The brothers argued all the time."
- },
- {
-  "q": "The father gave each son one stick first.",
-  "a": "F",
-  "why": "أعطاهم أولًا حزمة كاملة من العصي، ثم بعد ذلك أعطى كل ابن عصا واحدة.",
-  "alt": "The bundle came first, the single sticks later."
- },
- {
-  "q": "The sons could not break the bundle of sticks.",
-  "a": "T",
-  "why": "حاولوا مرارًا ولم يستطع أحد كسر الحزمة.",
-  "alt": "The whole bundle stayed unbroken."
- },
- {
-  "q": "The sons broke the single sticks easily.",
-  "a": "T",
-  "why": "بعد أن حلّ الأب الحزمة، كسر كل ابن عصاه في الحال.",
-  "alt": "One stick alone broke at once."
- },
- {
-  "q": "The father said his sons were strong when each one was alone.",
-  "a": "F",
-  "why": "قال الأب: معًا تكونون أقوياء، ووحدكم تكونون ضعفاء.",
-  "alt": "He said they were strong together, not alone."
- }
+{
+   "q": "An old man lived with his three sons.",
+   "a": "T",
+   "why": "عاش رجل عجوز مع أبنائه الثلاثة.",
+   "alt": "The father had three sons."
+  },
+{
+   "q": "The sons quarrelled every day.",
+   "a": "T",
+   "why": "كان الأبناء يتخاصمون كل يوم.",
+   "alt": "The brothers argued all the time."
+  },
+{
+   "q": "The father gave each son one stick first.",
+   "a": "F",
+   "why": "أعطاهم أولًا حزمة كاملة من العصي، ثم بعد ذلك أعطى كل ابن عصا واحدة.",
+   "alt": "The bundle came first, the single sticks later."
+  },
+{
+   "q": "The sons could not break the bundle of sticks.",
+   "a": "T",
+   "why": "حاولوا مرارًا ولم يستطع أحد كسر الحزمة.",
+   "alt": "The whole bundle stayed unbroken."
+  },
+{
+   "q": "The sons broke the single sticks easily.",
+   "a": "T",
+   "why": "بعد أن حلّ الأب الحزمة، كسر كل ابن عصاه في الحال.",
+   "alt": "One stick alone broke at once."
+  },
+{
+   "q": "The father said his sons were strong when each one was alone.",
+   "a": "F",
+   "why": "قال الأب: معًا تكونون أقوياء، ووحدكم تكونون ضعفاء.",
+   "alt": "He said they were strong together, not alone."
+  },
+{
+   "q": "The father was a farmer with a big field.",
+   "a": "N",
+   "why": "القصة تقول إن الرجل عجوز، ولا تذكر عمله ولا حقله.",
+   "alt": ""
+  },
+{
+   "q": "The sons lived in a town.",
+   "a": "N",
+   "why": "القصة لا تقول أين عاش الأبناء.",
+   "alt": ""
+  },
+{
+   "q": "The mother watched them from the door.",
+   "a": "N",
+   "why": "القصة لا تذكر الأم.",
+   "alt": ""
+  },
+{
+   "q": "The sons broke the bundle together.",
+   "a": "F",
+   "why": "لم يستطع أحد كسر الحزمة، ولو حاولوا جميعًا.",
+   "alt": "The bundle stayed whole."
+  }
 ]

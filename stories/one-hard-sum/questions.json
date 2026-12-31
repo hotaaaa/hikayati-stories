@@ -1,50 +1,62 @@
 [
- {
-  "q": "Sam was stuck on one sum in his notebook.",
-  "a": "T",
-  "why": "كانت مسألة واحدة في دفتره لا تخرج صحيحة.",
-  "alt": "One sum would not come out right."
- },
- {
-  "q": "Sam's mother solved the sum for him.",
-  "a": "F",
-  "why": "قالت إنها لم تحلّها عنه، فالفضل له وحده.",
-  "alt": "She did not solve it for him."
- },
- {
-  "q": "Mother told Sam to keep sitting at the table until the sum was done.",
-  "a": "F",
-  "why": "طلبت منه أن يقوم ويمشي إلى النافذة ليأخذ نفسًا من الهواء.",
-  "alt": "She sent him to the window first."
- },
- {
-  "q": "Sam drank a cup of water before he tried the sum again.",
-  "a": "T",
-  "why": "سكبت له أمه كوب ماء وشرب قبل أن يعود إلى الصفحة.",
-  "alt": "He drank water first."
- },
- {
-  "q": "Sam got the right answer on his first try.",
-  "a": "F",
-  "why": "قال إنه حاول خمس مرات قبل أن تنجح.",
-  "alt": "He tried five times."
- },
- {
-  "q": "Sam worked out the answer himself.",
-  "a": "T",
-  "why": "وجدها بنفسه، وقالت له أمه إنه سيتذكرها غدًا.",
-  "alt": "He found it himself."
- },
- {
-  "q": "At dinner Sam explained the trick to his mother.",
-  "a": "T",
-  "why": "شرح لها الحيلة وشوكته في الهواء.",
-  "alt": "He explained it at dinner."
- },
- {
-  "q": "Mother said she already knew that trick.",
-  "a": "F",
-  "why": "طلبت منه أن يعلّمها إياها غدًا لأنها لم تتعلمها قط.",
-  "alt": "She had never learned it."
- }
+{
+   "q": "Sam was stuck on one sum in his notebook.",
+   "a": "T",
+   "why": "كانت مسألة واحدة في دفتره لا تخرج صحيحة.",
+   "alt": "One sum would not come out right."
+  },
+{
+   "q": "Sam's mother solved the sum for him.",
+   "a": "F",
+   "why": "قالت إنها لم تحلّها عنه، فالفضل له وحده.",
+   "alt": "She did not solve it for him."
+  },
+{
+   "q": "Mother told Sam to keep sitting at the table until the sum was done.",
+   "a": "F",
+   "why": "طلبت منه أن يقوم ويمشي إلى النافذة ليأخذ نفسًا من الهواء.",
+   "alt": "She sent him to the window first."
+  },
+{
+   "q": "Sam drank a cup of water before he tried the sum again.",
+   "a": "T",
+   "why": "سكبت له أمه كوب ماء وشرب قبل أن يعود إلى الصفحة.",
+   "alt": "He drank water first."
+  },
+{
+   "q": "Sam got the right answer on his first try.",
+   "a": "F",
+   "why": "قال إنه حاول خمس مرات قبل أن تنجح.",
+   "alt": "He tried five times."
+  },
+{
+   "q": "Sam worked out the answer himself.",
+   "a": "T",
+   "why": "وجدها بنفسه، وقالت له أمه إنه سيتذكرها غدًا.",
+   "alt": "He found it himself."
+  },
+{
+   "q": "At dinner Sam explained the trick to his mother.",
+   "a": "T",
+   "why": "شرح لها الحيلة وشوكته في الهواء.",
+   "alt": "He explained it at dinner."
+  },
+{
+   "q": "Mother said she already knew that trick.",
+   "a": "F",
+   "why": "طلبت منه أن يعلّمها إياها غدًا لأنها لم تتعلمها قط.",
+   "alt": "She had never learned it."
+  },
+{
+   "q": "Sam's father helped with the sum.",
+   "a": "N",
+   "why": "القصة لا تذكر الأب.",
+   "alt": ""
+  },
+{
+   "q": "Sam's teacher asked about the sum the next day.",
+   "a": "N",
+   "why": "القصة لا تذكر المعلم ولا اليوم التالي.",
+   "alt": ""
+  }
 ]

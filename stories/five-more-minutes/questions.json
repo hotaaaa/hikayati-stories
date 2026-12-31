@@ -1,50 +1,62 @@
 [
- {
-  "q": "Sam was playing inside the house.",
-  "a": "F",
-  "why": "كان يلعب في الشارع أمام البيت.",
-  "alt": "He was playing in the street."
- },
- {
-  "q": "Mother said a car could come round the corner.",
-  "a": "T",
-  "why": "قالت: سيارة قد تأتي من ذلك المنعطف.",
-  "alt": "She warned him about the corner."
- },
- {
-  "q": "Sam told his mother that he pretended not to hear her.",
-  "a": "T",
-  "why": "قال إنه يسمعها لكنه يتظاهر بأنه لا يسمع.",
-  "alt": "He admitted it."
- },
- {
-  "q": "Mother took the ball and kept it for ever.",
-  "a": "F",
-  "why": "أخذتها لحظة ثم أعادتها بعد الاتفاق.",
-  "alt": "She gave it back."
- },
- {
-  "q": "They agreed that Sam would come in when the sun touched the roof.",
-  "a": "T",
-  "why": "هذا كان الاتفاق، وقد دخل في ذلك الوقت.",
-  "alt": "That was the deal."
- },
- {
-  "q": "Sam came in only after his mother shouted at him.",
-  "a": "F",
-  "why": "دخل من أول مرة، قبل أن تنادي عليه.",
-  "alt": "He came the first time."
- },
- {
-  "q": "After dinner Mother played with Sam in the street.",
-  "a": "T",
-  "why": "وقفت معه وضربت الكرة.",
-  "alt": "She played with him."
- },
- {
-  "q": "Sam said his mother was better than the boys.",
-  "a": "T",
-  "why": "قال: أنت أفضل من الأولاد.",
-  "alt": "He said she was better."
- }
+{
+   "q": "Sam was playing inside the house.",
+   "a": "F",
+   "why": "كان يلعب في الشارع أمام البيت.",
+   "alt": "He was playing in the street."
+  },
+{
+   "q": "Mother said a car could come round the corner.",
+   "a": "T",
+   "why": "قالت: سيارة قد تأتي من ذلك المنعطف.",
+   "alt": "She warned him about the corner."
+  },
+{
+   "q": "Sam told his mother that he pretended not to hear her.",
+   "a": "T",
+   "why": "قال إنه يسمعها لكنه يتظاهر بأنه لا يسمع.",
+   "alt": "He admitted it."
+  },
+{
+   "q": "Mother took the ball and kept it for ever.",
+   "a": "F",
+   "why": "أخذتها لحظة ثم أعادتها بعد الاتفاق.",
+   "alt": "She gave it back."
+  },
+{
+   "q": "They agreed that Sam would come in when the sun touched the roof.",
+   "a": "T",
+   "why": "هذا كان الاتفاق، وقد دخل في ذلك الوقت.",
+   "alt": "That was the deal."
+  },
+{
+   "q": "Sam came in only after his mother shouted at him.",
+   "a": "F",
+   "why": "دخل من أول مرة، قبل أن تنادي عليه.",
+   "alt": "He came the first time."
+  },
+{
+   "q": "After dinner Mother played with Sam in the street.",
+   "a": "T",
+   "why": "وقفت معه وضربت الكرة.",
+   "alt": "She played with him."
+  },
+{
+   "q": "Sam said his mother was better than the boys.",
+   "a": "T",
+   "why": "قال: أنت أفضل من الأولاد.",
+   "alt": "He said she was better."
+  },
+{
+   "q": "Sam had two sisters.",
+   "a": "N",
+   "why": "القصة لا تذكر أي إخوة.",
+   "alt": ""
+  },
+{
+   "q": "The other boys went home before Sam did.",
+   "a": "N",
+   "why": "القصة لا تقول متى ذهب الأولاد الآخرون.",
+   "alt": ""
+  }
 ]

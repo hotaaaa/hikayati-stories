@@ -1,50 +1,62 @@
 [
- {
-  "q": "Sam went to the cupboard because he wanted the biscuits.",
-  "a": "T",
-  "why": "ذهب مباشرة إلى الخزانة لأنه يعرف أين تُحفظ البسكويت.",
-  "alt": "He wanted the biscuits."
- },
- {
-  "q": "Mother threw the biscuits in the bin.",
-  "a": "F",
-  "why": "وضعت العلبة على الرف الأعلى واتفقت معه على بسكويتة بعد العشاء.",
-  "alt": "She kept them on the top shelf."
- },
- {
-  "q": "Mother made a deal with Sam instead of arguing with him.",
-  "a": "T",
-  "why": "قالت إنها لن تتخاصم معه على بسكويتة واقترحت اتفاقًا.",
-  "alt": "She offered a deal."
- },
- {
-  "q": "Sam tasted the cucumber and found it cool and fresh.",
-  "a": "T",
-  "why": "عضّ الخيار ومضغه على مهل، وقال إنه ليس سيئًا كما ظن.",
-  "alt": "He said it was not as bad as he expected."
- },
- {
-  "q": "Sam got his biscuit because he finished everything on his plate.",
-  "a": "F",
-  "why": "توقف عندما شبع وترك قليلًا في الطبق، وما زالت البسكويتة تنتظره.",
-  "alt": "He left a little and still got it."
- },
- {
-  "q": "Sam asked for two biscuits the next day.",
-  "a": "T",
-  "why": "طلب أن يكون الاتفاق نفسه غدًا لكن ببسكويتتين.",
-  "alt": "He asked for two tomorrow."
- },
- {
-  "q": "Mother said sweet food is bad and Sam must never eat it.",
-  "a": "F",
-  "why": "قالت إن التفاح حلو أيضًا، فلسنا مضطرين لاختيار نوع واحد.",
-  "alt": "She said both can be part of the day."
- },
- {
-  "q": "After dinner Sam was still hungry.",
-  "a": "F",
-  "why": "قال إن معدته هادئة ولم يعد جائعًا.",
-  "alt": "He was not hungry any more."
- }
+{
+   "q": "Sam went to the cupboard because he wanted the biscuits.",
+   "a": "T",
+   "why": "ذهب مباشرة إلى الخزانة لأنه يعرف أين تُحفظ البسكويت.",
+   "alt": "He wanted the biscuits."
+  },
+{
+   "q": "Mother threw the biscuits in the bin.",
+   "a": "F",
+   "why": "وضعت العلبة على الرف الأعلى واتفقت معه على بسكويتة بعد العشاء.",
+   "alt": "She kept them on the top shelf."
+  },
+{
+   "q": "Mother made a deal with Sam instead of arguing with him.",
+   "a": "T",
+   "why": "قالت إنها لن تتخاصم معه على بسكويتة واقترحت اتفاقًا.",
+   "alt": "She offered a deal."
+  },
+{
+   "q": "Sam tasted the cucumber and found it cool and fresh.",
+   "a": "T",
+   "why": "عضّ الخيار ومضغه على مهل، وقال إنه ليس سيئًا كما ظن.",
+   "alt": "He said it was not as bad as he expected."
+  },
+{
+   "q": "Sam got his biscuit because he finished everything on his plate.",
+   "a": "F",
+   "why": "توقف عندما شبع وترك قليلًا في الطبق، وما زالت البسكويتة تنتظره.",
+   "alt": "He left a little and still got it."
+  },
+{
+   "q": "Sam asked for two biscuits the next day.",
+   "a": "T",
+   "why": "طلب أن يكون الاتفاق نفسه غدًا لكن ببسكويتتين.",
+   "alt": "He asked for two tomorrow."
+  },
+{
+   "q": "Mother said sweet food is bad and Sam must never eat it.",
+   "a": "F",
+   "why": "قالت إن التفاح حلو أيضًا، فلسنا مضطرين لاختيار نوع واحد.",
+   "alt": "She said both can be part of the day."
+  },
+{
+   "q": "After dinner Sam was still hungry.",
+   "a": "F",
+   "why": "قال إن معدته هادئة ولم يعد جائعًا.",
+   "alt": "He was not hungry any more."
+  },
+{
+   "q": "Sam's father was at work during dinner.",
+   "a": "N",
+   "why": "القصة لا تذكر الأب.",
+   "alt": ""
+  },
+{
+   "q": "The biscuits were chocolate.",
+   "a": "N",
+   "why": "القصة تقول بسكويت، ولا تحدد نوعه.",
+   "alt": ""
+  }
 ]

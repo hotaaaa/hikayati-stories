@@ -1,38 +1,62 @@
 [
- {
-  "q": "A poor farmer had a white goose.",
-  "a": "T",
-  "why": "كان لمزارع فقير إوزة بيضاء.",
-  "alt": "The farmer was poor and owned a white goose."
- },
- {
-  "q": "The goose laid a golden egg every day.",
-  "a": "T",
-  "why": "وضعت الإوزة بيضة ذهبية في أول صباح، ثم صارت تضع بيضة كل يوم.",
-  "alt": "There was one golden egg each day."
- },
- {
-  "q": "The farmer sold the golden eggs.",
-  "a": "T",
-  "why": "باع المزارع البيضة وحصل على مال كثير.",
-  "alt": "He sold them and got money."
- },
- {
-  "q": "The farmer was happy with one egg every day.",
-  "a": "F",
-  "why": "صار المزارع غنيًا لكنه أراد المزيد، فصاح في وجه الإوزة.",
-  "alt": "He wanted all the gold at once."
- },
- {
-  "q": "The goose flew away because the farmer shouted at her.",
-  "a": "T",
-  "why": "خافت الإوزة من صياح المزارع فطارت بعيدًا.",
-  "alt": "The shouting frightened her away."
- },
- {
-  "q": "The farmer became richer after the goose left.",
-  "a": "F",
-  "why": "لم يبق له بيض ولا ذهب، وصار فقيرًا مرة أخرى.",
-  "alt": "He lost everything."
- }
+{
+   "q": "A poor farmer had a white goose.",
+   "a": "T",
+   "why": "كان لمزارع فقير إوزة بيضاء.",
+   "alt": "The farmer was poor and owned a white goose."
+  },
+{
+   "q": "The goose laid a golden egg every day.",
+   "a": "T",
+   "why": "وضعت الإوزة بيضة ذهبية في أول صباح، ثم صارت تضع بيضة كل يوم.",
+   "alt": "There was one golden egg each day."
+  },
+{
+   "q": "The farmer sold the golden eggs.",
+   "a": "T",
+   "why": "باع المزارع البيضة وحصل على مال كثير.",
+   "alt": "He sold them and got money."
+  },
+{
+   "q": "The farmer was happy with one egg every day.",
+   "a": "F",
+   "why": "صار المزارع غنيًا لكنه أراد المزيد، فصاح في وجه الإوزة.",
+   "alt": "He wanted all the gold at once."
+  },
+{
+   "q": "The goose flew away because the farmer shouted at her.",
+   "a": "T",
+   "why": "خافت الإوزة من صياح المزارع فطارت بعيدًا.",
+   "alt": "The shouting frightened her away."
+  },
+{
+   "q": "The farmer became richer after the goose left.",
+   "a": "F",
+   "why": "لم يبق له بيض ولا ذهب، وصار فقيرًا مرة أخرى.",
+   "alt": "He lost everything."
+  },
+{
+   "q": "The farmer had a wife and children.",
+   "a": "N",
+   "why": "القصة لا تذكر عائلة المزارع.",
+   "alt": ""
+  },
+{
+   "q": "The goose ate corn in the yard.",
+   "a": "N",
+   "why": "القصة لا تقول ماذا كانت الإوزة تأكل.",
+   "alt": ""
+  },
+{
+   "q": "The farmer sold the eggs in the market.",
+   "a": "N",
+   "why": "القصة تقول إنه باع البيضة، ولا تذكر السوق.",
+   "alt": ""
+  },
+{
+   "q": "The goose came back the next day.",
+   "a": "F",
+   "why": "طارت الإوزة بعيدًا ولم تعد، وبقي المزارع بلا بيض ولا ذهب.",
+   "alt": "The goose never came back."
+  }
 ]

@@ -1,38 +1,62 @@
 [
- {
-  "q": "Two frogs lived in a small pond.",
-  "a": "T",
-  "why": "عاش ضفدعان في بركة صغيرة.",
-  "alt": "The frogs had a small pond."
- },
- {
-  "q": "The pond was hot and dry in summer.",
-  "a": "T",
-  "why": "في الصيف صارت البركة حارة وجافة، وقلّ ماؤها.",
-  "alt": "Summer dried the pond up."
- },
- {
-  "q": "The frogs found a deep well with cool water.",
-  "a": "T",
-  "why": "وجدا بئرًا عميقة وماءها بارد.",
-  "alt": "They found water in a well."
- },
- {
-  "q": "The frogs jumped into the well.",
-  "a": "F",
-  "why": "لم يقفزا؛ فكّر الضفدع الأول وقال: أنت على حق، فبقيا بعيدًا.",
-  "alt": "They did not jump in the end."
- },
- {
-  "q": "One frog said, Wait. What if the water goes away?",
-  "a": "T",
-  "why": "قال الضفدع الآخر: انتظر. ماذا لو ذهب الماء؟",
-  "alt": "One frog asked what would happen if the water dried up."
- },
- {
-  "q": "They stayed out and found a new pond.",
-  "a": "T",
-  "why": "بقيَا بعيدًا عن البئر ووجدا بركة جديدة.",
-  "alt": "In the end they found another pond."
- }
+{
+   "q": "Two frogs lived in a small pond.",
+   "a": "T",
+   "why": "عاش ضفدعان في بركة صغيرة.",
+   "alt": "The frogs had a small pond."
+  },
+{
+   "q": "The pond was hot and dry in summer.",
+   "a": "T",
+   "why": "في الصيف صارت البركة حارة وجافة، وقلّ ماؤها.",
+   "alt": "Summer dried the pond up."
+  },
+{
+   "q": "The frogs found a deep well with cool water.",
+   "a": "T",
+   "why": "وجدا بئرًا عميقة وماءها بارد.",
+   "alt": "They found water in a well."
+  },
+{
+   "q": "The frogs jumped into the well.",
+   "a": "F",
+   "why": "لم يقفزا؛ فكّر الضفدع الأول وقال: أنت على حق، فبقيا بعيدًا.",
+   "alt": "They did not jump in the end."
+  },
+{
+   "q": "One frog said, Wait. What if the water goes away?",
+   "a": "T",
+   "why": "قال الضفدع الآخر: انتظر. ماذا لو ذهب الماء؟",
+   "alt": "One frog asked what would happen if the water dried up."
+  },
+{
+   "q": "They stayed out and found a new pond.",
+   "a": "T",
+   "why": "بقيَا بعيدًا عن البئر ووجدا بركة جديدة.",
+   "alt": "In the end they found another pond."
+  },
+{
+   "q": "The frogs had lived in the pond for many years.",
+   "a": "N",
+   "why": "القصة لا تقول كم عاش الضفدعان في البركة.",
+   "alt": ""
+  },
+{
+   "q": "A bird told the frogs where to find water.",
+   "a": "N",
+   "why": "القصة لا تذكر أي طائر؛ الضفدعان بحثا بنفسيهما.",
+   "alt": ""
+  },
+{
+   "q": "The new pond was behind a hill.",
+   "a": "N",
+   "why": "القصة تقول إنهما وجدا بركة جديدة، ولا تقول أين.",
+   "alt": ""
+  },
+{
+   "q": "The frogs jumped into the well and stayed there.",
+   "a": "F",
+   "why": "لم يقفزا؛ فكّر الضفدع الأول ووافق على الانتظار، فبقيا خارج البئر.",
+   "alt": "They stayed out of the well."
+  }
 ]

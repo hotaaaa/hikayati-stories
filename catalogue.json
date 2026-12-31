@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "stories": [
     {
       "slug": "ugly-duckling",
@@ -10,7 +10,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/ugly-duckling/manifest.txt",
       "scenes": 12,
       "words": 25,
-      "version": 6
+      "version": 7
     },
     {
       "slug": "the-lion-and-the-mouse",
@@ -21,7 +21,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-lion-and-the-mouse/manifest.txt",
       "scenes": 12,
       "words": 20,
-      "version": 6
+      "version": 7
     },
     {
       "slug": "the-tortoise-and-the-hare",
@@ -32,7 +32,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-tortoise-and-the-hare/manifest.txt",
       "scenes": 12,
       "words": 24,
-      "version": 6
+      "version": 7
     },
     {
       "slug": "the-fox-and-the-grapes",
@@ -43,7 +43,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-fox-and-the-grapes/manifest.txt",
       "scenes": 6,
       "words": 7,
-      "version": 3
+      "version": 4
     },
     {
       "slug": "the-thirsty-crow",
@@ -54,7 +54,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-thirsty-crow/manifest.txt",
       "scenes": 6,
       "words": 7,
-      "version": 3
+      "version": 4
     },
     {
       "slug": "the-dog-and-his-shadow",
@@ -65,7 +65,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-dog-and-his-shadow/manifest.txt",
       "scenes": 6,
       "words": 8,
-      "version": 2
+      "version": 3
     },
     {
       "slug": "the-two-goats",
@@ -76,7 +76,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-two-goats/manifest.txt",
       "scenes": 6,
       "words": 8,
-      "version": 3
+      "version": 4
     },
     {
       "slug": "the-fox-and-the-crow",
@@ -87,7 +87,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-fox-and-the-crow/manifest.txt",
       "scenes": 6,
       "words": 8,
-      "version": 3
+      "version": 4
     },
     {
       "slug": "the-ant-and-the-dove",
@@ -98,7 +98,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-ant-and-the-dove/manifest.txt",
       "scenes": 7,
       "words": 8,
-      "version": 3
+      "version": 4
     },
     {
       "slug": "the-fox-and-the-stork",
@@ -109,7 +109,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-fox-and-the-stork/manifest.txt",
       "scenes": 6,
       "words": 8,
-      "version": 2
+      "version": 3
     },
     {
       "slug": "the-wind-and-the-sun",
@@ -120,7 +120,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-wind-and-the-sun/manifest.txt",
       "scenes": 6,
       "words": 8,
-      "version": 2
+      "version": 3
     },
     {
       "slug": "the-town-mouse-and-the-country-mouse",
@@ -131,7 +131,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-town-mouse-and-the-country-mouse/manifest.txt",
       "scenes": 6,
       "words": 8,
-      "version": 3
+      "version": 4
     },
     {
       "slug": "the-ant-and-the-grasshopper",
@@ -142,7 +142,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-ant-and-the-grasshopper/manifest.txt",
       "scenes": 6,
       "words": 8,
-      "version": 2
+      "version": 3
     },
     {
       "slug": "the-fox-and-the-lion",
@@ -153,7 +153,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-fox-and-the-lion/manifest.txt",
       "scenes": 8,
       "words": 9,
-      "version": 3
+      "version": 4
     },
     {
       "slug": "belling-the-cat",
@@ -164,7 +164,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/belling-the-cat/manifest.txt",
       "scenes": 8,
       "words": 9,
-      "version": 3
+      "version": 4
     },
     {
       "slug": "the-peacock-and-the-crane",
@@ -175,7 +175,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-peacock-and-the-crane/manifest.txt",
       "scenes": 8,
       "words": 10,
-      "version": 2
+      "version": 3
     },
     {
       "slug": "the-two-frogs-and-the-well",
@@ -186,7 +186,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-two-frogs-and-the-well/manifest.txt",
       "scenes": 8,
       "words": 10,
-      "version": 3
+      "version": 4
     },
     {
       "slug": "the-little-red-hen",
@@ -197,7 +197,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-little-red-hen/manifest.txt",
       "scenes": 8,
       "words": 10,
-      "version": 2
+      "version": 3
     },
     {
       "slug": "the-bear-and-the-bees",
@@ -208,7 +208,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-bear-and-the-bees/manifest.txt",
       "scenes": 8,
       "words": 10,
-      "version": 2
+      "version": 3
     },
     {
       "slug": "the-goose-that-laid-the-golden-eggs",
@@ -219,7 +219,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-goose-that-laid-the-golden-eggs/manifest.txt",
       "scenes": 8,
       "words": 10,
-      "version": 3
+      "version": 4
     },
     {
       "slug": "the-wolf-in-sheeps-clothing",
@@ -230,7 +230,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-wolf-in-sheeps-clothing/manifest.txt",
       "scenes": 8,
       "words": 10,
-      "version": 3
+      "version": 4
     },
     {
       "slug": "the-bundle-of-sticks",
@@ -241,7 +241,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-bundle-of-sticks/manifest.txt",
       "scenes": 10,
       "words": 10,
-      "version": 3
+      "version": 4
     },
     {
       "slug": "the-milkmaid-and-her-pail",
@@ -252,7 +252,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-milkmaid-and-her-pail/manifest.txt",
       "scenes": 10,
       "words": 12,
-      "version": 4
+      "version": 5
     },
     {
       "slug": "the-hares-and-the-frogs",
@@ -263,7 +263,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-hares-and-the-frogs/manifest.txt",
       "scenes": 10,
       "words": 12,
-      "version": 3
+      "version": 4
     },
     {
       "slug": "the-golden-axe",
@@ -274,7 +274,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-golden-axe/manifest.txt",
       "scenes": 10,
       "words": 12,
-      "version": 2
+      "version": 3
     },
     {
       "slug": "the-donkey-and-the-load-of-salt",
@@ -285,7 +285,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-donkey-and-the-load-of-salt/manifest.txt",
       "scenes": 10,
       "words": 12,
-      "version": 2
+      "version": 3
     },
     {
       "slug": "the-fox-and-the-cat",
@@ -296,7 +296,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-fox-and-the-cat/manifest.txt",
       "scenes": 10,
       "words": 9,
-      "version": 2
+      "version": 3
     },
     {
       "slug": "the-boy-who-cried-wolf",
@@ -307,7 +307,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-boy-who-cried-wolf/manifest.txt",
       "scenes": 10,
       "words": 11,
-      "version": 2
+      "version": 3
     },
     {
       "slug": "the-oak-and-the-reed",
@@ -318,7 +318,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-oak-and-the-reed/manifest.txt",
       "scenes": 10,
       "words": 12,
-      "version": 2
+      "version": 3
     },
     {
       "slug": "the-crow-and-the-pitcher",
@@ -329,7 +329,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-crow-and-the-pitcher/manifest.txt",
       "scenes": 10,
       "words": 11,
-      "version": 2
+      "version": 3
     },
     {
       "slug": "the-fox-and-the-goat",
@@ -340,7 +340,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-fox-and-the-goat/manifest.txt",
       "scenes": 10,
       "words": 12,
-      "version": 2
+      "version": 3
     },
     {
       "slug": "the-ass-in-the-lions-skin",
@@ -351,7 +351,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-ass-in-the-lions-skin/manifest.txt",
       "scenes": 12,
       "words": 14,
-      "version": 2
+      "version": 3
     },
     {
       "slug": "the-fox-without-a-tail",
@@ -362,7 +362,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-fox-without-a-tail/manifest.txt",
       "scenes": 12,
       "words": 13,
-      "version": 2
+      "version": 3
     },
     {
       "slug": "the-stag-at-the-pool",
@@ -373,7 +373,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-stag-at-the-pool/manifest.txt",
       "scenes": 12,
       "words": 14,
-      "version": 2
+      "version": 3
     },
     {
       "slug": "the-dog-in-the-manger",
@@ -384,7 +384,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-dog-in-the-manger/manifest.txt",
       "scenes": 12,
       "words": 14,
-      "version": 2
+      "version": 3
     },
     {
       "slug": "the-vain-jackdaw",
@@ -395,7 +395,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-vain-jackdaw/manifest.txt",
       "scenes": 12,
       "words": 15,
-      "version": 2
+      "version": 3
     },
     {
       "slug": "the-frogs-who-wanted-a-king",
@@ -406,7 +406,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-frogs-who-wanted-a-king/manifest.txt",
       "scenes": 12,
       "words": 15,
-      "version": 3
+      "version": 4
     },
     {
       "slug": "the-monkey-and-the-two-cats",
@@ -417,7 +417,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-monkey-and-the-two-cats/manifest.txt",
       "scenes": 12,
       "words": 18,
-      "version": 2
+      "version": 3
     },
     {
       "slug": "the-boy-and-the-nuts",
@@ -428,7 +428,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-boy-and-the-nuts/manifest.txt",
       "scenes": 12,
       "words": 18,
-      "version": 2
+      "version": 3
     },
     {
       "slug": "stone-soup",
@@ -439,7 +439,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/stone-soup/manifest.txt",
       "scenes": 12,
       "words": 20,
-      "version": 2
+      "version": 3
     },
     {
       "slug": "the-bear-and-the-two-travellers",
@@ -450,7 +450,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-bear-and-the-two-travellers/manifest.txt",
       "scenes": 12,
       "words": 18,
-      "version": 3
+      "version": 4
     },
     {
       "slug": "the-miller-his-son-and-the-donkey",
@@ -461,7 +461,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-miller-his-son-and-the-donkey/manifest.txt",
       "scenes": 12,
       "words": 18,
-      "version": 2
+      "version": 3
     },
     {
       "slug": "the-ass-and-his-shadow",
@@ -472,7 +472,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-ass-and-his-shadow/manifest.txt",
       "scenes": 12,
       "words": 18,
-      "version": 2
+      "version": 3
     },
     {
       "slug": "the-horse-and-the-donkey",
@@ -483,7 +483,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-horse-and-the-donkey/manifest.txt",
       "scenes": 12,
       "words": 18,
-      "version": 2
+      "version": 3
     },
     {
       "slug": "five-more-minutes",
@@ -494,7 +494,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/five-more-minutes/manifest.txt",
       "scenes": 12,
       "words": 18,
-      "version": 2
+      "version": 3
     },
     {
       "slug": "the-last-level",
@@ -505,7 +505,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-last-level/manifest.txt",
       "scenes": 12,
       "words": 14,
-      "version": 2
+      "version": 3
     },
     {
       "slug": "one-hard-sum",
@@ -516,7 +516,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/one-hard-sum/manifest.txt",
       "scenes": 12,
       "words": 13,
-      "version": 2
+      "version": 3
     },
     {
       "slug": "the-sweet-deal",
@@ -527,7 +527,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/hotaaaa/hikayati-stories/main/stories/the-sweet-deal/manifest.txt",
       "scenes": 12,
       "words": 9,
-      "version": 1
+      "version": 2
     }
   ]
 }

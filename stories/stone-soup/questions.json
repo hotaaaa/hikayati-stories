@@ -1,50 +1,62 @@
 [
- {
-  "q": "The traveller arrived in the village in the evening, tired and hungry.",
-  "a": "T",
-  "why": "وصل المسافر عند الغروب وكان متعباً وجائعاً.",
-  "alt": "That is when he walked in."
- },
- {
-  "q": "The woman at the first door gave him bread and cheese.",
-  "a": "F",
-  "why": "قالت إن خزانتها فارغة، ولم تعطه شيئاً.",
-  "alt": "She said her cupboard was empty."
- },
- {
-  "q": "The traveller made a fire and put a pot of water on it.",
-  "a": "T",
-  "why": "ملأ قِدراً بالماء وأشعل تحتها النار.",
-  "alt": "That is how the soup began."
- },
- {
-  "q": "The traveller told the villagers the stone itself was the soup.",
-  "a": "F",
-  "why": "قال إن الحجر سيصنع أفضل حساء، ثم احتاج إلى الجزرة والبصل والبطاطس.",
-  "alt": "The stone was a trick to start the soup."
- },
- {
-  "q": "The girl brought two carrots because the traveller said a carrot would help.",
-  "a": "T",
-  "why": "رجعت إلى بيتها وعادت بجزّرتين.",
-  "alt": "She ran home for them."
- },
- {
-  "q": "Only the traveller ate the soup at the end.",
-  "a": "F",
-  "why": "أكل الجميع حتى فرغت القدر.",
-  "alt": "The whole village shared it."
- },
- {
-  "q": "The villagers brought food only after they saw the pot and smelled the soup.",
-  "a": "T",
-  "why": "لم يعطوه شيئاً في البداية، ثم أحضروا بعد أن رأوا القدر وشمّوا الرائحة.",
-  "alt": "First they said no, then they came with food."
- },
- {
-  "q": "The traveller kept his promise, and the stone made soup for the whole village.",
-  "a": "T",
-  "why": "أوفى بوعده، وصنع الحجر حساءً للقرية كلها.",
-  "alt": "He promised soup and he made it."
- }
+{
+   "q": "The traveller arrived in the village in the evening, tired and hungry.",
+   "a": "T",
+   "why": "وصل المسافر عند الغروب وكان متعباً وجائعاً.",
+   "alt": "That is when he walked in."
+  },
+{
+   "q": "The woman at the first door gave him bread and cheese.",
+   "a": "F",
+   "why": "قالت إن خزانتها فارغة، ولم تعطه شيئاً.",
+   "alt": "She said her cupboard was empty."
+  },
+{
+   "q": "The traveller made a fire and put a pot of water on it.",
+   "a": "T",
+   "why": "ملأ قِدراً بالماء وأشعل تحتها النار.",
+   "alt": "That is how the soup began."
+  },
+{
+   "q": "The traveller told the villagers the stone itself was the soup.",
+   "a": "F",
+   "why": "قال إن الحجر سيصنع أفضل حساء، ثم احتاج إلى الجزرة والبصل والبطاطس.",
+   "alt": "The stone was a trick to start the soup."
+  },
+{
+   "q": "The girl brought two carrots because the traveller said a carrot would help.",
+   "a": "T",
+   "why": "رجعت إلى بيتها وعادت بجزّرتين.",
+   "alt": "She ran home for them."
+  },
+{
+   "q": "Only the traveller ate the soup at the end.",
+   "a": "F",
+   "why": "أكل الجميع حتى فرغت القدر.",
+   "alt": "The whole village shared it."
+  },
+{
+   "q": "The villagers brought food only after they saw the pot and smelled the soup.",
+   "a": "T",
+   "why": "لم يعطوه شيئاً في البداية، ثم أحضروا بعد أن رأوا القدر وشمّوا الرائحة.",
+   "alt": "First they said no, then they came with food."
+  },
+{
+   "q": "The traveller kept his promise, and the stone made soup for the whole village.",
+   "a": "T",
+   "why": "أوفى بوعده، وصنع الحجر حساءً للقرية كلها.",
+   "alt": "He promised soup and he made it."
+  },
+{
+   "q": "The traveller had walked for three days before he reached the village.",
+   "a": "N",
+   "why": "القصة لا تقول كم مشى المسافر ولا منذ متى.",
+   "alt": ""
+  },
+{
+   "q": "The village had a well in the middle of the square.",
+   "a": "N",
+   "why": "القصة لا تصف القرية ولا تذكر بئرًا.",
+   "alt": ""
+  }
 ]

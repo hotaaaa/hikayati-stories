@@ -1,50 +1,62 @@
 [
- {
-  "q": "The two friends walked along a road through a town.",
-  "a": "F",
-  "why": "كانا يسيران على طريق في الغابة، لا في مدينة.",
-  "alt": "It was a forest, not a town."
- },
- {
-  "q": "Both friends climbed the same tall tree when the bear came.",
-  "a": "F",
-  "why": "صعد أحدهما الشجرة، وبقي الآخر على الأرض.",
-  "alt": "Only one of them climbed."
- },
- {
-  "q": "The bear stepped out of the bushes, and both friends stood very still.",
-  "a": "T",
-  "why": "خرج الدبّ من الشجيرات فوقف الصديقان ساكنين.",
-  "alt": "That is what they did."
- },
- {
-  "q": "One friend was high in a tree while the other lay on the ground.",
-  "a": "T",
-  "why": "صعد أحدهما الشجرة، واستلقى الآخر على الأرض.",
-  "alt": "Each of them did one of the two."
- },
- {
-  "q": "The bear bit the man who was lying on the ground.",
-  "a": "F",
-  "why": "دفع الدبّ أنفه إلى أذنه وشمّه، ثم ابتعد، ولم يعضّه.",
-  "alt": "It only sniffed him and left."
- },
- {
-  "q": "The bear pushed its nose against the man's ear and then walked away into the trees.",
-  "a": "T",
-  "why": "دفع أنفه إلى أذنه، ثم ابتعد ومشى بين الأشجار.",
-  "alt": "First the nose, then it left."
- },
- {
-  "q": "The friend who had climbed the tree asked what the bear had whispered.",
-  "a": "T",
-  "why": "نزل من الشجرة وسأل عمّا همس به الدبّ.",
-  "alt": "He wanted to know what it said."
- },
- {
-  "q": "The man said the bear had told him to choose a friend who stays when trouble comes.",
-  "a": "T",
-  "why": "قال إن الدبّ أوصاه أن يختار صديقاً يبقى، لا صديقاً يهرب.",
-  "alt": "That was the lesson of the road."
- }
+{
+   "q": "The two friends walked along a road through a town.",
+   "a": "F",
+   "why": "كانا يسيران على طريق في الغابة، لا في مدينة.",
+   "alt": "It was a forest, not a town."
+  },
+{
+   "q": "Both friends climbed the same tall tree when the bear came.",
+   "a": "F",
+   "why": "صعد أحدهما الشجرة، وبقي الآخر على الأرض.",
+   "alt": "Only one of them climbed."
+  },
+{
+   "q": "The bear stepped out of the bushes, and both friends stood very still.",
+   "a": "T",
+   "why": "خرج الدبّ من الشجيرات فوقف الصديقان ساكنين.",
+   "alt": "That is what they did."
+  },
+{
+   "q": "One friend was high in a tree while the other lay on the ground.",
+   "a": "T",
+   "why": "صعد أحدهما الشجرة، واستلقى الآخر على الأرض.",
+   "alt": "Each of them did one of the two."
+  },
+{
+   "q": "The bear bit the man who was lying on the ground.",
+   "a": "F",
+   "why": "دفع الدبّ أنفه إلى أذنه وشمّه، ثم ابتعد، ولم يعضّه.",
+   "alt": "It only sniffed him and left."
+  },
+{
+   "q": "The bear pushed its nose against the man's ear and then walked away into the trees.",
+   "a": "T",
+   "why": "دفع أنفه إلى أذنه، ثم ابتعد ومشى بين الأشجار.",
+   "alt": "First the nose, then it left."
+  },
+{
+   "q": "The friend who had climbed the tree asked what the bear had whispered.",
+   "a": "T",
+   "why": "نزل من الشجرة وسأل عمّا همس به الدبّ.",
+   "alt": "He wanted to know what it said."
+  },
+{
+   "q": "The man said the bear had told him to choose a friend who stays when trouble comes.",
+   "a": "T",
+   "why": "قال إن الدبّ أوصاه أن يختار صديقاً يبقى، لا صديقاً يهرب.",
+   "alt": "That was the lesson of the road."
+  },
+{
+   "q": "The two friends had walked together for many years.",
+   "a": "N",
+   "why": "القصة لا تقول كم دامت صداقتهما.",
+   "alt": ""
+  },
+{
+   "q": "A hunter was watching from the trees.",
+   "a": "N",
+   "why": "القصة لا تذكر أي صياد.",
+   "alt": ""
+  }
 ]

@@ -1,32 +1,62 @@
 [
- {
-  "q": "Two goats walked to a bridge.",
-  "a": "T",
-  "why": "مشى العنزان إلى الجسر، وكان الجسر ضيقًا.",
-  "alt": "The two goats went to a bridge."
- },
- {
-  "q": "The bridge was wide.",
-  "a": "F",
-  "why": "كان الجسر ضيقًا، ولهذا لم يستطيعا المرور معًا.",
-  "alt": "The goats could walk across the bridge side by side."
- },
- {
-  "q": "One goat came from the left and one from the right.",
-  "a": "T",
-  "why": "جاء عنز من اليسار وجاء الآخر من اليمين، فالتقيا في الوسط.",
-  "alt": "The two goats came from opposite sides."
- },
- {
-  "q": "The goats went back and let the other pass.",
-  "a": "F",
-  "why": "لم يرد أحد أن يعود، فدفعا ودفعا حتى سقطا في الماء.",
-  "alt": "One goat stepped back to let the other pass."
- },
- {
-  "q": "Both goats fell in the water.",
-  "a": "T",
-  "why": "سقط العنزان في الماء، وكانا مبتلّين.",
-  "alt": "The two goats ended up in the water."
- }
+{
+   "q": "Two goats walked to a bridge.",
+   "a": "T",
+   "why": "مشى العنزان إلى الجسر، وكان الجسر ضيقًا.",
+   "alt": "The two goats went to a bridge."
+  },
+{
+   "q": "The bridge was wide.",
+   "a": "F",
+   "why": "كان الجسر ضيقًا، ولهذا لم يستطيعا المرور معًا.",
+   "alt": "The goats could walk across the bridge side by side."
+  },
+{
+   "q": "One goat came from the left and one from the right.",
+   "a": "T",
+   "why": "جاء عنز من اليسار وجاء الآخر من اليمين، فالتقيا في الوسط.",
+   "alt": "The two goats came from opposite sides."
+  },
+{
+   "q": "The goats went back and let the other pass.",
+   "a": "F",
+   "why": "لم يرد أحد أن يعود، فدفعا ودفعا حتى سقطا في الماء.",
+   "alt": "One goat stepped back to let the other pass."
+  },
+{
+   "q": "Both goats fell in the water.",
+   "a": "T",
+   "why": "سقط العنزان في الماء، وكانا مبتلّين.",
+   "alt": "The two goats ended up in the water."
+  },
+{
+   "q": "A farmer watched the goats from the bank.",
+   "a": "N",
+   "why": "القصة لا تذكر أي مزارع.",
+   "alt": ""
+  },
+{
+   "q": "Nobody wanted to go back.",
+   "a": "T",
+   "why": "التقيا في الوسط، ولم يرد أحد أن يعود.",
+   "alt": "Neither goat gave way."
+  },
+{
+   "q": "The goats carried bags of grass.",
+   "a": "N",
+   "why": "القصة لا تقول إن العنزين كانا يحملان شيئًا.",
+   "alt": ""
+  },
+{
+   "q": "The goats crossed the bridge safely.",
+   "a": "F",
+   "why": "دفع أحدهما الآخر فسقطا في الماء.",
+   "alt": "The goats fell in the water."
+  },
+{
+   "q": "The water was deep and cold.",
+   "a": "N",
+   "why": "القصة تقول إنهما وقعا في الماء، ولا تصف الماء.",
+   "alt": ""
+  }
 ]

@@ -1,32 +1,62 @@
 [
- {
-  "q": "The dog had a big bone.",
-  "a": "T",
-  "why": "كان مع الكلب عظمة كبيرة، وكان سعيدًا بها.",
-  "alt": "The dog was carrying a big bone."
- },
- {
-  "q": "The dog saw a dog in the water.",
-  "a": "T",
-  "why": "نظر الكلب إلى الماء، فرأى كلبًا هناك.",
-  "alt": "There was a dog in the water."
- },
- {
-  "q": "The dog in the water was a real dog.",
-  "a": "F",
-  "why": "لم يكن كلبًا حقيقيًّا، بل كان ظلّ الكلب نفسه في الماء.",
-  "alt": "A real dog was standing in the water."
- },
- {
-  "q": "The dog opened his mouth to take the other bone.",
-  "a": "T",
-  "why": "فتح الكلب فمه لأنه أراد عظمة الكلب الآخر.",
-  "alt": "The dog wanted the bone he saw in the water."
- },
- {
-  "q": "The dog walked home with two bones.",
-  "a": "F",
-  "why": "سقطت عظمته في الماء، فعاد إلى بيته جائعًا وليس معه شيء.",
-  "alt": "The dog came home with more bones than before."
- }
+{
+   "q": "The dog had a big bone.",
+   "a": "T",
+   "why": "كان مع الكلب عظمة كبيرة، وكان سعيدًا بها.",
+   "alt": "The dog was carrying a big bone."
+  },
+{
+   "q": "The dog saw a dog in the water.",
+   "a": "T",
+   "why": "نظر الكلب إلى الماء، فرأى كلبًا هناك.",
+   "alt": "There was a dog in the water."
+  },
+{
+   "q": "The dog in the water was a real dog.",
+   "a": "F",
+   "why": "لم يكن كلبًا حقيقيًّا، بل كان ظلّ الكلب نفسه في الماء.",
+   "alt": "A real dog was standing in the water."
+  },
+{
+   "q": "The dog opened his mouth to take the other bone.",
+   "a": "T",
+   "why": "فتح الكلب فمه لأنه أراد عظمة الكلب الآخر.",
+   "alt": "The dog wanted the bone he saw in the water."
+  },
+{
+   "q": "The dog walked home with two bones.",
+   "a": "F",
+   "why": "سقطت عظمته في الماء، فعاد إلى بيته جائعًا وليس معه شيء.",
+   "alt": "The dog came home with more bones than before."
+  },
+{
+   "q": "The water was cold that morning.",
+   "a": "N",
+   "why": "القصة لا تصف الماء ولا حرارته.",
+   "alt": ""
+  },
+{
+   "q": "The dog's own bone fell in the water.",
+   "a": "T",
+   "why": "فتح الكلب فمه فسقطت عظمته في الماء وضاعت.",
+   "alt": "The dog lost his bone in the water."
+  },
+{
+   "q": "A boy called the dog from the road.",
+   "a": "N",
+   "why": "لا يظهر في القصة أي ولد.",
+   "alt": ""
+  },
+{
+   "q": "The dog walked home happy.",
+   "a": "F",
+   "why": "عاد الكلب إلى بيته جائعًا وبلا عظمة.",
+   "alt": "The dog walked home hungry."
+  },
+{
+   "q": "The dog slept by the water after he walked.",
+   "a": "N",
+   "why": "القصة لا تذكر نوم الكلب.",
+   "alt": ""
+  }
 ]

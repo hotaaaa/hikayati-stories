@@ -1,32 +1,62 @@
 [
- {
-  "q": "It was summer, and the ant worked all day.",
-  "a": "T",
-  "why": "كان الصيف، وكانت النملة تعمل طوال اليوم.",
-  "alt": "The ant worked in the summer."
- },
- {
-  "q": "The grasshopper worked all summer.",
-  "a": "F",
-  "why": "الجرادة كانت تلعب طوال اليوم، ولم تعمل.",
-  "alt": "The grasshopper played all summer."
- },
- {
-  "q": "The grasshopper played in the grass.",
-  "a": "T",
-  "why": "جلست الجرادة في العشب تلعب، ودعت النملة إلى اللعب.",
-  "alt": "The grasshopper had fun in the grass."
- },
- {
-  "q": "In the winter the ant was hungry.",
-  "a": "F",
-  "why": "الجرادة هي التي كانت تشعر بالبرد والجوع في الشتاء، لا النملة.",
-  "alt": "The grasshopper was cold and hungry in winter."
- },
- {
-  "q": "The ant gave the grasshopper food.",
-  "a": "T",
-  "why": "أعطتها النملة طعامًا، وعملت هي أيضًا في الصيف التالي.",
-  "alt": "The ant helped the grasshopper."
- }
+{
+   "q": "It was summer, and the ant worked all day.",
+   "a": "T",
+   "why": "كان الصيف، وكانت النملة تعمل طوال اليوم.",
+   "alt": "The ant worked in the summer."
+  },
+{
+   "q": "The grasshopper worked all summer.",
+   "a": "F",
+   "why": "الجرادة كانت تلعب طوال اليوم، ولم تعمل.",
+   "alt": "The grasshopper played all summer."
+  },
+{
+   "q": "The grasshopper played in the grass.",
+   "a": "T",
+   "why": "جلست الجرادة في العشب تلعب، ودعت النملة إلى اللعب.",
+   "alt": "The grasshopper had fun in the grass."
+  },
+{
+   "q": "In the winter the ant was hungry.",
+   "a": "F",
+   "why": "الجرادة هي التي كانت تشعر بالبرد والجوع في الشتاء، لا النملة.",
+   "alt": "The grasshopper was cold and hungry in winter."
+  },
+{
+   "q": "The ant gave the grasshopper food.",
+   "a": "T",
+   "why": "أعطتها النملة طعامًا، وعملت هي أيضًا في الصيف التالي.",
+   "alt": "The ant helped the grasshopper."
+  },
+{
+   "q": "The ant had a little garden.",
+   "a": "N",
+   "why": "القصة لا تذكر أي حديقة؛ تقول فقط إن النملة كانت تعمل وتنقل الطعام إلى بيتها.",
+   "alt": ""
+  },
+{
+   "q": "The ant carried food to her home.",
+   "a": "T",
+   "why": "نقلت النملة الطعام إلى بيتها وعملت كل يوم.",
+   "alt": "The ant brought food home."
+  },
+{
+   "q": "The grasshopper sang a song for the ant.",
+   "a": "N",
+   "why": "القصة لا تذكر غناءً؛ الجرادة دعت النملة إلى اللعب فقط.",
+   "alt": ""
+  },
+{
+   "q": "The grasshopper helped the ant in the summer.",
+   "a": "F",
+   "why": "الجرادة لعبت طوال الصيف، والنملة وحدها هي التي عملت.",
+   "alt": "The ant worked alone."
+  },
+{
+   "q": "The ant kept her food under a big stone.",
+   "a": "N",
+   "why": "القصة لا تقول أين خزنت النملة طعامها.",
+   "alt": ""
+  }
 ]

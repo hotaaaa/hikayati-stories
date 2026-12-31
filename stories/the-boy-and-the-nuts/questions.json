@@ -1,50 +1,62 @@
 [
- {
-  "q": "The boy found a jar full of nuts on the kitchen table.",
-  "a": "T",
-  "why": "وجد الصبي جرة مليئة بالمكسرات على الطاولة.",
-  "alt": "That is where the nuts were."
- },
- {
-  "q": "The jar had a wide neck, so the boy's hand came out easily.",
-  "a": "F",
-  "why": "كان عنق الجرة ضيقاً، فعلقَت قبضته.",
-  "alt": "The neck was narrow, and his fist stuck."
- },
- {
-  "q": "The boy put his hand into the jar and closed it around the nuts.",
-  "a": "T",
-  "why": "أدخل يده في الجرة وقبض على المكسرات.",
-  "alt": "He grabbed as many as he could."
- },
- {
-  "q": "The boy called his mother because he was hungry.",
-  "a": "F",
-  "why": "نادى أمه لأن يده علقت، لا لأنه كان جائعاً.",
-  "alt": "He called her because his hand was stuck."
- },
- {
-  "q": "His mother told him to let go of the nuts.",
-  "a": "T",
-  "why": "قالت له: «أفلت المكسرات، فتخرج يدك بسهولة».",
-  "alt": "She told him to open his hand."
- },
- {
-  "q": "The boy let go at once, the first time she asked.",
-  "a": "F",
-  "why": "هزّ رأسه أولاً، ولم يفلت إلا بعد أن شدّ مرة أخرى.",
-  "alt": "He held on until he had tried once more."
- },
- {
-  "q": "In the end he got his hand out, but with only a few nuts left.",
-  "a": "T",
-  "why": "خرجت يده وبقيت مكسرات قليلة في راحته.",
-  "alt": "He lost most of the nuts to get free."
- },
- {
-  "q": "The boy was glad in the end, because a few nuts in his hand were better than a full fist he could not free.",
-  "a": "T",
-  "why": "ابتسم لأنه فهم أن من يمسك أقل يحتفظ بأكثر.",
-  "alt": "Holding less let him keep more."
- }
+{
+   "q": "The boy found a jar full of nuts on the kitchen table.",
+   "a": "T",
+   "why": "وجد الصبي جرة مليئة بالمكسرات على الطاولة.",
+   "alt": "That is where the nuts were."
+  },
+{
+   "q": "The jar had a wide neck, so the boy's hand came out easily.",
+   "a": "F",
+   "why": "كان عنق الجرة ضيقاً، فعلقَت قبضته.",
+   "alt": "The neck was narrow, and his fist stuck."
+  },
+{
+   "q": "The boy put his hand into the jar and closed it around the nuts.",
+   "a": "T",
+   "why": "أدخل يده في الجرة وقبض على المكسرات.",
+   "alt": "He grabbed as many as he could."
+  },
+{
+   "q": "The boy called his mother because he was hungry.",
+   "a": "F",
+   "why": "نادى أمه لأن يده علقت، لا لأنه كان جائعاً.",
+   "alt": "He called her because his hand was stuck."
+  },
+{
+   "q": "His mother told him to let go of the nuts.",
+   "a": "T",
+   "why": "قالت له: «أفلت المكسرات، فتخرج يدك بسهولة».",
+   "alt": "She told him to open his hand."
+  },
+{
+   "q": "The boy let go at once, the first time she asked.",
+   "a": "F",
+   "why": "هزّ رأسه أولاً، ولم يفلت إلا بعد أن شدّ مرة أخرى.",
+   "alt": "He held on until he had tried once more."
+  },
+{
+   "q": "In the end he got his hand out, but with only a few nuts left.",
+   "a": "T",
+   "why": "خرجت يده وبقيت مكسرات قليلة في راحته.",
+   "alt": "He lost most of the nuts to get free."
+  },
+{
+   "q": "The boy was glad in the end, because a few nuts in his hand were better than a full fist he could not free.",
+   "a": "T",
+   "why": "ابتسم لأنه فهم أن من يمسك أقل يحتفظ بأكثر.",
+   "alt": "Holding less let him keep more."
+  },
+{
+   "q": "The nuts were almonds.",
+   "a": "N",
+   "why": "القصة تقول مكسرات، ولا تحدد نوعها.",
+   "alt": ""
+  },
+{
+   "q": "The boy's father was in the next room.",
+   "a": "N",
+   "why": "القصة لا تذكر الأب.",
+   "alt": ""
+  }
 ]

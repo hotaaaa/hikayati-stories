@@ -1,38 +1,62 @@
 [
- {
-  "q": "A poor woodcutter worked beside a deep river.",
-  "a": "T",
-  "why": "عمل حطّاب فقير بجانب نهر عميق.",
-  "alt": "He worked by a river."
- },
- {
-  "q": "His axe fell into the water.",
-  "a": "T",
-  "why": "انزلقت الفأس من يده وسقطت في الماء.",
-  "alt": "The axe was lost in the river."
- },
- {
-  "q": "The spirit showed him his own axe first.",
-  "a": "F",
-  "why": "أرته أولًا فأسًا من فضة، ثم فأسًا من ذهب، ثم فأسه الحديدية.",
-  "alt": "The silver and the golden axes came first."
- },
- {
-  "q": "The woodcutter said the silver axe was not his.",
-  "a": "T",
-  "why": "قال: لا، ليست هذه فأسى.",
-  "alt": "He refused the silver axe."
- },
- {
-  "q": "The spirit gave him all three axes.",
-  "a": "T",
-  "why": "أعطته الفؤوس الثلاثة لأنه كان صادقًا.",
-  "alt": "He went home with three axes."
- },
- {
-  "q": "The woodcutter kept the golden axe because it was worth more.",
-  "a": "F",
-  "why": "رفض الفأس الذهبية وقال إنها ليست له، فأعطته الروح الفؤوس الثلاثة بعد ذلك.",
-  "alt": "He said the golden axe was not his."
- }
+{
+   "q": "A poor woodcutter worked beside a deep river.",
+   "a": "T",
+   "why": "عمل حطّاب فقير بجانب نهر عميق.",
+   "alt": "He worked by a river."
+  },
+{
+   "q": "His axe fell into the water.",
+   "a": "T",
+   "why": "انزلقت الفأس من يده وسقطت في الماء.",
+   "alt": "The axe was lost in the river."
+  },
+{
+   "q": "The spirit showed him his own axe first.",
+   "a": "F",
+   "why": "أرته أولًا فأسًا من فضة، ثم فأسًا من ذهب، ثم فأسه الحديدية.",
+   "alt": "The silver and the golden axes came first."
+  },
+{
+   "q": "The woodcutter said the silver axe was not his.",
+   "a": "T",
+   "why": "قال: لا، ليست هذه فأسى.",
+   "alt": "He refused the silver axe."
+  },
+{
+   "q": "The spirit gave him all three axes.",
+   "a": "T",
+   "why": "أعطته الفؤوس الثلاثة لأنه كان صادقًا.",
+   "alt": "He went home with three axes."
+  },
+{
+   "q": "The woodcutter kept the golden axe because it was worth more.",
+   "a": "F",
+   "why": "رفض الفأس الذهبية وقال إنها ليست له، فأعطته الروح الفؤوس الثلاثة بعد ذلك.",
+   "alt": "He said the golden axe was not his."
+  },
+{
+   "q": "The woodcutter had a wife and children.",
+   "a": "N",
+   "why": "القصة لا تذكر عائلة الحطّاب.",
+   "alt": ""
+  },
+{
+   "q": "The river was cold that day.",
+   "a": "N",
+   "why": "القصة تقول إن النهر عميق، ولا تصف الماء.",
+   "alt": ""
+  },
+{
+   "q": "The spirit lived in a cave under the water.",
+   "a": "N",
+   "why": "القصة لا تقول أين تعيش الروح.",
+   "alt": ""
+  },
+{
+   "q": "The woodcutter took the golden axe home and hid it.",
+   "a": "F",
+   "why": "رفض الفأس الذهبية أيضًا، فأعطته الروح الفؤوس الثلاثة لأنه كان صادقًا.",
+   "alt": "He told the truth about every axe."
+  }
 ]

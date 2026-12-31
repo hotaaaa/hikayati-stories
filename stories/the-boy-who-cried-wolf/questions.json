@@ -1,38 +1,62 @@
 [
- {
-  "q": "A shepherd boy kept his sheep on a hill.",
-  "a": "T",
-  "why": "كان صبي يرعى غنمه على التل.",
-  "alt": "The boy and his sheep were up on the hill."
- },
- {
-  "q": "The boy shouted Wolf when there was no wolf.",
-  "a": "T",
-  "why": "صرخ الصبي «الذئب!» ولم يكن هناك ذئب.",
-  "alt": "He called for help as a joke."
- },
- {
-  "q": "The people of the village stayed at home the first time.",
-  "a": "F",
-  "why": "أسرع أهل القرية إلى التل في المرة الأولى.",
-  "alt": "They came running the first time."
- },
- {
-  "q": "The villagers came again the second time the boy shouted.",
-  "a": "T",
-  "why": "صرخ مرة أخرى، فجاؤوا مرة أخرى.",
-  "alt": "They believed him twice."
- },
- {
-  "q": "When the real wolf came, the villagers ran to help at once.",
-  "a": "F",
-  "why": "ظن أهل القرية أنها حيلة أخرى، فلم يأت أحد.",
-  "alt": "Nobody came when the wolf was real."
- },
- {
-  "q": "The boy learned that lies make people stop believing him.",
-  "a": "T",
-  "why": "تعلم الصبي أن الكذب يجعل الناس لا يصدقونه.",
-  "alt": "Nobody trusted his shouting after the tricks."
- }
+{
+   "q": "A shepherd boy kept his sheep on a hill.",
+   "a": "T",
+   "why": "كان صبي يرعى غنمه على التل.",
+   "alt": "The boy and his sheep were up on the hill."
+  },
+{
+   "q": "The boy shouted Wolf when there was no wolf.",
+   "a": "T",
+   "why": "صرخ الصبي «الذئب!» ولم يكن هناك ذئب.",
+   "alt": "He called for help as a joke."
+  },
+{
+   "q": "The people of the village stayed at home the first time.",
+   "a": "F",
+   "why": "أسرع أهل القرية إلى التل في المرة الأولى.",
+   "alt": "They came running the first time."
+  },
+{
+   "q": "The villagers came again the second time the boy shouted.",
+   "a": "T",
+   "why": "صرخ مرة أخرى، فجاؤوا مرة أخرى.",
+   "alt": "They believed him twice."
+  },
+{
+   "q": "When the real wolf came, the villagers ran to help at once.",
+   "a": "F",
+   "why": "ظن أهل القرية أنها حيلة أخرى، فلم يأت أحد.",
+   "alt": "Nobody came when the wolf was real."
+  },
+{
+   "q": "The boy learned that lies make people stop believing him.",
+   "a": "T",
+   "why": "تعلم الصبي أن الكذب يجعل الناس لا يصدقونه.",
+   "alt": "Nobody trusted his shouting after the tricks."
+  },
+{
+   "q": "The boy had a dog with him on the hill.",
+   "a": "N",
+   "why": "القصة لا تذكر كلبًا مع الصبي.",
+   "alt": ""
+  },
+{
+   "q": "The village had a church with a bell.",
+   "a": "N",
+   "why": "القصة لا تصف القرية.",
+   "alt": ""
+  },
+{
+   "q": "The wolf came back the next night.",
+   "a": "N",
+   "why": "القصة لا تقول إن الذئب عاد.",
+   "alt": ""
+  },
+{
+   "q": "The villagers came to help when the real wolf came.",
+   "a": "F",
+   "why": "ظن أهل القرية أنها حيلة أخرى، فلم يأت أحد حين جاء الذئب الحقيقي.",
+   "alt": "Nobody came when the wolf was real."
+  }
 ]

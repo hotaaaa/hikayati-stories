@@ -1,38 +1,62 @@
 [
- {
-  "q": "A fox fell into a deep well.",
-  "a": "T",
-  "why": "سقط الثعلب في بئر عميقة.",
-  "alt": "The fox was trapped at the bottom of a well."
- },
- {
-  "q": "The fox could climb out by himself.",
-  "a": "F",
-  "why": "لم يستطع الثعلب أن يخرج وحده.",
-  "alt": "The walls were too high for him."
- },
- {
-  "q": "A thirsty goat came to the well.",
-  "a": "T",
-  "why": "جاءت عنزة عطشى إلى البئر.",
-  "alt": "The goat wanted a drink."
- },
- {
-  "q": "The goat jumped in before the fox spoke to her.",
-  "a": "F",
-  "why": "نزلت العنزة بعد أن سمعت كلام الثعلب.",
-  "alt": "The fox called her down first."
- },
- {
-  "q": "The fox climbed on the goat's horns and got out.",
-  "a": "T",
-  "why": "صعد الثعلب على قرني العنزة وخرج.",
-  "alt": "He used her horns as steps."
- },
- {
-  "q": "The goat should have looked before she jumped.",
-  "a": "T",
-  "why": "كان على العنزة أن تنظر قبل أن تقفز.",
-  "alt": "She went in without a plan to get out."
- }
+{
+   "q": "A fox fell into a deep well.",
+   "a": "T",
+   "why": "سقط الثعلب في بئر عميقة.",
+   "alt": "The fox was trapped at the bottom of a well."
+  },
+{
+   "q": "The fox could climb out by himself.",
+   "a": "F",
+   "why": "لم يستطع الثعلب أن يخرج وحده.",
+   "alt": "The walls were too high for him."
+  },
+{
+   "q": "A thirsty goat came to the well.",
+   "a": "T",
+   "why": "جاءت عنزة عطشى إلى البئر.",
+   "alt": "The goat wanted a drink."
+  },
+{
+   "q": "The goat jumped in before the fox spoke to her.",
+   "a": "F",
+   "why": "نزلت العنزة بعد أن سمعت كلام الثعلب.",
+   "alt": "The fox called her down first."
+  },
+{
+   "q": "The fox climbed on the goat's horns and got out.",
+   "a": "T",
+   "why": "صعد الثعلب على قرني العنزة وخرج.",
+   "alt": "He used her horns as steps."
+  },
+{
+   "q": "The goat should have looked before she jumped.",
+   "a": "T",
+   "why": "كان على العنزة أن تنظر قبل أن تقفز.",
+   "alt": "She went in without a plan to get out."
+  },
+{
+   "q": "The well was near a village.",
+   "a": "N",
+   "why": "القصة لا تقول أين تقع البئر.",
+   "alt": ""
+  },
+{
+   "q": "A farmer pulled the goat out of the well.",
+   "a": "N",
+   "why": "القصة لا تذكر أي مزارع، وتبقى العنزة في البئر.",
+   "alt": ""
+  },
+{
+   "q": "The goat was in the well all night.",
+   "a": "N",
+   "why": "القصة لا تقول كم بقيت العنزة في البئر.",
+   "alt": ""
+  },
+{
+   "q": "The fox used the goat to get out of the well.",
+   "a": "T",
+   "why": "صعد الثعلب على قرني العنزة وخرج، وبقيت هي في الداخل.",
+   "alt": "The goat helped the fox escape."
+  }
 ]
