@@ -1,8 +1,8 @@
 {
  "title": "The Bear and the Bees",
  "title_ar": "الدبّ والنحل",
- "voice": "en-US-AriaNeural",
- "rate": "-14%",
+ "voice": "en-NZ-MollyNeural",
+ "rate": "-8%",
  "scenes": [
   {
    "id": "s01",
@@ -27,7 +27,7 @@
   {
    "id": "s05",
    "img": "images/s05.jpg",
-   "say": "The bees stung his nose. The bear fell back on the grass."
+   "say": "The bees all stung his nose, and the bear fell back on the grass."
   },
   {
    "id": "s06",
