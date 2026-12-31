@@ -1,8 +1,8 @@
 {
  "title": "The Ugly Duckling",
  "title_ar": "الفرخ القبيح",
- "voice": "en-US-AriaNeural",
- "rate": "-14%",
+ "voice": "en-NZ-MollyNeural",
+ "rate": "-8%",
  "scenes": [
   {
    "id": "s01",
@@ -12,7 +12,7 @@
   {
    "id": "s02",
    "img": "images/s02.jpg",
-   "say": "Mother Duck made a nest by the water. She sat on five eggs. She sat and sat. The sun was warm and the wind was soft. She waited for her babies."
+   "say": "Mother duck made a nest by the water. She sat on five eggs and waited. The sun was warm and the wind was soft, and she waited for her babies."
   },
   {
    "id": "s03",
@@ -37,7 +37,7 @@
   {
    "id": "s07",
    "img": "images/s07.jpg",
-   "say": "The hens saw him. Go away, they said. The cat saw him. Go away, she said. Nobody wanted the big grey bird. So he walked and walked, all alone."
+   "say": "The hens all saw him. Go away, they said. The cat saw him. Go away, she said. Nobody wanted the big grey bird. So he walked and walked, all alone."
   },
   {
    "id": "s08",
@@ -165,18 +165,18 @@
   },
   {
    "w": "open",
-   "ar": "ينفتح",
+   "ar": "فتح",
    "target": "open",
    "base": "",
-   "target_ar": "ينفتح",
+   "target_ar": "فتح",
    "from": [
     "did not open"
    ],
    "img": "images/s04.jpg",
    "crop": [
-    0.63,
-    0.8,
-    0.3
+    0.72,
+    0.5,
+    0.35
    ]
   },
   {
@@ -254,9 +254,9 @@
    ],
    "img": "images/s07.jpg",
    "crop": [
-    0.7,
-    0.58,
-    0.32
+    0.15,
+    0.3,
+    0.3
    ]
   },
   {
@@ -405,10 +405,10 @@
   },
   {
    "w": "fly",
-   "ar": "يطير",
+   "ar": "طار",
    "target": "fly",
    "base": "",
-   "target_ar": "يطير",
+   "target_ar": "طار",
    "from": [
     "fly with us"
    ],
@@ -458,9 +458,9 @@
    "from": [],
    "img": "images/s01.jpg",
    "crop": [
-    0.45,
-    0.38,
-    0.55
+    0.15,
+    0.35,
+    0.3
    ]
   }
  ],

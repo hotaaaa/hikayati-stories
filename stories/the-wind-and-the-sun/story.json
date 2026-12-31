@@ -1,8 +1,8 @@
 {
  "title": "The Wind and the Sun",
  "title_ar": "الريح والشمس",
- "voice": "en-US-AriaNeural",
- "rate": "-14%",
+ "voice": "en-NZ-MollyNeural",
+ "rate": "-8%",
  "scenes": [
   {
    "id": "s01",

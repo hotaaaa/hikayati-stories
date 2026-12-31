@@ -1,8 +1,8 @@
 {
  "title": "The Vain Jackdaw",
  "title_ar": "الزاغ المغرور",
- "voice": "en-US-AriaNeural",
- "rate": "-14%",
+ "voice": "en-NZ-MollyNeural",
+ "rate": "-8%",
  "scenes": [
   {
    "id": "s01",
@@ -32,7 +32,7 @@
   {
    "id": "s06",
    "img": "images/s06.jpg",
-   "say": "The peacocks stopped and stared at him."
+   "say": "The peacocks all stopped and stared at him."
   },
   {
    "id": "s07",
