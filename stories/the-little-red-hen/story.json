@@ -1,8 +1,8 @@
 {
  "title": "The Little Red Hen",
  "title_ar": "الدجاجة الصغيرة الحمراء",
- "voice": "en-US-AriaNeural",
- "rate": "-14%",
+ "voice": "en-NZ-MollyNeural",
+ "rate": "-8%",
  "scenes": [
   {
    "id": "s01",

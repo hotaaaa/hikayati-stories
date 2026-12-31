@@ -20,7 +20,7 @@ audio/k_big.mp3
 audio/k_bit.mp3
 audio/k_end.mp3
 audio/k_fell.mp3
-audio/k_help.mp3
+audio/k_friend.mp3
 audio/k_helped.mp3
 audio/k_home.mp3
 audio/k_in.mp3
@@ -33,12 +33,12 @@ audio/k_net.mp3
 audio/k_opened.mp3
 audio/k_over.mp3
 audio/k_ran.mp3
-audio/k_roar.mp3
 audio/k_roared.mp3
 audio/k_roots.mp3
 audio/k_see.mp3
 audio/k_slept.mp3
 audio/k_small.mp3
+audio/k_teeth.mp3
 audio/k_through.mp3
 audio/k_woke.mp3
 audio/kintro.mp3

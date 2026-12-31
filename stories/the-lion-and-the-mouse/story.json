@@ -1,8 +1,8 @@
 {
  "title": "The Lion and the Mouse",
  "title_ar": "الأسد والفأر",
- "voice": "en-US-AriaNeural",
- "rate": "-14%",
+ "voice": "en-NZ-MollyNeural",
+ "rate": "-8%",
  "scenes": [
   {
    "id": "s01",
@@ -83,6 +83,22 @@
    ]
   },
   {
+   "w": "in",
+   "ar": "في",
+   "target": "in",
+   "base": "",
+   "target_ar": "في",
+   "from": [
+    "in the grass"
+   ],
+   "img": "images/s02.jpg",
+   "crop": [
+    0.45,
+    0.75,
+    0.35
+   ]
+  },
+  {
    "w": "mouse",
    "ar": "فأر",
    "target": "mouse",
@@ -93,9 +109,9 @@
    ],
    "img": "images/s02.jpg",
    "crop": [
-    0.69,
-    0.66,
-    0.24
+    0.55,
+    0.55,
+    0.22
    ]
   },
   {
@@ -109,25 +125,25 @@
    ],
    "img": "images/s02.jpg",
    "crop": [
-    0.68,
-    0.66,
-    0.32
+    0.55,
+    0.55,
+    0.25
    ]
   },
   {
    "w": "see",
-   "ar": "يرى",
+   "ar": "رأى",
    "target": "see",
    "base": "",
-   "target_ar": "يرى",
+   "target_ar": "رأى",
    "from": [
     "did not see"
    ],
-   "img": "images/s03.jpg",
+   "img": "images/s02.jpg",
    "crop": [
-    0.32,
-    0.26,
-    0.2
+    0.12,
+    0.3,
+    0.35
    ]
   },
   {
@@ -141,9 +157,9 @@
    ],
    "img": "images/s03.jpg",
    "crop": [
-    0.165,
-    0.46,
-    0.18
+    0.62,
+    0.5,
+    0.3
    ]
   },
   {
@@ -157,9 +173,25 @@
    ],
    "img": "images/s03.jpg",
    "crop": [
-    0.22,
-    0.35,
-    0.4
+    0.25,
+    0.32,
+    0.35
+   ]
+  },
+  {
+   "w": "let",
+   "ar": "يدع",
+   "target": "let",
+   "base": "",
+   "target_ar": "يدع",
+   "from": [
+    "let him go"
+   ],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.7,
+    0.55,
+    0.3
    ]
   },
   {
@@ -173,9 +205,9 @@
    ],
    "img": "images/s04.jpg",
    "crop": [
-    0.545,
-    0.7,
-    0.2
+    0.85,
+    0.55,
+    0.25
    ]
   },
   {
@@ -221,9 +253,9 @@
    ],
    "img": "images/s05.jpg",
    "crop": [
-    0.5,
-    0.7,
-    0.34
+    0.35,
+    0.6,
+    0.3
    ]
   },
   {
@@ -235,11 +267,11 @@
    "from": [
     "Go home"
    ],
-   "img": "images/s06.jpg",
+   "img": "images/s05.jpg",
    "crop": [
-    0.6,
+    0.66,
     0.62,
-    0.34
+    0.25
    ]
   },
   {
@@ -256,6 +288,22 @@
     0.78,
     0.6,
     0.3
+   ]
+  },
+  {
+   "w": "later",
+   "ar": "لاحقًا",
+   "target": "later",
+   "base": "",
+   "target_ar": "لاحقًا",
+   "from": [
+    "many days later"
+   ],
+   "img": "images/s07.jpg",
+   "crop": [
+    0.45,
+    0.4,
+    0.55
    ]
   },
   {
@@ -285,9 +333,25 @@
    ],
    "img": "images/s08.jpg",
    "crop": [
-    0.37,
-    0.4,
-    0.28
+    0.65,
+    0.35,
+    0.3
+   ]
+  },
+  {
+   "w": "friend",
+   "ar": "صديق",
+   "target": "friend",
+   "base": "",
+   "target_ar": "صديق",
+   "from": [
+    "friend"
+   ],
+   "img": "images/s11.jpg",
+   "crop": [
+    0.6,
+    0.55,
+    0.45
    ]
   },
   {
@@ -301,9 +365,9 @@
    ],
    "img": "images/s09.jpg",
    "crop": [
-    0.62,
-    0.6,
-    0.32
+    0.35,
+    0.75,
+    0.35
    ]
   },
   {
@@ -336,6 +400,22 @@
     0.72,
     0.6,
     0.25
+   ]
+  },
+  {
+   "w": "teeth",
+   "ar": "أسنان",
+   "target": "teeth",
+   "base": "",
+   "target_ar": "أسنان",
+   "from": [
+    "teeth"
+   ],
+   "img": "images/s10.jpg",
+   "crop": [
+    0.35,
+    0.6,
+    0.34
    ]
   },
   {
@@ -375,9 +455,9 @@
    "from": [],
    "img": "images/s12.jpg",
    "crop": [
+    0.55,
     0.45,
-    0.58,
-    0.5
+    0.45
    ]
   }
  ],
