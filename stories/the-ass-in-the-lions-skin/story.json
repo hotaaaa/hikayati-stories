@@ -1,8 +1,8 @@
 {
  "title": "The Ass in the Lion's Skin",
  "title_ar": "الحمار في جلد الأسد",
- "voice": "en-US-AriaNeural",
- "rate": "-14%",
+ "voice": "en-NZ-MollyNeural",
+ "rate": "-8%",
  "scenes": [
   {
    "id": "s01",
@@ -109,6 +109,20 @@
    ]
   },
   {
+   "w": "field",
+   "ar": "حقل",
+   "target": "field",
+   "base": "",
+   "target_ar": "حقل",
+   "from": [],
+   "img": "images/s01.jpg",
+   "crop": [
+    0.72,
+    0.38,
+    0.32
+   ]
+  },
+  {
    "w": "water",
    "ar": "ماء",
    "target": "water",
@@ -138,10 +152,10 @@
   },
   {
    "w": "frightened (frighten)",
-   "ar": "خائف",
+   "ar": "أرعب",
    "target": "frightened",
    "base": "frighten",
-   "target_ar": "خائف",
+   "target_ar": "أرعب",
    "from": [
     "frightened"
    ],
@@ -200,10 +214,10 @@
   },
   {
    "w": "ears",
-   "ar": "آذان",
+   "ar": "أذنان",
    "target": "ears",
    "base": "",
-   "target_ar": "آذان",
+   "target_ar": "أذنان",
    "from": [
     "ears"
    ],
@@ -225,9 +239,9 @@
    ],
    "img": "images/s09.jpg",
    "crop": [
+    0.75,
     0.5,
-    0.45,
-    0.6
+    0.35
    ]
   },
   {

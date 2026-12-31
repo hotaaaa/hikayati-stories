@@ -1,8 +1,8 @@
 {
  "title": "The Ant and the Dove",
  "title_ar": "النملة والحمامة",
- "voice": "en-US-AriaNeural",
- "rate": "-14%",
+ "voice": "en-NZ-MollyNeural",
+ "rate": "-8%",
  "scenes": [
   {
    "id": "s01",
@@ -106,9 +106,9 @@
    "from": [],
    "img": "images/s04.jpg",
    "crop": [
-    0.75,
+    0.45,
     0.55,
-    0.3
+    0.35
    ]
   },
   {
@@ -146,10 +146,10 @@
    "base": "",
    "target_ar": "آمن",
    "from": [],
-   "img": "images/s07.jpg",
+   "img": "images/s04.jpg",
    "crop": [
-    0.55,
     0.45,
+    0.5,
     0.35
    ]
   }
