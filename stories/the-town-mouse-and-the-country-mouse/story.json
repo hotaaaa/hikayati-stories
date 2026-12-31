@@ -1,8 +1,8 @@
 {
  "title": "The Town Mouse and the Country Mouse",
  "title_ar": "فأر المدينة وفأر الريف",
- "voice": "en-US-AriaNeural",
- "rate": "-14%",
+ "voice": "en-NZ-MollyNeural",
+ "rate": "-8%",
  "scenes": [
   {
    "id": "s01",

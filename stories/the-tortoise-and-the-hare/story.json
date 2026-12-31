@@ -1,8 +1,8 @@
 {
  "title": "The Tortoise and the Hare",
  "title_ar": "السلحفاة والأرنب",
- "voice": "en-US-AriaNeural",
- "rate": "-14%",
+ "voice": "en-NZ-MollyNeural",
+ "rate": "-8%",
  "scenes": [
   {
    "id": "s01",
@@ -376,6 +376,19 @@
     0.4,
     0.42,
     0.45
+   ]
+  },
+  {
+   "w": "in",
+   "ar": "في",
+   "target": "in",
+   "base": "",
+   "target_ar": "في",
+   "img": "images/s01.jpg",
+   "crop": [
+    0.48,
+    0.45,
+    0.5
    ]
   }
  ],

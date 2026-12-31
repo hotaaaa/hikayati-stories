@@ -1,8 +1,8 @@
 {
  "title": "The Two Goats",
  "title_ar": "العنزان على الجسر",
- "voice": "en-US-AriaNeural",
- "rate": "-14%",
+ "voice": "en-NZ-MollyNeural",
+ "rate": "-8%",
  "scenes": [
   {
    "id": "s01",
@@ -32,16 +32,16 @@
   {
    "id": "s06",
    "img": "images/s06.jpg",
-   "say": "The goats looked at each other. Next time one will wait."
+   "say": "They looked at each other. Next time one will wait."
   }
  ],
  "words": [
   {
    "w": "goat",
-   "ar": "عنز",
+   "ar": "عنزة",
    "target": "goat",
    "base": "",
-   "target_ar": "عنز",
+   "target_ar": "عنزة",
    "from": [],
    "img": "images/s01.jpg",
    "crop": [
@@ -115,9 +115,9 @@
    "from": [],
    "img": "images/s05.jpg",
    "crop": [
-    0.3,
-    0.42,
-    0.32
+    0.5,
+    0.5,
+    0.4
    ]
   },
   {
@@ -129,17 +129,17 @@
    "from": [],
    "img": "images/s05.jpg",
    "crop": [
-    0.72,
-    0.62,
-    0.3
+    0.5,
+    0.5,
+    0.4
    ]
   },
   {
    "w": "wait",
-   "ar": "ينتظر",
+   "ar": "انتظر",
    "target": "wait",
    "base": "",
-   "target_ar": "ينتظر",
+   "target_ar": "انتظر",
    "from": [],
    "img": "images/s06.jpg",
    "crop": [
