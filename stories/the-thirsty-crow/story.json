@@ -1,8 +1,8 @@
 {
  "title": "The Thirsty Crow",
  "title_ar": "الغراب العطشان",
- "voice": "en-US-AriaNeural",
- "rate": "-14%",
+ "voice": "en-NZ-MollyNeural",
+ "rate": "-8%",
  "scenes": [
   {
    "id": "s01",
@@ -43,11 +43,11 @@
    "base": "",
    "target_ar": "غراب",
    "from": [],
-   "img": "images/s02.jpg",
+   "img": "images/s01.jpg",
    "crop": [
-    0.38,
-    0.52,
-    0.55
+    0.5,
+    0.5,
+    0.4
    ]
   },
   {
@@ -59,9 +59,9 @@
    "from": [],
    "img": "images/s01.jpg",
    "crop": [
-    0.44,
-    0.42,
-    0.24
+    0.5,
+    0.45,
+    0.3
    ]
   },
   {
@@ -73,23 +73,23 @@
    "from": [],
    "img": "images/s01.jpg",
    "crop": [
-    0.5,
-    0.5,
-    1.0
+    0.55,
+    0.45,
+    0.45
    ]
   },
   {
    "w": "jar",
-   "ar": "جرّة",
+   "ar": "جرة",
    "target": "jar",
    "base": "",
-   "target_ar": "جرّة",
+   "target_ar": "جرة",
    "from": [],
    "img": "images/s02.jpg",
    "crop": [
     0.55,
-    0.6,
-    0.55
+    0.55,
+    0.35
    ]
   },
   {
@@ -99,11 +99,11 @@
    "base": "",
    "target_ar": "ماء",
    "from": [],
-   "img": "images/s03.jpg",
+   "img": "images/s02.jpg",
    "crop": [
-    0.45,
-    0.8,
-    0.3
+    0.55,
+    0.5,
+    0.35
    ]
   },
   {
@@ -132,6 +132,20 @@
     0.5,
     0.45,
     0.35
+   ]
+  },
+  {
+   "w": "happy",
+   "ar": "سعيد",
+   "target": "happy",
+   "base": "",
+   "target_ar": "سعيد",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.5,
+    0.45,
+    0.3
    ]
   }
  ],

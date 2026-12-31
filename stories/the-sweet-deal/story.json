@@ -1,0 +1,275 @@
+{
+ "title": "The Sweet Deal",
+ "title_ar": "الاتفاق الحلو",
+ "voice": "en-NZ-MollyNeural",
+ "rate": "-8%",
+ "scenes": [
+  {
+   "id": "s01",
+   "img": "images/s01.jpg",
+   "say": "Sam came home from school and went straight to the food cupboard, because he knew exactly where the biscuits were kept.\nMOTHER: Dinner is in an hour, so put those back and tell me about your day."
+  },
+  {
+   "id": "s02",
+   "img": "images/s02.jpg",
+   "say": "SAM: I only want the sweet ones, and I am not hungry for anything else.\nMOTHER: Then we will make a deal, because I am not going to fight you over a biscuit."
+  },
+  {
+   "id": "s03",
+   "img": "images/s03.jpg",
+   "say": "The mother opened the fridge and set a plate of cucumber and tomato on the table, and she put the biscuit tin on the top shelf.\nMOTHER: These are part of dinner, and the biscuit comes after it, the same for everyone."
+  },
+  {
+   "id": "s04",
+   "img": "images/s04.jpg",
+   "say": "SAM: That is not fair, because the cucumber tastes like nothing at all.\nMOTHER: Try one slice with a little salt, and tell me honestly what you think."
+  },
+  {
+   "id": "s05",
+   "img": "images/s05.jpg",
+   "say": "Sam bit the cucumber and chewed slowly, and he looked surprised at how cool and fresh it was.\nSAM: It is not as bad as I thought, but it is still not a biscuit."
+  },
+  {
+   "id": "s06",
+   "img": "images/s06.jpg",
+   "say": "The mother put a boiled egg and a piece of bread on the plate, and she sat down in the chair beside him.\nMOTHER: Your body needs more than sugar, so give it something to work with."
+  },
+  {
+   "id": "s07",
+   "img": "images/s07.jpg",
+   "say": "SAM: If I stop when I am full, will I still get my biscuit after dinner?\nMOTHER: The biscuit comes after dinner for everyone. You never have to finish your plate for it."
+  },
+  {
+   "id": "s08",
+   "img": "images/s08.jpg",
+   "say": "Sam finished the plate and drank his water, and he was surprised that he was not hungry any more.\nSAM: I thought I would still be hungry, but my stomach is quiet now."
+  },
+  {
+   "id": "s09",
+   "img": "images/s09.jpg",
+   "say": "At dinner he ate the rice and the chicken, and he stopped when he was full and left a little on the plate.\nMOTHER: You stopped when you were full. That was the right thing to do, and your biscuit is waiting."
+  },
+  {
+   "id": "s10",
+   "img": "images/s10.jpg",
+   "say": "SAM: So can we have two biscuits tomorrow?\nMOTHER: Two after dinner. That is the deal, and it was never about a clean plate."
+  },
+  {
+   "id": "s11",
+   "img": "images/s11.jpg",
+   "say": "The mother laughed and cut an apple into slices, and she put them on a small plate between them.\nMOTHER: Apples are sweet too, so we do not have to choose only one kind of food."
+  },
+  {
+   "id": "s12",
+   "img": "images/s12.jpg",
+   "say": "Sam took an apple slice in one hand and a biscuit in the other, and he ate them one after the other.\nSAM: This one is sweet and that one is sweet, but I am full either way."
+  }
+ ],
+ "words": [
+  {
+   "w": "biscuit",
+   "ar": "بسكويتة",
+   "target": "biscuit",
+   "base": "",
+   "target_ar": "بسكويتة",
+   "from": [],
+   "img": "images/s12.jpg",
+   "crop": [
+    0.464,
+    0.465,
+    0.09
+   ]
+  },
+  {
+   "w": "fridge",
+   "ar": "ثلاجة",
+   "target": "fridge",
+   "base": "",
+   "target_ar": "ثلاجة",
+   "from": [],
+   "img": "images/s03.jpg",
+   "crop": [
+    0.86,
+    0.42,
+    0.24
+   ]
+  },
+  {
+   "w": "cucumber",
+   "ar": "خيار",
+   "target": "cucumber",
+   "base": "",
+   "target_ar": "خيار",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.33,
+    0.8,
+    0.16
+   ]
+  },
+  {
+   "w": "plate",
+   "ar": "طبق",
+   "target": "plate",
+   "base": "",
+   "target_ar": "طبق",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.48,
+    0.82,
+    0.16
+   ]
+  },
+  {
+   "w": "rice",
+   "ar": "أرز",
+   "target": "rice",
+   "base": "",
+   "target_ar": "أرز",
+   "from": [],
+   "img": "images/s09.jpg",
+   "crop": [
+    0.4,
+    0.66,
+    0.2
+   ]
+  },
+  {
+   "w": "apple",
+   "ar": "تفاحة",
+   "target": "apple",
+   "base": "apples",
+   "target_ar": "تفاحة",
+   "from": [],
+   "img": "images/s11.jpg",
+   "crop": [
+    0.655,
+    0.665,
+    0.1
+   ]
+  },
+  {
+   "w": "water",
+   "ar": "ماء",
+   "target": "water",
+   "base": "",
+   "target_ar": "ماء",
+   "from": [],
+   "img": "images/s08.jpg",
+   "crop": [
+    0.685,
+    0.74,
+    0.12
+   ]
+  },
+  {
+   "w": "egg",
+   "ar": "بيضة",
+   "target": "egg",
+   "base": "",
+   "target_ar": "بيضة",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.435,
+    0.76,
+    0.12
+   ]
+  },
+  {
+   "w": "salt",
+   "ar": "ملح",
+   "target": "salt",
+   "base": "",
+   "target_ar": "ملح",
+   "from": [],
+   "img": "images/s04.jpg",
+   "crop": [
+    0.522,
+    0.756,
+    0.1
+   ]
+  }
+ ],
+ "images": {
+  "s01": "images/s01.jpg",
+  "s02": "images/s02.jpg",
+  "s03": "images/s03.jpg",
+  "s04": "images/s04.jpg",
+  "s05": "images/s05.jpg",
+  "s06": "images/s06.jpg",
+  "s07": "images/s07.jpg",
+  "s08": "images/s08.jpg",
+  "s09": "images/s09.jpg",
+  "s10": "images/s10.jpg",
+  "s11": "images/s11.jpg",
+  "s12": "images/s12.jpg"
+ },
+ "audio": {
+  "s01": "audio/s01.mp3",
+  "s02": "audio/s02.mp3",
+  "s03": "audio/s03.mp3",
+  "s04": "audio/s04.mp3",
+  "s05": "audio/s05.mp3",
+  "s06": "audio/s06.mp3",
+  "s07": "audio/s07.mp3",
+  "s08": "audio/s08.mp3",
+  "s09": "audio/s09.mp3",
+  "s10": "audio/s10.mp3",
+  "s11": "audio/s11.mp3",
+  "s12": "audio/s12.mp3"
+ },
+ "retired": [],
+ "questions": [
+  {
+   "q": "Sam went to the cupboard because he wanted the biscuits.",
+   "a": "T",
+   "why": "ذهب مباشرة إلى الخزانة لأنه يعرف أين تُحفظ البسكويت.",
+   "alt": "He wanted the biscuits."
+  },
+  {
+   "q": "Mother threw the biscuits in the bin.",
+   "a": "F",
+   "why": "وضعت العلبة على الرف الأعلى واتفقت معه على بسكويتة بعد العشاء.",
+   "alt": "She kept them on the top shelf."
+  },
+  {
+   "q": "Mother made a deal with Sam instead of arguing with him.",
+   "a": "T",
+   "why": "قالت إنها لن تتخاصم معه على بسكويتة واقترحت اتفاقًا.",
+   "alt": "She offered a deal."
+  },
+  {
+   "q": "Sam tasted the cucumber and found it cool and fresh.",
+   "a": "T",
+   "why": "عضّ الخيار ومضغه على مهل، وقال إنه ليس سيئًا كما ظن.",
+   "alt": "He said it was not as bad as he expected."
+  },
+  {
+   "q": "Sam got his biscuit because he finished everything on his plate.",
+   "a": "F",
+   "why": "توقف عندما شبع وترك قليلًا في الطبق، وما زالت البسكويتة تنتظره.",
+   "alt": "He left a little and still got it."
+  },
+  {
+   "q": "Sam asked for two biscuits the next day.",
+   "a": "T",
+   "why": "طلب أن يكون الاتفاق نفسه غدًا لكن ببسكويتتين.",
+   "alt": "He asked for two tomorrow."
+  },
+  {
+   "q": "Mother said sweet food is bad and Sam must never eat it.",
+   "a": "F",
+   "why": "قالت إن التفاح حلو أيضًا، فلسنا مضطرين لاختيار نوع واحد.",
+   "alt": "She said both can be part of the day."
+  },
+  {
+   "q": "After dinner Sam was still hungry.",
+   "a": "F",
+   "why": "قال إن معدته هادئة ولم يعد جائعًا.",
+   "alt": "He was not hungry any more."
+  }
+ ]
+}

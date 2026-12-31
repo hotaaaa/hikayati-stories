@@ -1,8 +1,8 @@
 {
  "title": "The Stag at the Pool",
  "title_ar": "الأيل في البركة",
- "voice": "en-US-AriaNeural",
- "rate": "-14%",
+ "voice": "en-NZ-MollyNeural",
+ "rate": "-8%",
  "scenes": [
   {
    "id": "s01",
@@ -152,10 +152,10 @@
   },
   {
    "w": "legs",
-   "ar": "أرجل",
+   "ar": "ساقان",
    "target": "legs",
    "base": "",
-   "target_ar": "أرجل",
+   "target_ar": "ساقان",
    "from": [],
    "img": "images/s05.jpg",
    "crop": [
@@ -176,6 +176,20 @@
     0.545,
     0.73,
     0.28
+   ]
+  },
+  {
+   "w": "weak",
+   "ar": "ضعيف",
+   "target": "weak",
+   "base": "",
+   "target_ar": "ضعيف",
+   "from": [],
+   "img": "images/s06.jpg",
+   "crop": [
+    0.57,
+    0.55,
+    0.55
    ]
   },
   {
